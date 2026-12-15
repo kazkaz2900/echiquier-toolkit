@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    name: Python ${{ matrix.python }} · ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        include:
+          - os: macos-latest
+            python: "3.13"
+          - os: windows-latest
+            python: "3.13"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python -m pip install -e .
+      - name: Unit and parity tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Command-line smoke test
+        run: |
+          echiquier info
+          echiquier db validate
+          echiquier radar --target HARPOON
+          echiquier salvo --ships FREMM --raid P800:8 --runs 20
+          echiquier bvr --blue RAFALE-M:2 --red SU-35S:2 --runs 10
+          echiquier aar examples/sample.echiquier
+
+  docs:
+    name: Generated files are up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Regenerate database pages and sample saves
+        run: |
+          python tools/gen_docs.py
+          python tools/make_sample_save.py
+      - name: Check for differences
+        run: git diff --exit-code -- docs/database examples

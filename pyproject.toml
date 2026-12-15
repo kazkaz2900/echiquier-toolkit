@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echiquier-toolkit"
+version = "1.0.0"
+description = "Analysis and simulation toolkit for the wargame Échiquier: Theaters of Operations — sensors, weapons, Monte-Carlo raids and air combat, TMA, after-action reports."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "The Échiquier authors" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["wargame", "simulation", "naval", "radar", "sonar", "monte-carlo", "target-motion-analysis", "military-simulation"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment :: Simulation",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/kazkaz2900/echiquier-toolkit"
+Documentation = "https://github.com/kazkaz2900/echiquier-toolkit/tree/main/docs"
+Issues = "https://github.com/kazkaz2900/echiquier-toolkit/issues"
+Changelog = "https://github.com/kazkaz2900/echiquier-toolkit/blob/main/CHANGELOG.md"
+
+[project.scripts]
+echiquier = "echiquier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+echiquier = ["data/*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

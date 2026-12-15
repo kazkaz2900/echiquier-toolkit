@@ -1,0 +1,20 @@
+name: Database question
+description: A platform, weapon or sensor value that looks wrong or is missing.
+labels: [data]
+body:
+  - type: input
+    id: key
+    attributes:
+      label: Key
+      description: "As in `echiquier db show <KEY>`."
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What looks wrong, and why?
+      description: >-
+        The database is the game's own, tuned for gameplay. Corrections are made in the game first, then
+        extracted again. Open sources supporting your point are welcome.
+    validations:
+      required: true

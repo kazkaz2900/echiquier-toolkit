@@ -1,0 +1,5778 @@
+{
+ "meta": {
+  "source": "Échiquier: Theaters of Operations",
+  "game_version": "1.1",
+  "units": {
+   "range": "nautical miles (nm)",
+   "speed": "knots (kts)",
+   "altitude": "feet",
+   "fuel": "kg",
+   "burn": "kg/h",
+   "rcs": "m²",
+   "damage": "damage points (dp)"
+  },
+  "note": "Approximate open-source values, simplified for the simulation."
+ },
+ "sensors": {
+  "ALQ217": {
+   "name": "AN/ALQ-217",
+   "type": "esm",
+   "range": 250
+  },
+  "ALQ240": {
+   "name": "AN/ALQ-240",
+   "type": "esm",
+   "range": 220
+  },
+  "ALQ99": {
+   "name": "AN/ALQ-99 / NGJ (jamming)",
+   "type": "jammer",
+   "range": 90,
+   "name_fr": "AN/ALQ-99 / NGJ (brouillage)"
+  },
+  "ALR67": {
+   "name": "AN/ALR-67(V)3",
+   "type": "esm",
+   "range": 90
+  },
+  "APG68": {
+   "name": "AN/APG-68(V)9",
+   "type": "radar",
+   "range": 55,
+   "air": 1,
+   "surf": 1,
+   "fc": 4,
+   "ld": 0.75
+  },
+  "APG79": {
+   "name": "AN/APG-79 AESA",
+   "type": "radar",
+   "range": 80,
+   "air": 1,
+   "surf": 1,
+   "land": 1,
+   "fc": 8,
+   "ld": 0.9
+  },
+  "APG81": {
+   "name": "AN/APG-81 AESA",
+   "type": "radar",
+   "range": 85,
+   "air": 1,
+   "surf": 1,
+   "land": 1,
+   "fc": 8,
+   "ld": 0.9
+  },
+  "APS153": {
+   "name": "AN/APS-153 (surface)",
+   "type": "radar",
+   "range": 35,
+   "surf": 1
+  },
+  "APY10": {
+   "name": "AN/APY-10 (surface)",
+   "type": "radar",
+   "range": 75,
+   "surf": 1,
+   "land": 1
+  },
+  "APY2": {
+   "name": "AN/APY-2 (airborne early warning)",
+   "type": "radar",
+   "range": 220,
+   "air": 1,
+   "surf": 1,
+   "ld": 0.95,
+   "name_fr": "AN/APY-2 (guet aérien)"
+  },
+  "APY9": {
+   "name": "AN/APY-9 (airborne early warning)",
+   "type": "radar",
+   "range": 250,
+   "air": 1,
+   "surf": 1,
+   "ld": 1,
+   "name_fr": "AN/APY-9 (guet aérien)"
+  },
+  "AQS22": {
+   "name": "AN/AQS-22 (dipping)",
+   "type": "sonar",
+   "kind": "dip",
+   "pas": 6,
+   "act": 12,
+   "name_fr": "AN/AQS-22 (trempé)"
+  },
+  "ARABEL": {
+   "name": "Arabel (fire control)",
+   "type": "radar",
+   "range": 55,
+   "air": 1,
+   "fc": 8,
+   "name_fr": "Arabel (conduite de tir)"
+  },
+  "ARABELS": {
+   "name": "Arabel (SAMP/T)",
+   "type": "radar",
+   "range": 65,
+   "air": 1,
+   "fc": 10
+  },
+  "ASQ239": {
+   "name": "AN/ASQ-239 (electronic warfare)",
+   "type": "esm",
+   "range": 150,
+   "name_fr": "AN/ASQ-239 (guerre électronique)"
+  },
+  "ATC": {
+   "name": "Approach radar (ATC)",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "name_fr": "Radar d'approche (ATC)"
+  },
+  "BARS": {
+   "name": "N011M Bars",
+   "type": "radar",
+   "range": 80,
+   "air": 1,
+   "surf": 1,
+   "fc": 4,
+   "ld": 0.7
+  },
+  "BIGBIRD": {
+   "name": "91N6E Big Bird",
+   "type": "radar",
+   "range": 210,
+   "air": 1
+  },
+  "BQQ10": {
+   "name": "AN/BQQ-10 (sphere)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 35,
+   "act": 15,
+   "name_fr": "AN/BQQ-10 (sphère)"
+  },
+  "BSR": {
+   "name": "Battlefield surveillance radar",
+   "type": "radar",
+   "range": 14,
+   "land": 1,
+   "surf": 1,
+   "name_fr": "Radar de surveillance du champ de bataille"
+  },
+  "BUKFC": {
+   "name": "9S36 (Buk-M2 FC)",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "fc": 4,
+   "name_fr": "9S36 (CT Buk-M2)"
+  },
+  "BUOY": {
+   "name": "DIFAR sonobuoy",
+   "type": "sonar",
+   "kind": "buoy",
+   "pas": 5,
+   "act": 0,
+   "name_fr": "Bouée DIFAR"
+  },
+  "CAPTAS": {
+   "name": "CAPTAS-4 (LF active VDS)",
+   "type": "sonar",
+   "kind": "vds",
+   "pas": 28,
+   "act": 35,
+   "maxSpd": 16,
+   "name_fr": "CAPTAS-4 (actif TBF immergé)"
+  },
+  "CBR": {
+   "name": "Counter-battery radar (COBRA / Zoopark)",
+   "type": "radar",
+   "range": 22,
+   "cb": 1,
+   "name_fr": "Radar de contrebatterie (COBRA / Zoopark)"
+  },
+  "DRBJ11": {
+   "name": "DRBJ-11B (3D search)",
+   "type": "radar",
+   "range": 200,
+   "air": 1,
+   "surf": 1,
+   "name_fr": "DRBJ-11B (veille 3D)"
+  },
+  "E8RADAR": {
+   "name": "AN/APY-7 (GMTI/SAR)",
+   "type": "radar",
+   "range": 120,
+   "land": 1,
+   "surf": 1
+  },
+  "EMPAR": {
+   "name": "EMPAR (multifunction)",
+   "type": "radar",
+   "range": 100,
+   "air": 1,
+   "surf": 1,
+   "fc": 12,
+   "name_fr": "EMPAR (multifonction)"
+  },
+  "ENR": {
+   "name": "ENR (surface)",
+   "type": "radar",
+   "range": 35,
+   "surf": 1
+  },
+  "EOTS": {
+   "name": "AN/AAQ-40 EOTS",
+   "type": "irst",
+   "range": 30
+  },
+  "ESMGND": {
+   "name": "Station SIGINT",
+   "type": "esm",
+   "range": 200
+  },
+  "ESMSUB": {
+   "name": "Mast-mounted ESM",
+   "type": "esm",
+   "range": 120,
+   "mastOnly": 1,
+   "name_fr": "MGE de mât"
+  },
+  "FLASH": {
+   "name": "FLASH (dipping)",
+   "type": "sonar",
+   "kind": "dip",
+   "pas": 6,
+   "act": 12,
+   "name_fr": "FLASH (trempé)"
+  },
+  "FREGAT": {
+   "name": "Fregat-MAE",
+   "type": "radar",
+   "range": 120,
+   "air": 1,
+   "surf": 1
+  },
+  "FREGATM2": {
+   "name": "Fregat-M2M",
+   "type": "radar",
+   "range": 135,
+   "air": 1,
+   "surf": 1
+  },
+  "FURKE": {
+   "name": "Furke-2",
+   "type": "radar",
+   "range": 70,
+   "air": 1,
+   "surf": 1
+  },
+  "GM400": {
+   "name": "Ground Master 400",
+   "type": "radar",
+   "range": 250,
+   "air": 1
+  },
+  "GNDVIS": {
+   "name": "Ground optronic observation",
+   "type": "visual",
+   "range": 7,
+   "name_fr": "Observation optronique terrestre"
+  },
+  "GRAVESTONE": {
+   "name": "92N6E Grave Stone (FC)",
+   "type": "radar",
+   "range": 110,
+   "air": 1,
+   "fc": 10,
+   "name_fr": "92N6E Grave Stone (CT)"
+  },
+  "GURZUF": {
+   "name": "Gurzuf / TK-25",
+   "type": "esm",
+   "range": 160
+  },
+  "HERAKLES": {
+   "name": "Herakles (multifunction)",
+   "type": "radar",
+   "range": 135,
+   "air": 1,
+   "surf": 1,
+   "fc": 16,
+   "name_fr": "Herakles (multifonction)"
+  },
+  "IRBIS": {
+   "name": "N035 Irbis-E",
+   "type": "radar",
+   "range": 110,
+   "air": 1,
+   "surf": 1,
+   "fc": 8,
+   "ld": 0.75
+  },
+  "IRTYSH": {
+   "name": "Irtysh-Amfora-B",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 35,
+   "act": 15
+  },
+  "KHIBINY": {
+   "name": "L175 Khibiny",
+   "type": "esm",
+   "range": 120
+  },
+  "KINZHALR": {
+   "name": "3R95 (Kinzhal FC)",
+   "type": "radar",
+   "range": 9,
+   "air": 1,
+   "fc": 4,
+   "name_fr": "3R95 (CT Kinzhal)"
+  },
+  "L150": {
+   "name": "L150 Pastel",
+   "type": "esm",
+   "range": 100
+  },
+  "LENINETS": {
+   "name": "PN-AD Leninets",
+   "type": "radar",
+   "range": 80,
+   "surf": 1,
+   "land": 1
+  },
+  "MAD": {
+   "name": "Magnetic anomaly detector (MAD)",
+   "type": "mad",
+   "range": 0.5,
+   "name_fr": "Détecteur d'anomalie magnétique (MAD)"
+  },
+  "MGK400": {
+   "name": "MGK-400EM Rubikon",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 18,
+   "act": 10
+  },
+  "MINERAL": {
+   "name": "Mineral-ME (surface targeting)",
+   "type": "radar",
+   "range": 110,
+   "surf": 1,
+   "name_fr": "Mineral-ME (ciblage surface)"
+  },
+  "MONOLIT": {
+   "name": "Monolit-B (surface)",
+   "type": "radar",
+   "range": 135,
+   "surf": 1
+  },
+  "MPQ65": {
+   "name": "AN/MPQ-65 (Patriot)",
+   "type": "radar",
+   "range": 95,
+   "air": 1,
+   "fc": 9
+  },
+  "N036": {
+   "name": "N036 Byelka AESA",
+   "type": "radar",
+   "range": 100,
+   "air": 1,
+   "surf": 1,
+   "land": 1,
+   "fc": 8,
+   "ld": 0.85
+  },
+  "NAVRAD": {
+   "name": "Navigation radar",
+   "type": "radar",
+   "range": 24,
+   "surf": 1,
+   "civ": 1,
+   "name_fr": "Radar de navigation"
+  },
+  "NEBO": {
+   "name": "Nebo-M (VHF/UHF)",
+   "type": "radar",
+   "range": 280,
+   "air": 1,
+   "low": 1
+  },
+  "NOVELLA": {
+   "name": "Novella-P-38 (surface)",
+   "type": "radar",
+   "range": 60,
+   "surf": 1
+  },
+  "OLS35": {
+   "name": "OLS-35 (IRST)",
+   "type": "irst",
+   "range": 45
+  },
+  "OLS50": {
+   "name": "101KS-V (IRST)",
+   "type": "irst",
+   "range": 40
+  },
+  "OSF": {
+   "name": "OSF (IRST/TV)",
+   "type": "irst",
+   "range": 40
+  },
+  "OSMINOG": {
+   "name": "Osminog (surface)",
+   "type": "radar",
+   "range": 25,
+   "surf": 1
+  },
+  "P18": {
+   "name": "P-18 Spoon Rest (VHF)",
+   "type": "radar",
+   "range": 140,
+   "air": 1,
+   "low": 1
+  },
+  "PANTSIRR": {
+   "name": "1RS2-1 (Pantsir FC)",
+   "type": "radar",
+   "range": 20,
+   "air": 1,
+   "fc": 4,
+   "name_fr": "1RS2-1 (CT Pantsir)"
+  },
+  "PERISCOPE": {
+   "name": "Periscope / optronic mast",
+   "type": "visual",
+   "range": 10,
+   "mastOnly": 1,
+   "name_fr": "Périscope / mât optronique"
+  },
+  "PLATINA": {
+   "name": "Platina-M (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 9,
+   "act": 15,
+   "name_fr": "Platina-M (coque)"
+  },
+  "POLIMENT": {
+   "name": "5P-20K Poliment",
+   "type": "radar",
+   "range": 80,
+   "air": 1,
+   "surf": 1,
+   "fc": 16
+  },
+  "POLINOM": {
+   "name": "Polinom (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 12,
+   "act": 28,
+   "name_fr": "Polinom (coque)"
+  },
+  "POSITIV": {
+   "name": "Positiv-ME1",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "surf": 1,
+   "fc": 2
+  },
+  "PUMA": {
+   "name": "5P-10 Puma (FC)",
+   "type": "radar",
+   "range": 30,
+   "air": 1,
+   "surf": 1,
+   "fc": 4,
+   "name_fr": "5P-10 Puma (CT)"
+  },
+  "RBE2": {
+   "name": "RBE2-AA AESA",
+   "type": "radar",
+   "range": 75,
+   "air": 1,
+   "surf": 1,
+   "land": 1,
+   "fc": 8,
+   "ld": 0.9
+  },
+  "RDY2": {
+   "name": "RDY-2",
+   "type": "radar",
+   "range": 55,
+   "air": 1,
+   "surf": 1,
+   "fc": 4,
+   "ld": 0.8
+  },
+  "RECONOPT": {
+   "name": "Reconnaissance optronic mast",
+   "type": "visual",
+   "range": 10,
+   "ir": 1,
+   "name_fr": "Mât optronique de reconnaissance"
+  },
+  "RECONR": {
+   "name": "Ground surveillance radar (reconnaissance)",
+   "type": "radar",
+   "range": 20,
+   "land": 1,
+   "surf": 1,
+   "name_fr": "Radar de surveillance sol (reconnaissance)"
+  },
+  "RWR": {
+   "name": "Radar warning receiver",
+   "type": "esm",
+   "range": 70,
+   "name_fr": "Détecteur d'alerte radar"
+  },
+  "S1850": {
+   "name": "S1850M (long-range search)",
+   "type": "radar",
+   "range": 200,
+   "air": 1,
+   "name_fr": "S1850M (veille lointaine)"
+  },
+  "SAMSHIT": {
+   "name": "GOES-451 (TV/IR) + Arbalet radar",
+   "type": "visual",
+   "range": 9,
+   "ir": 1,
+   "name_fr": "GOES-451 (TV/IR) + radar Arbalet"
+  },
+  "SEARCHM": {
+   "name": "Searchmaster (surface)",
+   "type": "radar",
+   "range": 65,
+   "surf": 1,
+   "land": 1
+  },
+  "SHORADR": {
+   "name": "GM200 radar (short-range air defense)",
+   "type": "radar",
+   "range": 45,
+   "air": 1,
+   "fc": 8,
+   "name_fr": "Radar GM200 (défense courte portée)"
+  },
+  "SLQ32": {
+   "name": "AN/SLQ-32(V)6",
+   "type": "esm",
+   "range": 200
+  },
+  "SNOWDRIFT": {
+   "name": "9S18M1 Snow Drift",
+   "type": "radar",
+   "range": 85,
+   "air": 1
+  },
+  "SPECTRA": {
+   "name": "SPECTRA (electronic warfare)",
+   "type": "esm",
+   "range": 150,
+   "name_fr": "SPECTRA (guerre électronique)"
+  },
+  "SPS67": {
+   "name": "AN/SPS-67 (surface)",
+   "type": "radar",
+   "range": 30,
+   "surf": 1
+  },
+  "SPY1D": {
+   "name": "AN/SPY-1D(V) Aegis",
+   "type": "radar",
+   "range": 175,
+   "air": 1,
+   "surf": 1,
+   "fc": 3
+  },
+  "SQS53": {
+   "name": "AN/SQS-53C (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 12,
+   "act": 22,
+   "name_fr": "AN/SQS-53C (coque)"
+  },
+  "STRIX": {
+   "name": "Strix roof sight (TV/IR)",
+   "type": "visual",
+   "range": 9,
+   "ir": 1,
+   "name_fr": "Viseur de toit Strix (TV/IR)"
+  },
+  "SUFFRENS": {
+   "name": "Barracuda sonar suite",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 35,
+   "act": 15,
+   "name_fr": "Suite sonar Barracuda"
+  },
+  "TB29": {
+   "name": "TB-29A (towed)",
+   "type": "sonar",
+   "kind": "towed",
+   "pas": 50,
+   "maxSpd": 14,
+   "name_fr": "TB-29A (remorqué)"
+  },
+  "TB37": {
+   "name": "TB-37 (towed)",
+   "type": "sonar",
+   "kind": "towed",
+   "pas": 35,
+   "maxSpd": 16,
+   "name_fr": "TB-37 (remorqué)"
+  },
+  "TMS4110": {
+   "name": "TMS 4110 (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 10,
+   "act": 16,
+   "name_fr": "TMS 4110 (coque)"
+  },
+  "TOPDOME": {
+   "name": "3R41 Top Dome (FC)",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "fc": 6,
+   "name_fr": "3R41 Top Dome (CT)"
+  },
+  "TORR": {
+   "name": "Tor-M2 fire-control radar",
+   "type": "radar",
+   "range": 15,
+   "air": 1,
+   "fc": 4,
+   "name_fr": "Radar de conduite Tor-M2"
+  },
+  "TRML": {
+   "name": "TRML-4D (surface/air)",
+   "type": "radar",
+   "range": 120,
+   "air": 1,
+   "surf": 1
+  },
+  "UMS4110": {
+   "name": "UMS 4110 (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 12,
+   "act": 20,
+   "name_fr": "UMS 4110 (coque)"
+  },
+  "V004": {
+   "name": "V004",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "surf": 1,
+   "land": 1,
+   "fc": 4,
+   "ld": 0.7
+  },
+  "VEGA": {
+   "name": "Vega-M (airborne early warning)",
+   "type": "radar",
+   "range": 190,
+   "air": 1,
+   "surf": 1,
+   "ld": 0.85,
+   "name_fr": "Vega-M (guet aérien)"
+  },
+  "VGS3": {
+   "name": "VGS-3 (dipping)",
+   "type": "sonar",
+   "kind": "dip",
+   "pas": 4,
+   "act": 8,
+   "name_fr": "VGS-3 (trempé)"
+  },
+  "VIGILE": {
+   "name": "Vigile (ESM)",
+   "type": "esm",
+   "range": 180,
+   "name_fr": "Vigile (MGE)"
+  },
+  "VINYETKA": {
+   "name": "Vinyetka (towed)",
+   "type": "sonar",
+   "kind": "towed",
+   "pas": 25,
+   "maxSpd": 14,
+   "name_fr": "Vinyetka (remorqué)"
+  },
+  "VIS": {
+   "name": "Visual observation",
+   "type": "visual",
+   "range": 14,
+   "name_fr": "Observation visuelle"
+  },
+  "WX": {
+   "name": "Civil weather radar",
+   "type": "radar",
+   "range": 40,
+   "civ": 1,
+   "name_fr": "Radar météo civil"
+  },
+  "ZARYA": {
+   "name": "Zarya-M (hull)",
+   "type": "sonar",
+   "kind": "hull",
+   "pas": 9,
+   "act": 14,
+   "name_fr": "Zarya-M (coque)"
+  },
+  "ZASLON": {
+   "name": "Zaslon-M",
+   "type": "radar",
+   "range": 130,
+   "air": 1,
+   "fc": 6,
+   "ld": 0.7
+  },
+  "ZHUK": {
+   "name": "Zhuk-ME",
+   "type": "radar",
+   "range": 60,
+   "air": 1,
+   "surf": 1,
+   "fc": 2,
+   "ld": 0.7
+  }
+ },
+ "weapons": {
+  "3M14": {
+   "name": "3M14 Kalibr (SS-N-30A)",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 800,
+   "min": 10,
+   "spd": 500,
+   "pk": 0.92,
+   "dmg": 450,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 5,
+   "rcs": 0.1
+  },
+  "3M54": {
+   "name": "3M54T Kalibr (SS-N-27B)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 120,
+   "min": 5,
+   "spd": 900,
+   "pk": 0.85,
+   "dmg": 350,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 12,
+   "rof": 5,
+   "rcs": 0.2
+  },
+  "48N6E3": {
+   "name": "48N6E3 (S-400)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 130,
+   "min": 2,
+   "spd": 4000,
+   "pk": 0.75,
+   "pkm": 0.65,
+   "dmg": 80,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 3
+  },
+  "57E6": {
+   "name": "57E6 (Pantsir-S1)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 11,
+   "min": 0.5,
+   "spd": 2500,
+   "pk": 0.7,
+   "pkm": 0.65,
+   "dmg": 12,
+   "guid": "CMD",
+   "prof": "high",
+   "rof": 2
+  },
+  "5V55RM": {
+   "name": "5V55RM / 48N6 (S-300F)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 50,
+   "min": 3,
+   "spd": 3300,
+   "pk": 0.68,
+   "pkm": 0.55,
+   "dmg": 60,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 3
+  },
+  "9M100": {
+   "name": "9M100 (Redut CC)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 8,
+   "min": 0.5,
+   "spd": 1800,
+   "pk": 0.75,
+   "pkm": 0.7,
+   "dmg": 12,
+   "guid": "IR",
+   "prof": "skim",
+   "rof": 1
+  },
+  "9M317": {
+   "name": "9M317 (Buk-M2)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 27,
+   "min": 1.5,
+   "spd": 2400,
+   "pk": 0.72,
+   "pkm": 0.55,
+   "dmg": 40,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 4
+  },
+  "9M33": {
+   "name": "9M33M Osa-M",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 8,
+   "min": 1,
+   "spd": 1600,
+   "pk": 0.6,
+   "pkm": 0.45,
+   "dmg": 15,
+   "guid": "CMD",
+   "prof": "high",
+   "rof": 4
+  },
+  "9M330": {
+   "name": "9M330 Kinzhal",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 6.5,
+   "min": 0.8,
+   "spd": 1650,
+   "pk": 0.65,
+   "pkm": 0.6,
+   "dmg": 15,
+   "guid": "CMD",
+   "prof": "high",
+   "rof": 3
+  },
+  "9M338": {
+   "name": "9M338 (Tor-M2)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 8,
+   "min": 0.4,
+   "spd": 1900,
+   "pk": 0.75,
+   "pkm": 0.7,
+   "dmg": 12,
+   "guid": "CMD",
+   "prof": "high",
+   "rof": 2
+  },
+  "9M96E2": {
+   "name": "9M96E2 (Redut / S-400)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 65,
+   "min": 0.6,
+   "spd": 2400,
+   "pk": 0.78,
+   "pkm": 0.7,
+   "dmg": 25,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 8,
+   "rof": 1.5
+  },
+  "A190": {
+   "name": "100 mm A-190 (salvo)",
+   "cls": "GUN",
+   "tgt": "sl",
+   "rng": 10,
+   "min": 0.5,
+   "spd": 1600,
+   "pk": 0.5,
+   "dmg": 15,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 5,
+   "name_fr": "100 mm A-190 (salve)"
+  },
+  "A192": {
+   "name": "130 mm A-192M (salvo)",
+   "cls": "GUN",
+   "tgt": "sl",
+   "rng": 12,
+   "min": 0.5,
+   "spd": 1600,
+   "pk": 0.5,
+   "dmg": 28,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 6,
+   "name_fr": "130 mm A-192M (salve)"
+  },
+  "AASM": {
+   "name": "AASM Hammer 250",
+   "cls": "BOMB",
+   "tgt": "ls",
+   "rng": 30,
+   "min": 1,
+   "spd": 500,
+   "pk": 0.88,
+   "dmg": 120,
+   "guid": "GPS",
+   "prof": "bal",
+   "rof": 1
+  },
+  "AGM114": {
+   "name": "AGM-114 Hellfire",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 4,
+   "min": 0.3,
+   "spd": 850,
+   "pk": 0.8,
+   "dmg": 30,
+   "guid": "LASER",
+   "prof": "high",
+   "rof": 2
+  },
+  "AGM88E": {
+   "name": "AGM-88E AARGM",
+   "cls": "ARM",
+   "tgt": "ls",
+   "rng": 80,
+   "min": 5,
+   "spd": 1300,
+   "pk": 0.8,
+   "dmg": 70,
+   "guid": "ARM",
+   "prof": "high",
+   "seek": 40,
+   "rof": 2,
+   "rcs": 0.1
+  },
+  "AIM-120C7": {
+   "name": "AIM-120C-7 AMRAAM",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 55,
+   "min": 1,
+   "spd": 2300,
+   "pk": 0.75,
+   "dmg": 30,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 10,
+   "rof": 2
+  },
+  "AIM-120D": {
+   "name": "AIM-120D AMRAAM",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 80,
+   "min": 1,
+   "spd": 2300,
+   "pk": 0.78,
+   "dmg": 30,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 12,
+   "rof": 2
+  },
+  "AIM-9X": {
+   "name": "AIM-9X Sidewinder",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 17,
+   "min": 0.3,
+   "spd": 1900,
+   "pk": 0.85,
+   "dmg": 20,
+   "guid": "IR",
+   "prof": "high",
+   "seek": 17,
+   "rof": 2
+  },
+  "AK130": {
+   "name": "130 mm AK-130 (salvo)",
+   "cls": "GUN",
+   "tgt": "sl",
+   "rng": 12,
+   "min": 0.5,
+   "spd": 1600,
+   "pk": 0.5,
+   "dmg": 30,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 6,
+   "name_fr": "130 mm AK-130 (salve)"
+  },
+  "AK630": {
+   "name": "AK-630M (burst)",
+   "cls": "CIWS",
+   "tgt": "am",
+   "rng": 1.5,
+   "min": 0,
+   "spd": 2200,
+   "pk": 0.3,
+   "pkm": 0.4,
+   "dmg": 6,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 2,
+   "name_fr": "AK-630M (rafale)"
+  },
+  "AM39": {
+   "name": "Exocet AM39 Blk 2",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 38,
+   "min": 3,
+   "spd": 590,
+   "pk": 0.85,
+   "dmg": 165,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 8,
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "APR3": {
+   "name": "APR-3E Orel",
+   "cls": "TORP",
+   "tgt": "u",
+   "rng": 2.5,
+   "min": 0.2,
+   "spd": 60,
+   "pk": 0.65,
+   "dmg": 300,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 1.5,
+   "rof": 10
+  },
+  "ASROC": {
+   "name": "RUM-139 VL-ASROC",
+   "cls": "ASW",
+   "tgt": "u",
+   "rng": 12,
+   "min": 1,
+   "spd": 350,
+   "pk": 0.65,
+   "dmg": 350,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 1.5,
+   "rof": 5
+  },
+  "ASTER15": {
+   "name": "Aster 15",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 16,
+   "min": 0.8,
+   "spd": 2300,
+   "pk": 0.78,
+   "pkm": 0.78,
+   "dmg": 20,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 6,
+   "rof": 1
+  },
+  "ASTER30": {
+   "name": "Aster 30 B1",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 65,
+   "min": 1.5,
+   "spd": 2700,
+   "pk": 0.78,
+   "pkm": 0.72,
+   "dmg": 20,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 6,
+   "rof": 1
+  },
+  "ATAM": {
+   "name": "Mistral ATAM / Igla-V (air-to-air)",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 3.5,
+   "min": 0.2,
+   "spd": 1500,
+   "pk": 0.65,
+   "dmg": 8,
+   "guid": "IR",
+   "prof": "high",
+   "seek": 3.5,
+   "rof": 4,
+   "name_fr": "Mistral ATAM / Igla-V (air-air)"
+  },
+  "ATGM": {
+   "name": "Anti-tank missile (MMP/Kornet)",
+   "cls": "ATGM",
+   "tgt": "l",
+   "rng": 3,
+   "min": 0.2,
+   "spd": 500,
+   "pk": 0.75,
+   "dmg": 26,
+   "guid": "LASER",
+   "prof": "skim",
+   "rof": 20,
+   "name_fr": "Missile antichar (MMP/Kornet)"
+  },
+  "AUTOCAN": {
+   "name": "Autocannon 25/30 mm (burst)",
+   "cls": "GUN",
+   "tgt": "la",
+   "rng": 1.4,
+   "min": 0,
+   "spd": 2400,
+   "pk": 0.45,
+   "dmg": 8,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 6,
+   "name_fr": "Canon automatique 25/30 mm (rafale)"
+  },
+  "ESSM": {
+   "name": "RIM-162 ESSM",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 27,
+   "min": 1,
+   "spd": 2300,
+   "pk": 0.75,
+   "pkm": 0.72,
+   "dmg": 25,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 1
+  },
+  "F21": {
+   "name": "F21 Artemis",
+   "cls": "TORP",
+   "tgt": "su",
+   "rng": 27,
+   "min": 0.5,
+   "spd": 50,
+   "pk": 0.8,
+   "dmg": 1100,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 2.5,
+   "rof": 15,
+   "name_fr": "F21 Artémis"
+  },
+  "GBU12": {
+   "name": "GBU-12 Paveway II",
+   "cls": "BOMB",
+   "tgt": "ls",
+   "rng": 7,
+   "min": 0.5,
+   "spd": 450,
+   "pk": 0.85,
+   "dmg": 200,
+   "guid": "LASER",
+   "prof": "bal",
+   "rof": 1
+  },
+  "GBU31": {
+   "name": "GBU-31 JDAM (900 kg)",
+   "cls": "BOMB",
+   "tgt": "l",
+   "rng": 13,
+   "min": 0.5,
+   "spd": 500,
+   "pk": 0.9,
+   "dmg": 400,
+   "guid": "GPS",
+   "prof": "bal",
+   "rof": 1
+  },
+  "GBU39": {
+   "name": "GBU-39 SDB",
+   "cls": "BOMB",
+   "tgt": "l",
+   "rng": 60,
+   "min": 1,
+   "spd": 450,
+   "pk": 0.9,
+   "dmg": 90,
+   "guid": "GPS",
+   "prof": "bal",
+   "rof": 1
+  },
+  "HARPOON": {
+   "name": "RGM/AGM-84 Harpoon Blk II",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 67,
+   "min": 3,
+   "spd": 470,
+   "pk": 0.85,
+   "dmg": 220,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "HELIGUN": {
+   "name": "Turret gun 30 mm",
+   "cls": "GUN",
+   "tgt": "la",
+   "rng": 1.6,
+   "min": 0,
+   "spd": 2400,
+   "pk": 0.45,
+   "dmg": 6,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 6,
+   "name_fr": "Canon de tourelle 30 mm"
+  },
+  "HELIROCK": {
+   "name": "Rockets 68/80 mm (salvo)",
+   "cls": "ARTY",
+   "tgt": "l",
+   "rng": 3.2,
+   "min": 0.5,
+   "spd": 1300,
+   "pk": 0.45,
+   "dmg": 12,
+   "guid": "GUN",
+   "prof": "bal",
+   "rof": 15,
+   "name_fr": "Roquettes 68/80 mm (salve)"
+  },
+  "HOWITZER": {
+   "name": "Howitzer 155/152 mm (salvo)",
+   "cls": "ARTY",
+   "tgt": "l",
+   "rng": 17,
+   "min": 2,
+   "spd": 1400,
+   "pk": 0.55,
+   "dmg": 30,
+   "guid": "GUN",
+   "prof": "bal",
+   "rof": 40,
+   "name_fr": "Obusier 155/152 mm (salve)"
+  },
+  "IGLA": {
+   "name": "9M39 Igla-S (Gibka)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 3,
+   "min": 0.3,
+   "spd": 1300,
+   "pk": 0.55,
+   "pkm": 0.35,
+   "dmg": 6,
+   "guid": "IR",
+   "prof": "skim",
+   "rof": 4
+  },
+  "JSM": {
+   "name": "Joint Strike Missile",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 150,
+   "min": 3,
+   "spd": 590,
+   "pk": 0.9,
+   "dmg": 200,
+   "guid": "IIR",
+   "prof": "skim",
+   "seek": 8,
+   "rof": 3,
+   "rcs": 0.02
+  },
+  "KAB500S": {
+   "name": "KAB-500S-E",
+   "cls": "BOMB",
+   "tgt": "l",
+   "rng": 9,
+   "min": 0.5,
+   "spd": 450,
+   "pk": 0.85,
+   "dmg": 250,
+   "guid": "GPS",
+   "prof": "bal",
+   "rof": 1
+  },
+  "KH31A": {
+   "name": "Kh-31AD (AS-17)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 65,
+   "min": 3,
+   "spd": 2000,
+   "pk": 0.8,
+   "dmg": 100,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 3,
+   "rcs": 0.2
+  },
+  "KH31P": {
+   "name": "Kh-31PD (AS-17)",
+   "cls": "ARM",
+   "tgt": "ls",
+   "rng": 80,
+   "min": 5,
+   "spd": 2000,
+   "pk": 0.78,
+   "dmg": 90,
+   "guid": "ARM",
+   "prof": "high",
+   "seek": 40,
+   "rof": 2,
+   "rcs": 0.2
+  },
+  "KH32": {
+   "name": "Kh-32 (AS-4 mod.)",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 540,
+   "min": 20,
+   "spd": 2600,
+   "pk": 0.75,
+   "dmg": 600,
+   "guid": "RH",
+   "prof": "dive",
+   "seek": 25,
+   "rof": 5,
+   "rcs": 1
+  },
+  "KH35": {
+   "name": "Kh-35U Uran (AS-20)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 140,
+   "min": 3,
+   "spd": 560,
+   "pk": 0.82,
+   "dmg": 145,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "KH59": {
+   "name": "Kh-59MK2",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 155,
+   "min": 5,
+   "spd": 540,
+   "pk": 0.92,
+   "dmg": 320,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "LRASM": {
+   "name": "AGM-158C LRASM",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 200,
+   "min": 5,
+   "spd": 500,
+   "pk": 0.9,
+   "dmg": 450,
+   "guid": "IIR",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 3,
+   "rcs": 0.01
+  },
+  "MANPADS": {
+   "name": "MANPADS (Mistral/Verba)",
+   "cls": "SAM",
+   "tgt": "a",
+   "rng": 3.2,
+   "min": 0.2,
+   "spd": 1500,
+   "pk": 0.6,
+   "dmg": 8,
+   "guid": "IR",
+   "prof": "high",
+   "rof": 10,
+   "name_fr": "Missile sol-air portable (Mistral/Verba)"
+  },
+  "MDCN": {
+   "name": "MdCN (naval cruise missile)",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 540,
+   "min": 10,
+   "spd": 500,
+   "pk": 0.95,
+   "dmg": 450,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 5,
+   "rcs": 0.03,
+   "name_fr": "MdCN (croisière naval)"
+  },
+  "METEOR": {
+   "name": "MBDA Meteor",
+   "cls": "AAM",
+   "sus": 0.75,
+   "tgt": "a",
+   "rng": 85,
+   "min": 1,
+   "spd": 2300,
+   "pk": 0.82,
+   "dmg": 30,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 12,
+   "rof": 2
+  },
+  "MICA-EM": {
+   "name": "MICA EM",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 43,
+   "min": 0.3,
+   "spd": 2200,
+   "pk": 0.75,
+   "dmg": 20,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 8,
+   "rof": 2
+  },
+  "MICA-IR": {
+   "name": "MICA IR",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 32,
+   "min": 0.3,
+   "spd": 2200,
+   "pk": 0.8,
+   "dmg": 20,
+   "guid": "IR",
+   "prof": "high",
+   "seek": 12,
+   "rof": 2
+  },
+  "MISTRAL": {
+   "name": "Mistral 3 (SADRAL/SIMBAD)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 3.5,
+   "min": 0.2,
+   "spd": 1600,
+   "pk": 0.7,
+   "pkm": 0.5,
+   "dmg": 8,
+   "guid": "IR",
+   "prof": "skim",
+   "rof": 3
+  },
+  "MK45": {
+   "name": "127 mm Mk 45 (salvo)",
+   "cls": "GUN",
+   "tgt": "sl",
+   "rng": 13,
+   "min": 0.5,
+   "spd": 1600,
+   "pk": 0.55,
+   "dmg": 25,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 6,
+   "name_fr": "127 mm Mk 45 (salve)"
+  },
+  "MK48": {
+   "name": "Mk 48 Mod 7 ADCAP",
+   "cls": "TORP",
+   "tgt": "su",
+   "rng": 27,
+   "min": 0.5,
+   "spd": 55,
+   "pk": 0.8,
+   "dmg": 1200,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 2.5,
+   "rof": 15
+  },
+  "MK54": {
+   "name": "Mk 54 (lightweight torpedo)",
+   "cls": "TORP",
+   "tgt": "u",
+   "rng": 5,
+   "min": 0.2,
+   "spd": 40,
+   "pk": 0.7,
+   "dmg": 350,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 1.5,
+   "rof": 10,
+   "name_fr": "Mk 54 (torpille légère)"
+  },
+  "MLRS": {
+   "name": "Multiple rocket launcher (salvo)",
+   "cls": "ARTY",
+   "tgt": "l",
+   "rng": 38,
+   "min": 5,
+   "spd": 1800,
+   "pk": 0.65,
+   "dmg": 70,
+   "guid": "GPS",
+   "prof": "bal",
+   "rof": 90,
+   "name_fr": "Lance-roquettes multiple (salve)"
+  },
+  "MM40B3": {
+   "name": "Exocet MM40 Blk 3",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 100,
+   "min": 3,
+   "spd": 590,
+   "pk": 0.85,
+   "dmg": 165,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 8,
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "MST": {
+   "name": "RGM-109E Tomahawk Blk Va (MST)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 900,
+   "min": 10,
+   "spd": 470,
+   "pk": 0.85,
+   "dmg": 450,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 12,
+   "rof": 5,
+   "rcs": 0.05
+  },
+  "MU90": {
+   "name": "MU90 Impact",
+   "cls": "TORP",
+   "tgt": "u",
+   "rng": 6,
+   "min": 0.2,
+   "spd": 50,
+   "pk": 0.75,
+   "dmg": 350,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 1.5,
+   "rof": 10
+  },
+  "NSM": {
+   "name": "NSM / RGM-184",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 100,
+   "min": 3,
+   "spd": 590,
+   "pk": 0.9,
+   "dmg": 200,
+   "guid": "IIR",
+   "prof": "skim",
+   "seek": 8,
+   "rof": 3,
+   "rcs": 0.02
+  },
+  "OTO76": {
+   "name": "76 mm Super Rapido (salvo)",
+   "cls": "GUN",
+   "tgt": "sl",
+   "rng": 8,
+   "min": 0.3,
+   "spd": 1700,
+   "pk": 0.5,
+   "dmg": 12,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 4,
+   "name_fr": "76 mm Super Rapido (salve)"
+  },
+  "P1000": {
+   "name": "P-1000 Vulkan (SS-N-12)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 380,
+   "min": 10,
+   "spd": 1450,
+   "pk": 0.8,
+   "dmg": 900,
+   "guid": "RH",
+   "prof": "hilo",
+   "seek": 20,
+   "rof": 5,
+   "rcs": 1.5
+  },
+  "P800": {
+   "name": "P-800 Oniks (SS-N-26)",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 160,
+   "min": 5,
+   "spd": 1450,
+   "pk": 0.85,
+   "dmg": 300,
+   "guid": "RH",
+   "prof": "hilo",
+   "seek": 15,
+   "rof": 4,
+   "rcs": 0.5
+  },
+  "PAC2": {
+   "name": "PAC-2 GEM-T",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 85,
+   "min": 2,
+   "spd": 3000,
+   "pk": 0.72,
+   "pkm": 0.6,
+   "dmg": 50,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 3
+  },
+  "PAC3": {
+   "name": "PAC-3 MSE",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 32,
+   "min": 1,
+   "spd": 3000,
+   "pk": 0.8,
+   "pkm": 0.8,
+   "dmg": 20,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 8,
+   "rof": 2
+  },
+  "PAKET": {
+   "name": "Paket-NK (lightweight torpedo)",
+   "cls": "TORP",
+   "tgt": "u",
+   "rng": 2.7,
+   "min": 0.2,
+   "spd": 50,
+   "pk": 0.62,
+   "dmg": 300,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 1.5,
+   "rof": 10,
+   "name_fr": "Paket-NK (torpille légère)"
+  },
+  "PALASH": {
+   "name": "Palash 3M89 (burst)",
+   "cls": "CIWS",
+   "tgt": "am",
+   "rng": 2,
+   "min": 0,
+   "spd": 2200,
+   "pk": 0.35,
+   "pkm": 0.45,
+   "dmg": 6,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 2,
+   "name_fr": "Palash 3M89 (rafale)"
+  },
+  "PANTSIRGUN": {
+   "name": "2A38M 30 mm (burst)",
+   "cls": "CIWS",
+   "tgt": "am",
+   "rng": 2,
+   "min": 0,
+   "spd": 2200,
+   "pk": 0.3,
+   "pkm": 0.4,
+   "dmg": 6,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 2,
+   "name_fr": "2A38M 30 mm (rafale)"
+  },
+  "PARS3": {
+   "name": "PARS 3 LR (fire-and-forget anti-tank)",
+   "cls": "ATGM",
+   "tgt": "ls",
+   "rng": 4.3,
+   "min": 0.3,
+   "spd": 600,
+   "pk": 0.8,
+   "dmg": 26,
+   "guid": "IIR",
+   "prof": "skim",
+   "seek": 5,
+   "rof": 4,
+   "name_fr": "PARS 3 LR (antichar tire-et-oublie)"
+  },
+  "PHALANX": {
+   "name": "Mk 15 Phalanx (burst)",
+   "cls": "CIWS",
+   "tgt": "am",
+   "rng": 1.5,
+   "min": 0,
+   "spd": 2200,
+   "pk": 0.35,
+   "pkm": 0.45,
+   "dmg": 6,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 2,
+   "name_fr": "Mk 15 Phalanx (rafale)"
+  },
+  "R-27ER": {
+   "name": "R-27ER (AA-10C)",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 65,
+   "min": 1,
+   "spd": 2300,
+   "pk": 0.6,
+   "dmg": 40,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 2
+  },
+  "R-37M": {
+   "name": "R-37M (AA-13)",
+   "cls": "AAM",
+   "sus": 0.4,
+   "tgt": "a",
+   "rng": 120,
+   "min": 3,
+   "spd": 3200,
+   "pk": 0.65,
+   "dmg": 40,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 15,
+   "rof": 3
+  },
+  "R-73M": {
+   "name": "R-73M (AA-11)",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 16,
+   "min": 0.3,
+   "spd": 1800,
+   "pk": 0.8,
+   "dmg": 20,
+   "guid": "IR",
+   "prof": "high",
+   "seek": 16,
+   "rof": 2
+  },
+  "R-77-1": {
+   "name": "R-77-1 (AA-12B)",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 55,
+   "min": 1,
+   "spd": 2200,
+   "pk": 0.72,
+   "dmg": 30,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 10,
+   "rof": 2
+  },
+  "RASTRUB": {
+   "name": "85RU Rastrub-B (SS-N-14)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 48,
+   "min": 3,
+   "spd": 600,
+   "pk": 0.75,
+   "dmg": 185,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 5,
+   "rcs": 0.3
+  },
+  "RBU6000": {
+   "name": "RBU-6000 (ASW rockets)",
+   "cls": "ASW",
+   "tgt": "u",
+   "rng": 3,
+   "min": 0.3,
+   "spd": 250,
+   "pk": 0.35,
+   "dmg": 200,
+   "guid": "GUN",
+   "prof": "torp",
+   "rof": 20,
+   "name_fr": "RBU-6000 (roquettes ASM)"
+  },
+  "SCALP": {
+   "name": "SCALP-EG",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 250,
+   "min": 10,
+   "spd": 540,
+   "pk": 0.95,
+   "dmg": 450,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 3,
+   "rcs": 0.03
+  },
+  "SM-2": {
+   "name": "RIM-66M SM-2 Blk IIIB",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 90,
+   "min": 2,
+   "spd": 2000,
+   "pk": 0.72,
+   "pkm": 0.65,
+   "dmg": 35,
+   "guid": "SARH",
+   "prof": "high",
+   "rof": 2
+  },
+  "SM-6": {
+   "name": "RIM-174 SM-6",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 130,
+   "min": 2,
+   "spd": 2100,
+   "pk": 0.78,
+   "pkm": 0.7,
+   "dmg": 35,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 12,
+   "rof": 2
+  },
+  "SM39": {
+   "name": "Exocet SM39 Blk 2",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 27,
+   "min": 3,
+   "spd": 590,
+   "pk": 0.85,
+   "dmg": 165,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 8,
+   "rof": 15,
+   "rcs": 0.1
+  },
+  "TANKGUN": {
+   "name": "Tank gun 120/125 mm (salvo)",
+   "cls": "GUN",
+   "tgt": "l",
+   "rng": 2.2,
+   "min": 0,
+   "spd": 3000,
+   "pk": 0.6,
+   "dmg": 22,
+   "guid": "GUN",
+   "prof": "gun",
+   "rof": 8,
+   "name_fr": "Canon de char 120/125 mm (salve)"
+  },
+  "TEST71": {
+   "name": "TEST-71ME",
+   "cls": "TORP",
+   "tgt": "su",
+   "rng": 10,
+   "min": 0.5,
+   "spd": 40,
+   "pk": 0.7,
+   "dmg": 1000,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 2,
+   "rof": 15
+  },
+  "TLAM": {
+   "name": "RGM-109E Tomahawk Blk IV",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 900,
+   "min": 10,
+   "spd": 470,
+   "pk": 0.95,
+   "dmg": 450,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 5,
+   "rcs": 0.05
+  },
+  "UGM109": {
+   "name": "UGM-109E Tomahawk (sub-launched)",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 900,
+   "min": 10,
+   "spd": 470,
+   "pk": 0.95,
+   "dmg": 450,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 15,
+   "rcs": 0.05,
+   "name_fr": "UGM-109E Tomahawk (sous-marin)"
+  },
+  "UGM84": {
+   "name": "UGM-84 Harpoon (sub-launched)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 67,
+   "min": 3,
+   "spd": 470,
+   "pk": 0.85,
+   "dmg": 220,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 15,
+   "rcs": 0.1,
+   "name_fr": "UGM-84 Harpoon (sous-marin)"
+  },
+  "UGST": {
+   "name": "UGST Fizik-1",
+   "cls": "TORP",
+   "tgt": "su",
+   "rng": 27,
+   "min": 0.5,
+   "spd": 50,
+   "pk": 0.78,
+   "dmg": 1100,
+   "guid": "ACOU",
+   "prof": "torp",
+   "seek": 2.5,
+   "rof": 15
+  },
+  "URAN": {
+   "name": "3M24 Uran (SS-N-25)",
+   "cls": "ASCM",
+   "tgt": "s",
+   "rng": 70,
+   "min": 3,
+   "spd": 560,
+   "pk": 0.82,
+   "dmg": 145,
+   "guid": "RH",
+   "prof": "skim",
+   "seek": 10,
+   "rof": 3,
+   "rcs": 0.1
+  },
+  "VIKHR": {
+   "name": "9K121 Vikhr (anti-tank)",
+   "cls": "ATGM",
+   "tgt": "ls",
+   "rng": 5.4,
+   "min": 0.3,
+   "spd": 1100,
+   "pk": 0.75,
+   "dmg": 24,
+   "guid": "LASER",
+   "prof": "skim",
+   "rof": 5,
+   "name_fr": "9K121 Vikhr (antichar)"
+  },
+  "VLMICA": {
+   "name": "VL MICA (surface-to-air)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 11,
+   "min": 0.5,
+   "spd": 2100,
+   "pk": 0.75,
+   "pkm": 0.7,
+   "dmg": 15,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 6,
+   "rof": 2,
+   "name_fr": "VL MICA (sol-air)"
+  },
+  "ZIRCON": {
+   "name": "3M22 Tsirkon (SS-N-33)",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 500,
+   "min": 10,
+   "spd": 4800,
+   "pk": 0.85,
+   "dmg": 400,
+   "guid": "RH",
+   "prof": "high",
+   "seek": 20,
+   "rof": 5,
+   "rcs": 0.5
+  }
+ },
+ "platforms": {
+  "A-50U": {
+   "name": "A-50U Mainstay",
+   "nat": "VK",
+   "type": "air",
+   "cat": "aew",
+   "glyph": "W",
+   "model": "aew",
+   "spd": {
+    "loiter": 330,
+    "cruise": 400,
+    "mil": 430,
+    "ab": 430
+   },
+   "ceil": 39000,
+   "climb": 2000,
+   "turn": 3,
+   "acc": 3,
+   "fuel": 60000,
+   "burn": {
+    "loiter": 6500,
+    "cruise": 7500,
+    "mil": 9000,
+    "ab": 9000
+   },
+   "rcs": 80,
+   "agility": 0.05,
+   "dp": 35,
+   "sensors": [
+    "VEGA",
+    "GURZUF",
+    "VIS"
+   ],
+   "pts": 300,
+   "loadouts": [
+    {
+     "id": "AEW",
+     "name": "Airborne early warning",
+     "role": "AEW",
+     "w": {},
+     "ready": 90,
+     "name_fr": "Guet aérien"
+    }
+   ]
+  },
+  "A320": {
+   "name": "Airbus A320 (airliner)",
+   "nat": "CIV",
+   "type": "air",
+   "cat": "airliner",
+   "glyph": "C",
+   "model": "airliner",
+   "spd": {
+    "loiter": 280,
+    "cruise": 450,
+    "mil": 470,
+    "ab": 470
+   },
+   "ceil": 39000,
+   "climb": 2500,
+   "turn": 2.5,
+   "acc": 2,
+   "fuel": 18000,
+   "burn": {
+    "loiter": 1800,
+    "cruise": 2400,
+    "mil": 2700,
+    "ab": 2700
+   },
+   "rcs": 40,
+   "agility": 0,
+   "dp": 20,
+   "sensors": [
+    "WX"
+   ],
+   "pts": 100,
+   "loadouts": [
+    {
+     "id": "NONE",
+     "name": "Passengers",
+     "role": "NONE",
+     "w": {},
+     "ready": 60,
+     "name_fr": "Passagers"
+    }
+   ],
+   "name_fr": "Airbus A320 (ligne)"
+  },
+  "A330MRTT": {
+   "name": "A330 MRTT Phénix (tanker)",
+   "nat": "FR",
+   "type": "air",
+   "cat": "tanker",
+   "glyph": "K",
+   "model": "airliner",
+   "spd": {
+    "loiter": 280,
+    "cruise": 460,
+    "mil": 480,
+    "ab": 480
+   },
+   "ceil": 41000,
+   "climb": 2500,
+   "turn": 2.5,
+   "acc": 2,
+   "fuel": 111000,
+   "burn": {
+    "loiter": 4800,
+    "cruise": 5800,
+    "mil": 6500,
+    "ab": 6500
+   },
+   "rcs": 80,
+   "agility": 0.02,
+   "dp": 30,
+   "sensors": [
+    "RWR",
+    "VIS"
+   ],
+   "tanker": 50000,
+   "pts": 250,
+   "loadouts": [
+    {
+     "id": "TANK",
+     "name": "Air-to-air refueling (50 t transferable)",
+     "role": "TANKER",
+     "w": {},
+     "ready": 120,
+     "name_fr": "Ravitaillement en vol (50 t transférables)"
+    }
+   ],
+   "name_fr": "A330 MRTT Phénix (ravitailleur)"
+  },
+  "AIRBASE": {
+   "name": "Air base",
+   "nat": "—",
+   "type": "fac",
+   "cat": "airbase",
+   "glyph": "AB",
+   "model": "airbase",
+   "sym": "airbase",
+   "rcs": 50000,
+   "mast": 40,
+   "dp": 2500,
+   "sensors": [
+    "ATC",
+    "VIS"
+   ],
+   "hangar": {
+    "cap": 48,
+    "kind": "airbase",
+    "launch": 25
+   },
+   "pts": 600,
+   "name_fr": "Base aérienne"
+  },
+  "ATL2": {
+   "name": "Atlantique 2 STD6",
+   "nat": "FR",
+   "type": "air",
+   "cat": "mpa",
+   "glyph": "P",
+   "model": "mpa",
+   "spd": {
+    "loiter": 170,
+    "cruise": 300,
+    "mil": 340,
+    "ab": 340
+   },
+   "ceil": 30000,
+   "climb": 2500,
+   "turn": 3,
+   "acc": 3,
+   "fuel": 18500,
+   "burn": {
+    "loiter": 1100,
+    "cruise": 1700,
+    "mil": 2100,
+    "ab": 2100
+   },
+   "rcs": 40,
+   "agility": 0.05,
+   "dp": 26,
+   "buoys": 78,
+   "sensors": [
+    "SEARCHM",
+    "VIGILE",
+    "MAD",
+    "VIS"
+   ],
+   "pts": 180,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 4× MU90 + sonobuoys",
+     "role": "ASW",
+     "w": {
+      "MU90": 4
+     },
+     "ready": 90,
+     "name_fr": "Lutte ASM — 4× MU90 + bouées"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× AM39 + 2× MU90",
+     "role": "ASUW",
+     "w": {
+      "AM39": 2,
+      "MU90": 2
+     },
+     "ready": 90,
+     "name_fr": "Antinavire — 2× AM39 + 2× MU90"
+    }
+   ]
+  },
+  "BAL": {
+   "name": "Bal coastal battery (SS-C-6)",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "coastal",
+   "glyph": "SSM",
+   "model": "coastal",
+   "sym": "ssm",
+   "ech": "I",
+   "rcs": 200,
+   "mast": 50,
+   "dp": 130,
+   "sensors": [
+    "MONOLIT",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "URAN",
+     32
+    ]
+   ],
+   "pts": 300,
+   "name_fr": "Batterie côtière Bal (SS-C-6)"
+  },
+  "BASTION": {
+   "name": "Bastion-P coastal battery (SS-N-26)",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "coastal",
+   "glyph": "SSM",
+   "model": "coastal",
+   "sym": "ssm",
+   "ech": "I",
+   "rcs": 200,
+   "mast": 60,
+   "dp": 160,
+   "sensors": [
+    "MONOLIT",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "P800",
+     8
+    ]
+   ],
+   "pts": 400,
+   "name_fr": "Batterie côtière Bastion-P (SS-N-26)"
+  },
+  "BMP3-B": {
+   "name": "Mechanized battalion (BMP-3)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "mech",
+   "glyph": "MEC",
+   "model": "apc",
+   "sym": "mech",
+   "ech": "II",
+   "spd": {
+    "creep": 4,
+    "cruise": 13,
+    "max": 26
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 300,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     24
+    ],
+    [
+     "AUTOCAN",
+     60
+    ],
+    [
+     "MANPADS",
+     6
+    ]
+   ],
+   "pts": 140,
+   "name_fr": "Bataillon mécanisé (BMP-3)"
+  },
+  "BRF": {
+   "name": "Fleet replenishment ship (BRF)",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "aux",
+   "glyph": "AO",
+   "model": "merchant",
+   "len": 194,
+   "spd": {
+    "cruise": 15,
+    "max": 20
+   },
+   "turn": 1.2,
+   "acc": 0.15,
+   "rcs": 25000,
+   "noise": 1.2,
+   "mast": 100,
+   "dp": 2000,
+   "sensors": [
+    "SPS67",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "MISTRAL",
+     6
+    ]
+   ],
+   "pts": 250,
+   "unrep": 150,
+   "name_fr": "Bâtiment ravitailleur de forces (BRF)"
+  },
+  "BUK": {
+   "name": "Buk-M2 battery (SA-17)",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "sam",
+   "ech": "I",
+   "rcs": 200,
+   "mast": 60,
+   "dp": 160,
+   "sensors": [
+    "SNOWDRIFT",
+    "BUKFC",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "9M317",
+     16
+    ]
+   ],
+   "pts": 250,
+   "name_fr": "Batterie Buk-M2 (SA-17)"
+  },
+  "BUOY": {
+   "name": "Sonobuoy",
+   "nat": "—",
+   "type": "buoy",
+   "cat": "buoy",
+   "glyph": "b",
+   "model": "buoy",
+   "rcs": 0,
+   "dp": 1,
+   "sensors": [
+    "BUOY"
+   ],
+   "pts": 0,
+   "name_fr": "Bouée acoustique"
+  },
+  "BUYAN": {
+   "name": "Buyan-M-class missile corvette",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "corvette",
+   "glyph": "FS",
+   "model": "corvette",
+   "len": 75,
+   "spd": {
+    "cruise": 12,
+    "max": 25
+   },
+   "turn": 3.5,
+   "acc": 0.45,
+   "rcs": 900,
+   "noise": 0.9,
+   "mast": 70,
+   "dp": 400,
+   "decoys": 0.9,
+   "sensors": [
+    "POSITIV",
+    "GURZUF",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "3M14",
+     8
+    ],
+    [
+     "IGLA",
+     8
+    ],
+    [
+     "A190",
+     60
+    ],
+    [
+     "AK630",
+     30
+    ]
+   ],
+   "pts": 160,
+   "name_fr": "Corvette lance-missiles classe Buyan-M"
+  },
+  "CAESAR-B": {
+   "name": "Artillery battery (CAESAR)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "ART",
+   "model": "artillery",
+   "sym": "arty",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 16,
+    "max": 30
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 160,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "HOWITZER",
+     90
+    ]
+   ],
+   "pts": 140,
+   "name_fr": "Batterie d'artillerie (CAESAR)"
+  },
+  "CARGO": {
+   "name": "Container ship",
+   "nat": "CIV",
+   "type": "ship",
+   "cat": "merchant",
+   "glyph": "M",
+   "model": "merchant",
+   "len": 260,
+   "spd": {
+    "cruise": 16,
+    "max": 21
+   },
+   "turn": 1,
+   "acc": 0.15,
+   "rcs": 30000,
+   "noise": 1.4,
+   "mast": 120,
+   "dp": 2500,
+   "sensors": [
+    "NAVRAD",
+    "VIS"
+   ],
+   "pts": 80,
+   "name_fr": "Porte-conteneurs"
+  },
+  "CDG": {
+   "name": "Aircraft carrier Charles de Gaulle (R91)",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "cvn",
+   "glyph": "CVN",
+   "model": "carrier",
+   "len": 261,
+   "spd": {
+    "cruise": 20,
+    "max": 27
+   },
+   "turn": 1.2,
+   "acc": 0.25,
+   "rcs": 60000,
+   "noise": 1.1,
+   "mast": 150,
+   "dp": 6000,
+   "decoys": 0.85,
+   "sensors": [
+    "DRBJ11",
+    "ARABEL",
+    "VIGILE",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ASTER15",
+     32
+    ],
+    [
+     "MISTRAL",
+     12
+    ]
+   ],
+   "hangar": {
+    "cap": 40,
+    "kind": "carrier",
+    "launch": 40
+   },
+   "pts": 2000,
+   "name_fr": "Porte-avions Charles de Gaulle (R91)"
+  },
+  "DDG51": {
+   "name": "Arleigh Burke Flt IIA destroyer",
+   "nat": "US",
+   "type": "ship",
+   "cat": "ddg",
+   "glyph": "DDG",
+   "model": "destroyer",
+   "len": 155,
+   "spd": {
+    "cruise": 18,
+    "max": 31
+   },
+   "turn": 2.5,
+   "acc": 0.4,
+   "rcs": 5000,
+   "noise": 0.9,
+   "mast": 110,
+   "dp": 1400,
+   "decoys": 0.85,
+   "sensors": [
+    "SPY1D",
+    "SPS67",
+    "SLQ32",
+    "SQS53",
+    "TB37",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "SM-2",
+     40
+    ],
+    [
+     "SM-6",
+     16
+    ],
+    [
+     "ESSM",
+     32
+    ],
+    [
+     "TLAM",
+     8
+    ],
+    [
+     "MST",
+     8
+    ],
+    [
+     "ASROC",
+     8
+    ],
+    [
+     "HARPOON",
+     8
+    ],
+    [
+     "MK45",
+     60
+    ],
+    [
+     "PHALANX",
+     30
+    ],
+    [
+     "MK54",
+     6
+    ]
+   ],
+   "hangar": {
+    "cap": 2,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 400,
+   "name_fr": "Destroyer Arleigh Burke Flt IIA"
+  },
+  "DEPOT": {
+   "name": "Fuel / ammunition depot",
+   "nat": "—",
+   "type": "fac",
+   "cat": "depot",
+   "glyph": "DP",
+   "model": "depot",
+   "sym": "log",
+   "rcs": 5000,
+   "mast": 20,
+   "dp": 600,
+   "sensors": [],
+   "pts": 150,
+   "name_fr": "Dépôt de carburant / munitions"
+  },
+  "E-2D": {
+   "name": "E-2D Advanced Hawkeye",
+   "nat": "US",
+   "type": "air",
+   "cat": "aew",
+   "glyph": "W",
+   "model": "aew",
+   "carrier": 1,
+   "spd": {
+    "loiter": 260,
+    "cruise": 300,
+    "mil": 340,
+    "ab": 340
+   },
+   "ceil": 34000,
+   "climb": 3000,
+   "turn": 4,
+   "acc": 4,
+   "fuel": 5600,
+   "burn": {
+    "loiter": 800,
+    "cruise": 950,
+    "mil": 1200,
+    "ab": 1200
+   },
+   "rcs": 30,
+   "agility": 0.1,
+   "dp": 18,
+   "sensors": [
+    "APY9",
+    "ALQ217",
+    "VIS"
+   ],
+   "pts": 200,
+   "loadouts": [
+    {
+     "id": "AEW",
+     "name": "Airborne early warning",
+     "role": "AEW",
+     "w": {},
+     "ready": 60,
+     "name_fr": "Guet aérien"
+    }
+   ]
+  },
+  "E-3F": {
+   "name": "E-3F Sentry",
+   "nat": "FR",
+   "type": "air",
+   "cat": "aew",
+   "glyph": "W",
+   "model": "aew",
+   "spd": {
+    "loiter": 300,
+    "cruise": 360,
+    "mil": 460,
+    "ab": 460
+   },
+   "ceil": 40000,
+   "climb": 2500,
+   "turn": 3,
+   "acc": 3,
+   "fuel": 70000,
+   "burn": {
+    "loiter": 5500,
+    "cruise": 6500,
+    "mil": 8500,
+    "ab": 8500
+   },
+   "rcs": 60,
+   "agility": 0.05,
+   "dp": 30,
+   "sensors": [
+    "APY2",
+    "ALQ217",
+    "VIS"
+   ],
+   "pts": 300,
+   "loadouts": [
+    {
+     "id": "AEW",
+     "name": "Airborne early warning",
+     "role": "AEW",
+     "w": {},
+     "ready": 90,
+     "name_fr": "Guet aérien"
+    }
+   ]
+  },
+  "EA-18G": {
+   "name": "EA-18G Growler",
+   "nat": "US",
+   "type": "air",
+   "cat": "ew",
+   "glyph": "EW",
+   "model": "fighter",
+   "carrier": 1,
+   "spd": {
+    "loiter": 320,
+    "cruise": 460,
+    "mil": 560,
+    "ab": 1000
+   },
+   "ceil": 48000,
+   "climb": 25000,
+   "turn": 8,
+   "acc": 12,
+   "fuel": 8900,
+   "burn": {
+    "loiter": 1900,
+    "cruise": 2800,
+    "mil": 5800,
+    "ab": 17000
+   },
+   "rcs": 2,
+   "agility": 0.6,
+   "dp": 24,
+   "spj": 0.75,
+   "sensors": [
+    "APG79",
+    "ALQ217",
+    "ALQ99",
+    "VIS"
+   ],
+   "pts": 110,
+   "loadouts": [
+    {
+     "id": "EW",
+     "name": "Escort jamming — 2× AGM-88E + 2× AIM-120C-7",
+     "role": "SEAD",
+     "w": {
+      "AGM88E": 2,
+      "AIM-120C7": 2
+     },
+     "ready": 60,
+     "name_fr": "Brouillage d'escorte — 2× AGM-88E + 2× AIM-120C-7"
+    }
+   ]
+  },
+  "ESMSITE": {
+   "name": "SIGINT listening station",
+   "nat": "—",
+   "type": "fac",
+   "cat": "radar",
+   "glyph": "EW",
+   "model": "radar",
+   "sym": "ew",
+   "rcs": 100,
+   "mast": 50,
+   "dp": 80,
+   "sensors": [
+    "ESMGND",
+    "VIS"
+   ],
+   "pts": 150,
+   "name_fr": "Station d'écoute SIGINT"
+  },
+  "F-16C": {
+   "name": "F-16C Block 52+",
+   "nat": "AL",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 320,
+    "cruise": 470,
+    "mil": 590,
+    "ab": 1150
+   },
+   "ceil": 50000,
+   "climb": 35000,
+   "turn": 12,
+   "acc": 18,
+   "fuel": 5600,
+   "burn": {
+    "loiter": 1300,
+    "cruise": 2000,
+    "mil": 4200,
+    "ab": 13000
+   },
+   "rcs": 1.2,
+   "agility": 0.85,
+   "dp": 20,
+   "spj": 0.88,
+   "sensors": [
+    "APG68",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 70,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air defense — 4× AIM-120C-7 + 2× AIM-9X",
+     "role": "AAW",
+     "w": {
+      "AIM-120C7": 4,
+      "AIM-9X": 2
+     },
+     "ready": 40,
+     "name_fr": "Défense aérienne — 4× AIM-120C-7 + 2× AIM-9X"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× Harpoon + 2× AIM-120C-7 + 2× AIM-9X",
+     "role": "ASUW",
+     "w": {
+      "HARPOON": 2,
+      "AIM-120C7": 2,
+      "AIM-9X": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× Harpoon + 2× AIM-120C-7 + 2× AIM-9X"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 2× GBU-31 + 2× AIM-120C-7",
+     "role": "STRIKE",
+     "w": {
+      "GBU31": 2,
+      "AIM-120C7": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 2× GBU-31 + 2× AIM-120C-7"
+    },
+    {
+     "id": "SEAD",
+     "name": "SEAD — 2× AGM-88E + 2× AIM-120C-7",
+     "role": "SEAD",
+     "w": {
+      "AGM88E": 2,
+      "AIM-120C7": 2
+     },
+     "ready": 60
+    }
+   ]
+  },
+  "F-35A": {
+   "name": "F-35A Lightning II",
+   "nat": "US",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 330,
+    "cruise": 480,
+    "mil": 600,
+    "ab": 1050
+   },
+   "ceil": 50000,
+   "climb": 30000,
+   "turn": 9,
+   "acc": 15,
+   "fuel": 8300,
+   "burn": {
+    "loiter": 1700,
+    "cruise": 2400,
+    "mil": 5200,
+    "ab": 16000
+   },
+   "rcs": 0.005,
+   "agility": 0.7,
+   "dp": 22,
+   "spj": 0.85,
+   "sensors": [
+    "APG81",
+    "ASQ239",
+    "EOTS",
+    "VIS"
+   ],
+   "pts": 120,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× AIM-120D",
+     "role": "AAW",
+     "w": {
+      "AIM-120D": 4
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 4× AIM-120D"
+    },
+    {
+     "id": "AAW6",
+     "name": "Beast mode — 6× AIM-120D + 2× AIM-9X",
+     "role": "AAW",
+     "w": {
+      "AIM-120D": 6,
+      "AIM-9X": 2
+     },
+     "ready": 60,
+     "rcsMul": 40,
+     "name_fr": "Bestial air — 6× AIM-120D + 2× AIM-9X"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× JSM + 2× AIM-120D",
+     "role": "ASUW",
+     "w": {
+      "JSM": 2,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× JSM + 2× AIM-120D"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 2× GBU-31 + 2× AIM-120D",
+     "role": "STRIKE",
+     "w": {
+      "GBU31": 2,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 2× GBU-31 + 2× AIM-120D"
+    },
+    {
+     "id": "SDB",
+     "name": "Strike — 8× GBU-39 SDB + 2× AIM-120D",
+     "role": "STRIKE",
+     "w": {
+      "GBU39": 8,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 8× GBU-39 SDB + 2× AIM-120D"
+    },
+    {
+     "id": "SEAD",
+     "name": "SEAD — 2× AGM-88E + 2× AIM-120D",
+     "role": "SEAD",
+     "w": {
+      "AGM88E": 2,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "rcsMul": 20
+    }
+   ]
+  },
+  "F-35C": {
+   "name": "F-35C Lightning II",
+   "nat": "US",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "carrier": 1,
+   "spd": {
+    "loiter": 320,
+    "cruise": 470,
+    "mil": 590,
+    "ab": 1000
+   },
+   "ceil": 50000,
+   "climb": 28000,
+   "turn": 8,
+   "acc": 14,
+   "fuel": 9100,
+   "burn": {
+    "loiter": 1800,
+    "cruise": 2500,
+    "mil": 5300,
+    "ab": 16000
+   },
+   "rcs": 0.005,
+   "agility": 0.65,
+   "dp": 22,
+   "spj": 0.85,
+   "sensors": [
+    "APG81",
+    "ASQ239",
+    "EOTS",
+    "VIS"
+   ],
+   "pts": 130,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× AIM-120D",
+     "role": "AAW",
+     "w": {
+      "AIM-120D": 4
+     },
+     "ready": 50,
+     "name_fr": "Supériorité aérienne — 4× AIM-120D"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× JSM + 2× AIM-120D",
+     "role": "ASUW",
+     "w": {
+      "JSM": 2,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× JSM + 2× AIM-120D"
+    },
+    {
+     "id": "LRASM",
+     "name": "Heavy anti-ship — 2× LRASM + 2× AIM-120D",
+     "role": "ASUW",
+     "w": {
+      "LRASM": 2,
+      "AIM-120D": 2
+     },
+     "ready": 75,
+     "rcsMul": 30,
+     "name_fr": "Antinavire lourd — 2× LRASM + 2× AIM-120D"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 2× GBU-31 + 2× AIM-120D",
+     "role": "STRIKE",
+     "w": {
+      "GBU31": 2,
+      "AIM-120D": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 2× GBU-31 + 2× AIM-120D"
+    }
+   ]
+  },
+  "FA-18E": {
+   "name": "F/A-18E Super Hornet",
+   "nat": "US",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "carrier": 1,
+   "spd": {
+    "loiter": 320,
+    "cruise": 460,
+    "mil": 570,
+    "ab": 1030
+   },
+   "ceil": 50000,
+   "climb": 30000,
+   "turn": 10,
+   "acc": 14,
+   "fuel": 8900,
+   "burn": {
+    "loiter": 1800,
+    "cruise": 2700,
+    "mil": 5600,
+    "ab": 17000
+   },
+   "rcs": 1.5,
+   "agility": 0.75,
+   "dp": 24,
+   "spj": 0.85,
+   "sensors": [
+    "APG79",
+    "ALR67",
+    "VIS"
+   ],
+   "pts": 90,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 6× AIM-120C-7 + 2× AIM-9X",
+     "role": "AAW",
+     "w": {
+      "AIM-120C7": 6,
+      "AIM-9X": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 6× AIM-120C-7 + 2× AIM-9X"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 4× Harpoon + 2× AIM-120C-7 + 2× AIM-9X",
+     "role": "ASUW",
+     "w": {
+      "HARPOON": 4,
+      "AIM-120C7": 2,
+      "AIM-9X": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 4× Harpoon + 2× AIM-120C-7 + 2× AIM-9X"
+    },
+    {
+     "id": "LRASM",
+     "name": "Heavy anti-ship — 2× LRASM + 2× AIM-120C-7",
+     "role": "ASUW",
+     "w": {
+      "LRASM": 2,
+      "AIM-120C7": 2
+     },
+     "ready": 75,
+     "name_fr": "Antinavire lourd — 2× LRASM + 2× AIM-120C-7"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 4× GBU-31 + 2× AIM-120C-7 + 2× AIM-9X",
+     "role": "STRIKE",
+     "w": {
+      "GBU31": 4,
+      "AIM-120C7": 2,
+      "AIM-9X": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 4× GBU-31 + 2× AIM-120C-7 + 2× AIM-9X"
+    },
+    {
+     "id": "SEAD",
+     "name": "SEAD — 4× AGM-88E + 2× AIM-120C-7",
+     "role": "SEAD",
+     "w": {
+      "AGM88E": 4,
+      "AIM-120C7": 2
+     },
+     "ready": 60
+    }
+   ]
+  },
+  "FDI": {
+   "name": "Defense and intervention frigate (FDI)",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "ffg",
+   "glyph": "FFG",
+   "model": "frigate",
+   "len": 122,
+   "spd": {
+    "cruise": 15,
+    "max": 27
+   },
+   "turn": 3,
+   "acc": 0.4,
+   "rcs": 2000,
+   "noise": 0.6,
+   "mast": 95,
+   "dp": 800,
+   "decoys": 0.85,
+   "sensors": [
+    "HERAKLES",
+    "VIGILE",
+    "UMS4110",
+    "CAPTAS",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ASTER30",
+     16
+    ],
+    [
+     "MM40B3",
+     8
+    ],
+    [
+     "OTO76",
+     80
+    ],
+    [
+     "MU90",
+     12
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 280,
+   "name_fr": "Frégate de défense et d'intervention (FDI)"
+  },
+  "FREMM": {
+   "name": "FREMM frigate (Aquitaine)",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "ffg",
+   "glyph": "FFG",
+   "model": "frigate",
+   "len": 142,
+   "spd": {
+    "cruise": 15,
+    "max": 27
+   },
+   "turn": 2.8,
+   "acc": 0.4,
+   "rcs": 2500,
+   "noise": 0.55,
+   "mast": 100,
+   "dp": 900,
+   "decoys": 0.85,
+   "sensors": [
+    "HERAKLES",
+    "VIGILE",
+    "UMS4110",
+    "CAPTAS",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ASTER15",
+     8
+    ],
+    [
+     "ASTER30",
+     8
+    ],
+    [
+     "MDCN",
+     8
+    ],
+    [
+     "MM40B3",
+     8
+    ],
+    [
+     "OTO76",
+     80
+    ],
+    [
+     "MU90",
+     19
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 300,
+   "name_fr": "Frégate FREMM (Aquitaine)"
+  },
+  "GM400": {
+   "name": "Ground Master 400 search radar",
+   "nat": "FR",
+   "type": "fac",
+   "cat": "radar",
+   "glyph": "R",
+   "model": "radar",
+   "sym": "radar",
+   "rcs": 150,
+   "mast": 50,
+   "dp": 90,
+   "sensors": [
+    "GM400",
+    "VIS"
+   ],
+   "pts": 180,
+   "name_fr": "Radar de veille Ground Master 400"
+  },
+  "GORSHKOV": {
+   "name": "Admiral Gorshkov-class frigate",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "ffg",
+   "glyph": "FFG",
+   "model": "frigate",
+   "len": 135,
+   "spd": {
+    "cruise": 16,
+    "max": 29
+   },
+   "turn": 2.8,
+   "acc": 0.4,
+   "rcs": 3000,
+   "noise": 0.8,
+   "mast": 100,
+   "dp": 950,
+   "decoys": 0.85,
+   "sensors": [
+    "FREGATM2",
+    "POLIMENT",
+    "GURZUF",
+    "ZARYA",
+    "VINYETKA",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ZIRCON",
+     4
+    ],
+    [
+     "P800",
+     8
+    ],
+    [
+     "3M14",
+     4
+    ],
+    [
+     "9M96E2",
+     24
+    ],
+    [
+     "9M100",
+     32
+    ],
+    [
+     "A192",
+     60
+    ],
+    [
+     "PALASH",
+     40
+    ],
+    [
+     "PAKET",
+     8
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 550,
+   "name_fr": "Frégate classe Amiral Gorshkov"
+  },
+  "HORIZON": {
+   "name": "Horizon air-defense frigate",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "ddg",
+   "glyph": "DDG",
+   "model": "destroyer",
+   "len": 153,
+   "spd": {
+    "cruise": 18,
+    "max": 29
+   },
+   "turn": 2.6,
+   "acc": 0.4,
+   "rcs": 3500,
+   "noise": 0.8,
+   "mast": 110,
+   "dp": 1100,
+   "decoys": 0.85,
+   "sensors": [
+    "S1850",
+    "EMPAR",
+    "VIGILE",
+    "TMS4110",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ASTER30",
+     32
+    ],
+    [
+     "ASTER15",
+     16
+    ],
+    [
+     "MM40B3",
+     8
+    ],
+    [
+     "OTO76",
+     160
+    ],
+    [
+     "MU90",
+     4
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 380,
+   "name_fr": "Frégate de défense aérienne Horizon"
+  },
+  "HQ": {
+   "name": "Hardened command post",
+   "nat": "—",
+   "type": "fac",
+   "cat": "hq",
+   "glyph": "HQ",
+   "model": "bunker",
+   "sym": "hq",
+   "ech": "XX",
+   "rcs": 2000,
+   "mast": 20,
+   "dp": 900,
+   "sensors": [
+    "VIS",
+    "CBR"
+   ],
+   "pts": 350,
+   "name_fr": "Poste de commandement durci"
+  },
+  "IL-38N": {
+   "name": "Il-38N May",
+   "nat": "VK",
+   "type": "air",
+   "cat": "mpa",
+   "glyph": "P",
+   "model": "mpa",
+   "spd": {
+    "loiter": 220,
+    "cruise": 330,
+    "mil": 350,
+    "ab": 350
+   },
+   "ceil": 30000,
+   "climb": 2000,
+   "turn": 3,
+   "acc": 3,
+   "fuel": 26000,
+   "burn": {
+    "loiter": 1800,
+    "cruise": 2500,
+    "mil": 2900,
+    "ab": 2900
+   },
+   "rcs": 45,
+   "agility": 0.05,
+   "dp": 28,
+   "buoys": 144,
+   "sensors": [
+    "NOVELLA",
+    "GURZUF",
+    "MAD",
+    "VIS"
+   ],
+   "pts": 150,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 6× APR-3E + sonobuoys",
+     "role": "ASW",
+     "w": {
+      "APR3": 6
+     },
+     "ready": 90,
+     "name_fr": "Lutte ASM — 6× APR-3E + bouées"
+    }
+   ]
+  },
+  "IL-78M": {
+   "name": "Il-78M Midas (tanker)",
+   "nat": "VK",
+   "type": "air",
+   "cat": "tanker",
+   "glyph": "K",
+   "model": "airliner",
+   "spd": {
+    "loiter": 300,
+    "cruise": 410,
+    "mil": 440,
+    "ab": 440
+   },
+   "ceil": 39000,
+   "climb": 2000,
+   "turn": 2.5,
+   "acc": 2,
+   "fuel": 90000,
+   "burn": {
+    "loiter": 6000,
+    "cruise": 7000,
+    "mil": 8000,
+    "ab": 8000
+   },
+   "rcs": 90,
+   "agility": 0.02,
+   "dp": 32,
+   "sensors": [
+    "RWR",
+    "VIS"
+   ],
+   "tanker": 40000,
+   "pts": 200,
+   "loadouts": [
+    {
+     "id": "TANK",
+     "name": "Air-to-air refueling (40 t transferable)",
+     "role": "TANKER",
+     "w": {},
+     "ready": 120,
+     "name_fr": "Ravitaillement en vol (40 t transférables)"
+    }
+   ],
+   "name_fr": "Il-78M Midas (ravitailleur)"
+  },
+  "INF-B": {
+   "name": "Motorized infantry battalion",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "inf",
+   "glyph": "INF",
+   "model": "apc",
+   "sym": "inf",
+   "ech": "II",
+   "spd": {
+    "creep": 3,
+    "cruise": 10,
+    "max": 22
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 12,
+   "mast": 8,
+   "dp": 280,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     18
+    ],
+    [
+     "AUTOCAN",
+     20
+    ],
+    [
+     "MANPADS",
+     8
+    ]
+   ],
+   "pts": 120,
+   "name_fr": "Bataillon d'infanterie motorisée"
+  },
+  "INF-R": {
+   "name": "Motorized infantry battalion (BTR-82A)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "inf",
+   "glyph": "INF",
+   "model": "apc",
+   "sym": "inf",
+   "ech": "II",
+   "spd": {
+    "creep": 3,
+    "cruise": 10,
+    "max": 22
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 12,
+   "mast": 8,
+   "dp": 270,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     18
+    ],
+    [
+     "AUTOCAN",
+     20
+    ],
+    [
+     "MANPADS",
+     8
+    ]
+   ],
+   "pts": 110,
+   "name_fr": "Bataillon d'infanterie motorisée (BTR-82A)"
+  },
+  "KA-27PL": {
+   "name": "Ka-27PL Helix-A",
+   "nat": "VK",
+   "type": "air",
+   "cat": "helo",
+   "glyph": "H",
+   "model": "helo",
+   "carrier": 1,
+   "helo": 1,
+   "sym": "rotor",
+   "spd": {
+    "loiter": 80,
+    "cruise": 120,
+    "mil": 140,
+    "ab": 140
+   },
+   "ceil": 11000,
+   "climb": 1500,
+   "turn": 8,
+   "acc": 5,
+   "fuel": 2500,
+   "burn": {
+    "loiter": 550,
+    "cruise": 650,
+    "mil": 750,
+    "ab": 750
+   },
+   "rcs": 10,
+   "agility": 0.2,
+   "dp": 10,
+   "buoys": 36,
+   "sensors": [
+    "OSMINOG",
+    "VGS3",
+    "MAD",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 50,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 1× APR-3E",
+     "role": "ASW",
+     "w": {
+      "APR3": 1
+     },
+     "ready": 30,
+     "name_fr": "Lutte ASM — 1× APR-3E"
+    }
+   ]
+  },
+  "KA-52": {
+   "name": "Ka-52 Alligator",
+   "nat": "VK",
+   "type": "air",
+   "cat": "helo",
+   "glyph": "HA",
+   "model": "helo",
+   "helo": 1,
+   "sym": "rotor",
+   "spd": {
+    "loiter": 90,
+    "cruise": 145,
+    "mil": 160,
+    "ab": 165
+   },
+   "ceil": 14000,
+   "climb": 2200,
+   "turn": 11,
+   "acc": 6,
+   "fuel": 1500,
+   "burn": {
+    "loiter": 450,
+    "cruise": 560,
+    "mil": 650,
+    "ab": 650
+   },
+   "rcs": 5,
+   "agility": 0.4,
+   "dp": 14,
+   "sensors": [
+    "SAMSHIT",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 70,
+   "cm": {
+    "flare": 32,
+    "chaff": 16
+   },
+   "loadouts": [
+    {
+     "id": "ATK",
+     "name": "Anti-tank — 12× Vikhr + 30 mm cannon",
+     "role": "STRIKE",
+     "w": {
+      "VIKHR": 12,
+      "HELIGUN": 30
+     },
+     "ready": 25,
+     "name_fr": "Antichar — 12× Vikhr + canon 30 mm"
+    },
+    {
+     "id": "APP",
+     "name": "Fire support — S-8 rockets + 2× Igla-V",
+     "role": "STRIKE",
+     "w": {
+      "HELIROCK": 8,
+      "HELIGUN": 30,
+      "ATAM": 2
+     },
+     "ready": 25,
+     "name_fr": "Appui-feu — roquettes S-8 + 2× Igla-V"
+    }
+   ]
+  },
+  "KILO": {
+   "name": "Improved Kilo submarine (636.3)",
+   "nat": "VK",
+   "type": "sub",
+   "cat": "ssk",
+   "glyph": "SSK",
+   "model": "sub",
+   "len": 74,
+   "spd": {
+    "creep": 4,
+    "cruise": 8,
+    "max": 20
+   },
+   "turn": 3,
+   "acc": 0.25,
+   "rcs": 0,
+   "noise": 0.2,
+   "depthMax": 980,
+   "dp": 650,
+   "sensors": [
+    "MGK400",
+    "ESMSUB",
+    "PERISCOPE"
+   ],
+   "mounts": [
+    [
+     "TEST71",
+     12
+    ],
+    [
+     "3M54",
+     4
+    ]
+   ],
+   "pts": 450,
+   "name_fr": "Sous-marin Kilo amélioré (636.3)"
+  },
+  "LECLERC-B": {
+   "name": "Armored squadron (Leclerc XLR)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "armor",
+   "glyph": "BLD",
+   "model": "tank",
+   "sym": "armor",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 14,
+    "max": 30
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 25,
+   "mast": 10,
+   "dp": 420,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "TANKGUN",
+     120
+    ],
+    [
+     "AUTOCAN",
+     20
+    ]
+   ],
+   "pts": 220,
+   "name_fr": "Escadron blindé (Leclerc XLR)"
+  },
+  "LRU-B": {
+   "name": "Rocket artillery battery (LRU)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "LRM",
+   "model": "mlrs",
+   "sym": "rocket",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 15,
+    "max": 28
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 140,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "MLRS",
+     16
+    ]
+   ],
+   "pts": 160,
+   "name_fr": "Batterie de lance-roquettes (LRU)"
+  },
+  "M2000-5": {
+   "name": "Mirage 2000-5",
+   "nat": "AL",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 330,
+    "cruise": 480,
+    "mil": 600,
+    "ab": 1150
+   },
+   "ceil": 55000,
+   "climb": 35000,
+   "turn": 12,
+   "acc": 17,
+   "fuel": 5300,
+   "burn": {
+    "loiter": 1400,
+    "cruise": 2100,
+    "mil": 4300,
+    "ab": 13000
+   },
+   "rcs": 1.5,
+   "agility": 0.8,
+   "dp": 18,
+   "spj": 0.88,
+   "sensors": [
+    "RDY2",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 60,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air defense — 4× MICA EM + 2× MICA IR",
+     "role": "AAW",
+     "w": {
+      "MICA-EM": 4,
+      "MICA-IR": 2
+     },
+     "ready": 40,
+     "name_fr": "Défense aérienne — 4× MICA EM + 2× MICA IR"
+    }
+   ]
+  },
+  "MH-60R": {
+   "name": "MH-60R Seahawk",
+   "nat": "US",
+   "type": "air",
+   "cat": "helo",
+   "glyph": "H",
+   "model": "helo",
+   "carrier": 1,
+   "helo": 1,
+   "sym": "rotor",
+   "spd": {
+    "loiter": 80,
+    "cruise": 130,
+    "mil": 150,
+    "ab": 150
+   },
+   "ceil": 10000,
+   "climb": 1500,
+   "turn": 8,
+   "acc": 5,
+   "fuel": 1360,
+   "burn": {
+    "loiter": 420,
+    "cruise": 520,
+    "mil": 600,
+    "ab": 600
+   },
+   "rcs": 8,
+   "agility": 0.2,
+   "dp": 10,
+   "buoys": 25,
+   "sensors": [
+    "APS153",
+    "AQS22",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 60,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 2× Mk 54",
+     "role": "ASW",
+     "w": {
+      "MK54": 2
+     },
+     "ready": 30,
+     "name_fr": "Lutte ASM — 2× Mk 54"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-surface — 4× Hellfire",
+     "role": "ASUW",
+     "w": {
+      "AGM114": 4
+     },
+     "ready": 30,
+     "name_fr": "Antisurface — 4× Hellfire"
+    }
+   ]
+  },
+  "MIG-31BM": {
+   "name": "MiG-31BM Foxhound",
+   "nat": "VK",
+   "type": "air",
+   "cat": "interceptor",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 400,
+    "cruise": 540,
+    "mil": 800,
+    "ab": 1550
+   },
+   "ceil": 67000,
+   "climb": 40000,
+   "turn": 6,
+   "acc": 20,
+   "fuel": 16350,
+   "burn": {
+    "loiter": 4000,
+    "cruise": 5500,
+    "mil": 11000,
+    "ab": 30000
+   },
+   "rcs": 12,
+   "agility": 0.4,
+   "dp": 30,
+   "spj": 0.9,
+   "sensors": [
+    "ZASLON",
+    "L150",
+    "VIS"
+   ],
+   "pts": 90,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Intercept — 4× R-37M + 2× R-77-1",
+     "role": "AAW",
+     "w": {
+      "R-37M": 4,
+      "R-77-1": 2
+     },
+     "ready": 50,
+     "name_fr": "Interception — 4× R-37M + 2× R-77-1"
+    }
+   ]
+  },
+  "MSTA-B": {
+   "name": "Artillery battery (2S19 Msta-S)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "ART",
+   "model": "artillery",
+   "sym": "arty",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 13,
+    "max": 25
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 25,
+   "mast": 10,
+   "dp": 170,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "HOWITZER",
+     100
+    ]
+   ],
+   "pts": 130,
+   "name_fr": "Batterie d'artillerie (2S19 Msta-S)"
+  },
+  "NAVALBASE": {
+   "name": "Naval base",
+   "nat": "—",
+   "type": "fac",
+   "cat": "port",
+   "glyph": "NB",
+   "model": "port",
+   "sym": "port",
+   "rcs": 50000,
+   "mast": 40,
+   "dp": 3000,
+   "sensors": [
+    "VIS"
+   ],
+   "pts": 400,
+   "name_fr": "Base navale"
+  },
+  "NEBO": {
+   "name": "Nebo-M search radar",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "radar",
+   "glyph": "R",
+   "model": "radar",
+   "sym": "radar",
+   "rcs": 200,
+   "mast": 60,
+   "dp": 100,
+   "sensors": [
+    "NEBO",
+    "VIS"
+   ],
+   "pts": 200,
+   "name_fr": "Radar de veille Nebo-M"
+  },
+  "NH90": {
+   "name": "NH90 NFH Caïman Marine",
+   "nat": "FR",
+   "type": "air",
+   "cat": "helo",
+   "glyph": "H",
+   "model": "helo",
+   "carrier": 1,
+   "helo": 1,
+   "sym": "rotor",
+   "spd": {
+    "loiter": 80,
+    "cruise": 135,
+    "mil": 155,
+    "ab": 155
+   },
+   "ceil": 10000,
+   "climb": 1500,
+   "turn": 8,
+   "acc": 5,
+   "fuel": 2000,
+   "burn": {
+    "loiter": 450,
+    "cruise": 560,
+    "mil": 650,
+    "ab": 650
+   },
+   "rcs": 8,
+   "agility": 0.2,
+   "dp": 10,
+   "buoys": 20,
+   "sensors": [
+    "ENR",
+    "FLASH",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 60,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 2× MU90",
+     "role": "ASW",
+     "w": {
+      "MU90": 2
+     },
+     "ready": 30,
+     "name_fr": "Lutte ASM — 2× MU90"
+    }
+   ]
+  },
+  "NSMCDS": {
+   "name": "NSM coastal battery",
+   "nat": "AL",
+   "type": "fac",
+   "cat": "coastal",
+   "glyph": "SSM",
+   "model": "coastal",
+   "sym": "ssm",
+   "ech": "I",
+   "rcs": 150,
+   "mast": 50,
+   "dp": 120,
+   "sensors": [
+    "TRML",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "NSM",
+     12
+    ]
+   ],
+   "pts": 300,
+   "name_fr": "Batterie côtière NSM"
+  },
+  "P-8A": {
+   "name": "P-8A Poseidon",
+   "nat": "US",
+   "type": "air",
+   "cat": "mpa",
+   "glyph": "P",
+   "model": "mpa",
+   "spd": {
+    "loiter": 250,
+    "cruise": 440,
+    "mil": 490,
+    "ab": 490
+   },
+   "ceil": 41000,
+   "climb": 3500,
+   "turn": 3,
+   "acc": 3,
+   "fuel": 33800,
+   "burn": {
+    "loiter": 2600,
+    "cruise": 3600,
+    "mil": 4500,
+    "ab": 4500
+   },
+   "rcs": 40,
+   "agility": 0.05,
+   "dp": 30,
+   "buoys": 120,
+   "sensors": [
+    "APY10",
+    "ALQ240",
+    "VIS"
+   ],
+   "pts": 220,
+   "loadouts": [
+    {
+     "id": "ASW",
+     "name": "ASW — 5× Mk 54 + sonobuoys",
+     "role": "ASW",
+     "w": {
+      "MK54": 5
+     },
+     "ready": 90,
+     "name_fr": "Lutte ASM — 5× Mk 54 + bouées"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 4× Harpoon + 3× Mk 54",
+     "role": "ASUW",
+     "w": {
+      "HARPOON": 4,
+      "MK54": 3
+     },
+     "ready": 90,
+     "name_fr": "Antinavire — 4× Harpoon + 3× Mk 54"
+    },
+    {
+     "id": "LRS",
+     "name": "Heavy anti-ship — 4× LRASM",
+     "role": "ASUW",
+     "w": {
+      "LRASM": 4
+     },
+     "ready": 120,
+     "name_fr": "Antinavire lourd — 4× LRASM"
+    }
+   ]
+  },
+  "PANTSIR": {
+   "name": "Pantsir-S1 (SA-22)",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "samgun",
+   "ech": "•••",
+   "rcs": 60,
+   "mast": 25,
+   "dp": 70,
+   "sensors": [
+    "PANTSIRR",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "57E6",
+     12
+    ],
+    [
+     "PANTSIRGUN",
+     40
+    ]
+   ],
+   "pts": 120
+  },
+  "PASHIN": {
+   "name": "Replenishment oiler Akademik Pashin (Project 23130)",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "aux",
+   "glyph": "AO",
+   "model": "merchant",
+   "len": 130,
+   "spd": {
+    "cruise": 14,
+    "max": 16
+   },
+   "turn": 1.1,
+   "acc": 0.12,
+   "rcs": 28000,
+   "noise": 1.3,
+   "mast": 90,
+   "dp": 2200,
+   "sensors": [
+    "NAVRAD",
+    "VIS"
+   ],
+   "pts": 200,
+   "unrep": 60,
+   "name_fr": "Pétrolier-ravitailleur Akademik Pashin (projet 23130)"
+  },
+  "PATRIOT": {
+   "name": "Patriot PAC-3 battery",
+   "nat": "AL",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "sam",
+   "ech": "I",
+   "rcs": 300,
+   "mast": 30,
+   "dp": 170,
+   "sensors": [
+    "MPQ65",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "PAC3",
+     16
+    ],
+    [
+     "PAC2",
+     16
+    ]
+   ],
+   "pts": 400,
+   "name_fr": "Batterie Patriot PAC-3"
+  },
+  "PC-B": {
+   "name": "Brigade command post (mobile)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "cp",
+   "glyph": "PC",
+   "model": "apc",
+   "sym": "hq",
+   "ech": "X",
+   "spd": {
+    "creep": 4,
+    "cruise": 14,
+    "max": 30
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 30,
+   "mast": 25,
+   "dp": 120,
+   "sensors": [
+    "GNDVIS",
+    "BSR",
+    "CBR"
+   ],
+   "mounts": [
+    [
+     "AUTOCAN",
+     10
+    ],
+    [
+     "MANPADS",
+     4
+    ]
+   ],
+   "pts": 260,
+   "name_fr": "Poste de commandement de brigade (mobile)"
+  },
+  "PC-R": {
+   "name": "Brigade command post (mobile)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "cp",
+   "glyph": "PC",
+   "model": "apc",
+   "sym": "hq",
+   "ech": "X",
+   "spd": {
+    "creep": 4,
+    "cruise": 13,
+    "max": 28
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 30,
+   "mast": 25,
+   "dp": 120,
+   "sensors": [
+    "GNDVIS",
+    "BSR",
+    "CBR"
+   ],
+   "mounts": [
+    [
+     "AUTOCAN",
+     10
+    ],
+    [
+     "MANPADS",
+     4
+    ]
+   ],
+   "pts": 260,
+   "name_fr": "Poste de commandement de brigade (mobile)"
+  },
+  "RAFALE-C": {
+   "name": "Rafale C F4",
+   "nat": "FR",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 340,
+    "cruise": 480,
+    "mil": 610,
+    "ab": 1040
+   },
+   "ceil": 50000,
+   "climb": 33000,
+   "turn": 11.5,
+   "acc": 16,
+   "fuel": 7500,
+   "burn": {
+    "loiter": 1500,
+    "cruise": 2200,
+    "mil": 4600,
+    "ab": 14000
+   },
+   "rcs": 1,
+   "agility": 0.82,
+   "dp": 22,
+   "spj": 0.78,
+   "sensors": [
+    "RBE2",
+    "SPECTRA",
+    "OSF",
+    "VIS"
+   ],
+   "pts": 110,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× Meteor + 2× MICA IR",
+     "role": "AAW",
+     "w": {
+      "METEOR": 4,
+      "MICA-IR": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 4× Meteor + 2× MICA IR"
+    },
+    {
+     "id": "AAWM",
+     "name": "Air defense — 4× MICA EM + 2× MICA IR",
+     "role": "AAW",
+     "w": {
+      "MICA-EM": 4,
+      "MICA-IR": 2
+     },
+     "ready": 40,
+     "name_fr": "Défense aérienne — 4× MICA EM + 2× MICA IR"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× AM39 + 2× MICA EM",
+     "role": "ASUW",
+     "w": {
+      "AM39": 2,
+      "MICA-EM": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× AM39 + 2× MICA EM"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Deep strike — 2× SCALP-EG + 2× MICA",
+     "role": "STRIKE",
+     "w": {
+      "SCALP": 2,
+      "MICA-EM": 2
+     },
+     "ready": 75,
+     "name_fr": "Frappe profonde — 2× SCALP-EG + 2× MICA"
+    },
+    {
+     "id": "AASM",
+     "name": "Close air support — 6× AASM 250 + 4× MICA",
+     "role": "STRIKE",
+     "w": {
+      "AASM": 6,
+      "MICA-EM": 2,
+      "MICA-IR": 2
+     },
+     "ready": 60,
+     "name_fr": "Appui — 6× AASM 250 + 4× MICA"
+    }
+   ]
+  },
+  "RAFALE-M": {
+   "name": "Rafale M F4",
+   "nat": "FR",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "carrier": 1,
+   "spd": {
+    "loiter": 340,
+    "cruise": 480,
+    "mil": 600,
+    "ab": 1030
+   },
+   "ceil": 50000,
+   "climb": 32000,
+   "turn": 11,
+   "acc": 16,
+   "fuel": 6700,
+   "burn": {
+    "loiter": 1500,
+    "cruise": 2200,
+    "mil": 4600,
+    "ab": 14000
+   },
+   "rcs": 1,
+   "agility": 0.8,
+   "dp": 22,
+   "spj": 0.78,
+   "sensors": [
+    "RBE2",
+    "SPECTRA",
+    "OSF",
+    "VIS"
+   ],
+   "pts": 110,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× Meteor + 2× MICA IR",
+     "role": "AAW",
+     "w": {
+      "METEOR": 4,
+      "MICA-IR": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 4× Meteor + 2× MICA IR"
+    },
+    {
+     "id": "AAWM",
+     "name": "Air defense — 4× MICA EM + 2× MICA IR",
+     "role": "AAW",
+     "w": {
+      "MICA-EM": 4,
+      "MICA-IR": 2
+     },
+     "ready": 40,
+     "name_fr": "Défense aérienne — 4× MICA EM + 2× MICA IR"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 1× AM39 + 4× MICA EM",
+     "role": "ASUW",
+     "w": {
+      "AM39": 1,
+      "MICA-EM": 4
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 1× AM39 + 4× MICA EM"
+    },
+    {
+     "id": "ASUW2",
+     "name": "Anti-ship — 2× AM39 + 2× MICA EM",
+     "role": "ASUW",
+     "w": {
+      "AM39": 2,
+      "MICA-EM": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× AM39 + 2× MICA EM"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Deep strike — 2× SCALP-EG + 2× MICA",
+     "role": "STRIKE",
+     "w": {
+      "SCALP": 2,
+      "MICA-EM": 2
+     },
+     "ready": 75,
+     "name_fr": "Frappe profonde — 2× SCALP-EG + 2× MICA"
+    },
+    {
+     "id": "AASM",
+     "name": "Close air support — 6× AASM 250 + 4× MICA",
+     "role": "STRIKE",
+     "w": {
+      "AASM": 6,
+      "MICA-EM": 2,
+      "MICA-IR": 2
+     },
+     "ready": 60,
+     "name_fr": "Appui — 6× AASM 250 + 4× MICA"
+    }
+   ]
+  },
+  "RECON-B": {
+   "name": "Reconnaissance squadron (EBRC Jaguar)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "recon",
+   "glyph": "REC",
+   "model": "apc",
+   "sym": "recon",
+   "ech": "I",
+   "spd": {
+    "creep": 5,
+    "cruise": 20,
+    "max": 48
+   },
+   "turn": 25,
+   "acc": 4,
+   "rcs": 12,
+   "mast": 10,
+   "dp": 160,
+   "sensors": [
+    "RECONOPT",
+    "RECONR"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     12
+    ],
+    [
+     "AUTOCAN",
+     40
+    ]
+   ],
+   "pts": 110,
+   "name_fr": "Escadron de reconnaissance (EBRC Jaguar)"
+  },
+  "RECON-R": {
+   "name": "Reconnaissance company (BRM-3K)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "recon",
+   "glyph": "REC",
+   "model": "apc",
+   "sym": "recon",
+   "ech": "I",
+   "spd": {
+    "creep": 5,
+    "cruise": 18,
+    "max": 40
+   },
+   "turn": 25,
+   "acc": 4,
+   "rcs": 14,
+   "mast": 10,
+   "dp": 150,
+   "sensors": [
+    "RECONOPT",
+    "RECONR"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     8
+    ],
+    [
+     "AUTOCAN",
+     40
+    ]
+   ],
+   "pts": 100,
+   "name_fr": "Compagnie de reconnaissance (BRM-3K)"
+  },
+  "S400": {
+   "name": "S-400 Triumf battalion (SA-21)",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "sam",
+   "ech": "II",
+   "rcs": 400,
+   "mast": 80,
+   "dp": 300,
+   "sensors": [
+    "BIGBIRD",
+    "GRAVESTONE",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "48N6E3",
+     32
+    ],
+    [
+     "9M96E2",
+     16
+    ]
+   ],
+   "pts": 500,
+   "name_fr": "Bataillon S-400 Triumf (SA-21)"
+  },
+  "SAMPT": {
+   "name": "SAMP/T Mamba battery",
+   "nat": "FR",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "sam",
+   "ech": "I",
+   "rcs": 300,
+   "mast": 40,
+   "dp": 160,
+   "sensors": [
+    "ARABELS",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ASTER30",
+     24
+    ]
+   ],
+   "pts": 400,
+   "name_fr": "Batterie SAMP/T Mamba"
+  },
+  "SLAVA": {
+   "name": "Slava-class guided-missile cruiser",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "cg",
+   "glyph": "CG",
+   "model": "cruiser",
+   "len": 186,
+   "spd": {
+    "cruise": 18,
+    "max": 32
+   },
+   "turn": 2,
+   "acc": 0.35,
+   "rcs": 9000,
+   "noise": 1.1,
+   "mast": 120,
+   "dp": 1700,
+   "decoys": 0.9,
+   "sensors": [
+    "FREGAT",
+    "TOPDOME",
+    "GURZUF",
+    "PLATINA",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "P1000",
+     16
+    ],
+    [
+     "5V55RM",
+     64
+    ],
+    [
+     "9M33",
+     40
+    ],
+    [
+     "AK130",
+     60
+    ],
+    [
+     "AK630",
+     60
+    ],
+    [
+     "TEST71",
+     10
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 800,
+   "name_fr": "Croiseur lance-missiles classe Slava"
+  },
+  "STEREG": {
+   "name": "Steregushchiy-class corvette",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "corvette",
+   "glyph": "FS",
+   "model": "corvette",
+   "len": 105,
+   "spd": {
+    "cruise": 14,
+    "max": 26
+   },
+   "turn": 3.2,
+   "acc": 0.45,
+   "rcs": 1500,
+   "noise": 0.85,
+   "mast": 80,
+   "dp": 600,
+   "decoys": 0.85,
+   "sensors": [
+    "FURKE",
+    "PUMA",
+    "GURZUF",
+    "ZARYA",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "URAN",
+     8
+    ],
+    [
+     "9M96E2",
+     4
+    ],
+    [
+     "9M100",
+     8
+    ],
+    [
+     "A190",
+     80
+    ],
+    [
+     "AK630",
+     40
+    ],
+    [
+     "PAKET",
+     8
+    ]
+   ],
+   "hangar": {
+    "cap": 1,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 220,
+   "name_fr": "Corvette classe Steregushchiy"
+  },
+  "SU-30SM": {
+   "name": "Su-30SM Flanker-H",
+   "nat": "VK",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 350,
+    "cruise": 490,
+    "mil": 620,
+    "ab": 1150
+   },
+   "ceil": 57000,
+   "climb": 35000,
+   "turn": 11,
+   "acc": 16,
+   "fuel": 9400,
+   "burn": {
+    "loiter": 2300,
+    "cruise": 3300,
+    "mil": 6600,
+    "ab": 20000
+   },
+   "rcs": 4,
+   "agility": 0.8,
+   "dp": 26,
+   "spj": 0.85,
+   "sensors": [
+    "BARS",
+    "L150",
+    "OLS50",
+    "VIS"
+   ],
+   "pts": 90,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× R-77-1 + 2× R-27ER + 2× R-73M",
+     "role": "AAW",
+     "w": {
+      "R-77-1": 4,
+      "R-27ER": 2,
+      "R-73M": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 4× R-77-1 + 2× R-27ER + 2× R-73M"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× Kh-35U + 2× R-77-1 + 2× R-73M",
+     "role": "ASUW",
+     "w": {
+      "KH35": 2,
+      "R-77-1": 2,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× Kh-35U + 2× R-77-1 + 2× R-73M"
+    },
+    {
+     "id": "ASUW4",
+     "name": "Anti-ship — 4× Kh-35U + 2× R-73M",
+     "role": "ASUW",
+     "w": {
+      "KH35": 4,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 4× Kh-35U + 2× R-73M"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 4× KAB-500S + 2× R-77-1 + 2× R-73M",
+     "role": "STRIKE",
+     "w": {
+      "KAB500S": 4,
+      "R-77-1": 2,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 4× KAB-500S + 2× R-77-1 + 2× R-73M"
+    }
+   ]
+  },
+  "SU-34": {
+   "name": "Su-34 Fullback",
+   "nat": "VK",
+   "type": "air",
+   "cat": "attack",
+   "glyph": "A",
+   "model": "fighter",
+   "spd": {
+    "loiter": 340,
+    "cruise": 480,
+    "mil": 580,
+    "ab": 1050
+   },
+   "ceil": 50000,
+   "climb": 25000,
+   "turn": 8,
+   "acc": 12,
+   "fuel": 12100,
+   "burn": {
+    "loiter": 2500,
+    "cruise": 3500,
+    "mil": 7000,
+    "ab": 21000
+   },
+   "rcs": 5,
+   "agility": 0.55,
+   "dp": 30,
+   "spj": 0.8,
+   "sensors": [
+    "V004",
+    "KHIBINY",
+    "VIS"
+   ],
+   "pts": 100,
+   "loadouts": [
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 3× Kh-35U + 2× R-77-1 + 2× R-73M",
+     "role": "ASUW",
+     "w": {
+      "KH35": 3,
+      "R-77-1": 2,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 3× Kh-35U + 2× R-77-1 + 2× R-73M"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 6× KAB-500S + 2× R-73M",
+     "role": "STRIKE",
+     "w": {
+      "KAB500S": 6,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 6× KAB-500S + 2× R-73M"
+    },
+    {
+     "id": "LACM",
+     "name": "Standoff strike — 2× Kh-59MK2 + 2× R-73M",
+     "role": "STRIKE",
+     "w": {
+      "KH59": 2,
+      "R-73M": 2
+     },
+     "ready": 75,
+     "name_fr": "Frappe à distance — 2× Kh-59MK2 + 2× R-73M"
+    },
+    {
+     "id": "SEAD",
+     "name": "SEAD — 4× Kh-31PD + 2× R-73M",
+     "role": "SEAD",
+     "w": {
+      "KH31P": 4,
+      "R-73M": 2
+     },
+     "ready": 60
+    }
+   ]
+  },
+  "SU-35S": {
+   "name": "Su-35S Flanker-E",
+   "nat": "VK",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 360,
+    "cruise": 500,
+    "mil": 640,
+    "ab": 1300
+   },
+   "ceil": 59000,
+   "climb": 39000,
+   "turn": 12,
+   "acc": 18,
+   "fuel": 11500,
+   "burn": {
+    "loiter": 2200,
+    "cruise": 3200,
+    "mil": 6500,
+    "ab": 20000
+   },
+   "rcs": 3,
+   "agility": 0.85,
+   "dp": 26,
+   "spj": 0.8,
+   "sensors": [
+    "IRBIS",
+    "KHIBINY",
+    "OLS35",
+    "VIS"
+   ],
+   "pts": 100,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 6× R-77-1 + 2× R-73M",
+     "role": "AAW",
+     "w": {
+      "R-77-1": 6,
+      "R-73M": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 6× R-77-1 + 2× R-73M"
+    },
+    {
+     "id": "AAWL",
+     "name": "Long-range intercept — 2× R-37M + 4× R-77-1 + 2× R-73M",
+     "role": "AAW",
+     "w": {
+      "R-37M": 2,
+      "R-77-1": 4,
+      "R-73M": 2
+     },
+     "ready": 50,
+     "name_fr": "Interception lointaine — 2× R-37M + 4× R-77-1 + 2× R-73M"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× Kh-31AD + 4× R-77-1 + 2× R-73M",
+     "role": "ASUW",
+     "w": {
+      "KH31A": 2,
+      "R-77-1": 4,
+      "R-73M": 2
+     },
+     "ready": 60,
+     "name_fr": "Antinavire — 2× Kh-31AD + 4× R-77-1 + 2× R-73M"
+    },
+    {
+     "id": "SEAD",
+     "name": "SEAD — 2× Kh-31PD + 4× R-77-1",
+     "role": "SEAD",
+     "w": {
+      "KH31P": 2,
+      "R-77-1": 4
+     },
+     "ready": 60
+    }
+   ]
+  },
+  "SU-57": {
+   "name": "Su-57 Felon",
+   "nat": "VK",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 360,
+    "cruise": 520,
+    "mil": 660,
+    "ab": 1150
+   },
+   "ceil": 60000,
+   "climb": 40000,
+   "turn": 12,
+   "acc": 18,
+   "fuel": 10300,
+   "burn": {
+    "loiter": 2100,
+    "cruise": 3000,
+    "mil": 6200,
+    "ab": 19000
+   },
+   "rcs": 0.1,
+   "agility": 0.85,
+   "dp": 24,
+   "spj": 0.8,
+   "sensors": [
+    "N036",
+    "KHIBINY",
+    "OLS50",
+    "VIS"
+   ],
+   "pts": 150,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× R-77-1 + 2× R-73M (internal)",
+     "role": "AAW",
+     "w": {
+      "R-77-1": 4,
+      "R-73M": 2
+     },
+     "ready": 50,
+     "name_fr": "Supériorité aérienne — 4× R-77-1 + 2× R-73M (interne)"
+    },
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 2× Kh-31AD + 2× R-77-1",
+     "role": "ASUW",
+     "w": {
+      "KH31A": 2,
+      "R-77-1": 2
+     },
+     "ready": 60,
+     "rcsMul": 20,
+     "name_fr": "Antinavire — 2× Kh-31AD + 2× R-77-1"
+    }
+   ]
+  },
+  "SUFFREN": {
+   "name": "Suffren-class SSN (Barracuda)",
+   "nat": "FR",
+   "type": "sub",
+   "cat": "ssn",
+   "glyph": "SSN",
+   "model": "sub",
+   "len": 99,
+   "spd": {
+    "creep": 5,
+    "cruise": 12,
+    "max": 30
+   },
+   "turn": 2.6,
+   "acc": 0.3,
+   "rcs": 0,
+   "noise": 0.25,
+   "depthMax": 1150,
+   "dp": 800,
+   "sensors": [
+    "SUFFRENS",
+    "TB29",
+    "ESMSUB",
+    "PERISCOPE"
+   ],
+   "mounts": [
+    [
+     "F21",
+     20
+    ],
+    [
+     "SM39",
+     4
+    ],
+    [
+     "MDCN",
+     6
+    ]
+   ],
+   "pts": 650,
+   "name_fr": "SNA classe Suffren (Barracuda)"
+  },
+  "T90-B": {
+   "name": "Tank battalion (T-90M)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "armor",
+   "glyph": "BLD",
+   "model": "tank",
+   "sym": "armor",
+   "ech": "II",
+   "spd": {
+    "creep": 4,
+    "cruise": 13,
+    "max": 28
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 25,
+   "mast": 10,
+   "dp": 450,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "TANKGUN",
+     140
+    ],
+    [
+     "ATGM",
+     12
+    ]
+   ],
+   "pts": 220,
+   "name_fr": "Bataillon de chars (T-90M)"
+  },
+  "TANKER": {
+   "name": "Oil tanker",
+   "nat": "CIV",
+   "type": "ship",
+   "cat": "merchant",
+   "glyph": "M",
+   "model": "merchant",
+   "len": 245,
+   "spd": {
+    "cruise": 13,
+    "max": 16
+   },
+   "turn": 0.8,
+   "acc": 0.1,
+   "rcs": 40000,
+   "noise": 1.5,
+   "mast": 110,
+   "dp": 3500,
+   "sensors": [
+    "NAVRAD",
+    "VIS"
+   ],
+   "pts": 80,
+   "name_fr": "Pétrolier"
+  },
+  "TIGRE": {
+   "name": "EC665 Tigre HAD",
+   "nat": "FR",
+   "type": "air",
+   "cat": "helo",
+   "glyph": "HA",
+   "model": "helo",
+   "helo": 1,
+   "sym": "rotor",
+   "spd": {
+    "loiter": 90,
+    "cruise": 140,
+    "mil": 155,
+    "ab": 160
+   },
+   "ceil": 13000,
+   "climb": 2000,
+   "turn": 12,
+   "acc": 6,
+   "fuel": 1080,
+   "burn": {
+    "loiter": 380,
+    "cruise": 470,
+    "mil": 560,
+    "ab": 560
+   },
+   "rcs": 3,
+   "agility": 0.45,
+   "dp": 12,
+   "sensors": [
+    "STRIX",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 70,
+   "cm": {
+    "flare": 32,
+    "chaff": 16
+   },
+   "loadouts": [
+    {
+     "id": "ATK",
+     "name": "Anti-tank — 8× PARS 3 + 30 mm cannon",
+     "role": "STRIKE",
+     "w": {
+      "PARS3": 8,
+      "HELIGUN": 30
+     },
+     "ready": 25,
+     "name_fr": "Antichar — 8× PARS 3 + canon 30 mm"
+    },
+    {
+     "id": "APP",
+     "name": "Fire support — 2× rocket pods + 2× Mistral",
+     "role": "STRIKE",
+     "w": {
+      "HELIROCK": 8,
+      "HELIGUN": 30,
+      "ATAM": 2
+     },
+     "ready": 25,
+     "name_fr": "Appui-feu — 2× paniers de roquettes + 2× Mistral"
+    }
+   ]
+  },
+  "TOR-B": {
+   "name": "Tor-M2 battery (SA-15)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "shorad",
+   "glyph": "DSA",
+   "model": "sam",
+   "sym": "ad",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 14,
+    "max": 26
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 20,
+   "dp": 110,
+   "sensors": [
+    "TORR",
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "9M338",
+     16
+    ]
+   ],
+   "pts": 150,
+   "name_fr": "Batterie Tor-M2 (SA-15)"
+  },
+  "TORNADO-B": {
+   "name": "MRL battery (Tornado-G)",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "LRM",
+   "model": "mlrs",
+   "sym": "rocket",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 14,
+    "max": 27
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 140,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "MLRS",
+     18
+    ]
+   ],
+   "pts": 150,
+   "name_fr": "Batterie LRM (Tornado-G)"
+  },
+  "TU-22M3": {
+   "name": "Tu-22M3 Backfire-C",
+   "nat": "VK",
+   "type": "air",
+   "cat": "bomber",
+   "glyph": "B",
+   "model": "bomber",
+   "spd": {
+    "loiter": 400,
+    "cruise": 490,
+    "mil": 560,
+    "ab": 1080
+   },
+   "ceil": 43000,
+   "climb": 10000,
+   "turn": 3,
+   "acc": 6,
+   "fuel": 50000,
+   "burn": {
+    "loiter": 6000,
+    "cruise": 7500,
+    "mil": 11000,
+    "ab": 30000
+   },
+   "rcs": 40,
+   "agility": 0.15,
+   "dp": 45,
+   "spj": 0.85,
+   "sensors": [
+    "LENINETS",
+    "L150",
+    "VIS"
+   ],
+   "pts": 160,
+   "loadouts": [
+    {
+     "id": "ASUW",
+     "name": "Anti-ship — 3× Kh-32",
+     "role": "ASUW",
+     "w": {
+      "KH32": 3
+     },
+     "ready": 120,
+     "name_fr": "Antinavire — 3× Kh-32"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 3× Kh-32",
+     "role": "STRIKE",
+     "w": {
+      "KH32": 3
+     },
+     "ready": 120,
+     "name_fr": "Frappe — 3× Kh-32"
+    }
+   ]
+  },
+  "UDALOY": {
+   "name": "Udaloy I-class ASW destroyer",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "ddg",
+   "glyph": "DDG",
+   "model": "destroyer",
+   "len": 163,
+   "spd": {
+    "cruise": 18,
+    "max": 29
+   },
+   "turn": 2.2,
+   "acc": 0.35,
+   "rcs": 7000,
+   "noise": 1,
+   "mast": 110,
+   "dp": 1300,
+   "decoys": 0.9,
+   "sensors": [
+    "FREGAT",
+    "KINZHALR",
+    "GURZUF",
+    "POLINOM",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "RASTRUB",
+     8
+    ],
+    [
+     "9M330",
+     64
+    ],
+    [
+     "A190",
+     100
+    ],
+    [
+     "AK630",
+     40
+    ],
+    [
+     "TEST71",
+     8
+    ],
+    [
+     "RBU6000",
+     24
+    ]
+   ],
+   "hangar": {
+    "cap": 2,
+    "kind": "helideck",
+    "launch": 120
+   },
+   "pts": 450,
+   "name_fr": "Destroyer ASM classe Udaloy I"
+  },
+  "VBCI-B": {
+   "name": "Mechanized battalion (VBCI)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "mech",
+   "glyph": "MEC",
+   "model": "apc",
+   "sym": "mech",
+   "ech": "II",
+   "spd": {
+    "creep": 4,
+    "cruise": 14,
+    "max": 27
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 320,
+   "sensors": [
+    "GNDVIS",
+    "BSR"
+   ],
+   "mounts": [
+    [
+     "ATGM",
+     24
+    ],
+    [
+     "AUTOCAN",
+     60
+    ],
+    [
+     "MANPADS",
+     6
+    ]
+   ],
+   "pts": 160,
+   "name_fr": "Bataillon mécanisé (VBCI)"
+  },
+  "VIRGINIA": {
+   "name": "Virginia-class SSN Blk IV",
+   "nat": "US",
+   "type": "sub",
+   "cat": "ssn",
+   "glyph": "SSN",
+   "model": "sub",
+   "len": 115,
+   "spd": {
+    "creep": 5,
+    "cruise": 12,
+    "max": 33
+   },
+   "turn": 2.5,
+   "acc": 0.3,
+   "rcs": 0,
+   "noise": 0.24,
+   "depthMax": 1600,
+   "dp": 900,
+   "sensors": [
+    "BQQ10",
+    "TB29",
+    "ESMSUB",
+    "PERISCOPE"
+   ],
+   "mounts": [
+    [
+     "MK48",
+     26
+    ],
+    [
+     "UGM109",
+     12
+    ],
+    [
+     "UGM84",
+     4
+    ]
+   ],
+   "pts": 700,
+   "name_fr": "SNA classe Virginia Blk IV"
+  },
+  "VLMICA-B": {
+   "name": "VL MICA platoon (air defense)",
+   "nat": "AL",
+   "type": "gnd",
+   "cat": "shorad",
+   "glyph": "DSA",
+   "model": "sam",
+   "sym": "ad",
+   "ech": "•••",
+   "spd": {
+    "creep": 4,
+    "cruise": 15,
+    "max": 28
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 20,
+   "dp": 100,
+   "sensors": [
+    "SHORADR",
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "VLMICA",
+     16
+    ]
+   ],
+   "pts": 140,
+   "name_fr": "Section VL MICA (défense sol-air)"
+  },
+  "YASEN": {
+   "name": "Yasen-M-class SSGN",
+   "nat": "VK",
+   "type": "sub",
+   "cat": "ssgn",
+   "glyph": "SSGN",
+   "model": "sub",
+   "len": 130,
+   "spd": {
+    "creep": 5,
+    "cruise": 14,
+    "max": 31
+   },
+   "turn": 2.2,
+   "acc": 0.3,
+   "rcs": 0,
+   "noise": 0.3,
+   "depthMax": 1700,
+   "dp": 1100,
+   "sensors": [
+    "IRTYSH",
+    "VINYETKA",
+    "ESMSUB",
+    "PERISCOPE"
+   ],
+   "mounts": [
+    [
+     "UGST",
+     30
+    ],
+    [
+     "P800",
+     16
+    ],
+    [
+     "3M14",
+     16
+    ]
+   ],
+   "pts": 900,
+   "name_fr": "SSGN classe Yasen-M"
+  }
+ },
+ "labels": {
+  "categories": {
+   "en": {
+    "fighter": "Fighter",
+    "interceptor": "Interceptor",
+    "attack": "Attack aircraft",
+    "bomber": "Bomber",
+    "aew": "Airborne early warning",
+    "mpa": "Maritime patrol aircraft",
+    "helo": "Helicopter",
+    "ew": "Electronic warfare",
+    "airliner": "Airliner",
+    "tanker": "Tanker",
+    "buoy": "Buoy",
+    "surv": "Crew in distress",
+    "cvn": "Aircraft carrier",
+    "cg": "Cruiser",
+    "ddg": "Destroyer",
+    "ffg": "Frigate",
+    "corvette": "Corvette",
+    "aux": "Support ship",
+    "merchant": "Merchant ship",
+    "ssn": "Attack submarine",
+    "ssk": "Diesel-electric submarine",
+    "ssgn": "Guided-missile submarine",
+    "airbase": "Air base",
+    "sam": "SAM site",
+    "radar": "Radar station",
+    "coastal": "Coastal battery",
+    "port": "Naval base",
+    "hq": "Command post",
+    "depot": "Depot",
+    "mech": "Mechanized infantry",
+    "armor": "Armored unit",
+    "arty": "Artillery",
+    "shorad": "Short-range air defense",
+    "inf": "Infantry",
+    "recon": "Reconnaissance",
+    "cp": "Command post"
+   },
+   "fr": {
+    "fighter": "Chasseur",
+    "interceptor": "Intercepteur",
+    "attack": "Avion d'attaque",
+    "bomber": "Bombardier",
+    "aew": "Guet aérien embarqué",
+    "mpa": "Patrouilleur maritime",
+    "helo": "Hélicoptère",
+    "ew": "Guerre électronique",
+    "airliner": "Avion de ligne",
+    "tanker": "Ravitailleur en vol",
+    "buoy": "Bouée",
+    "surv": "Équipage en détresse",
+    "cvn": "Porte-avions",
+    "cg": "Croiseur",
+    "ddg": "Destroyer",
+    "ffg": "Frégate",
+    "corvette": "Corvette",
+    "aux": "Navire de soutien",
+    "merchant": "Navire marchand",
+    "ssn": "Sous-marin d'attaque",
+    "ssk": "Sous-marin classique",
+    "ssgn": "Sous-marin lance-missiles",
+    "airbase": "Base aérienne",
+    "sam": "Site sol-air",
+    "radar": "Station radar",
+    "coastal": "Batterie côtière",
+    "port": "Base navale",
+    "hq": "Poste de commandement",
+    "depot": "Dépôt",
+    "mech": "Infanterie mécanisée",
+    "armor": "Unité blindée",
+    "arty": "Artillerie",
+    "shorad": "Défense sol-air courte portée",
+    "inf": "Infanterie",
+    "recon": "Reconnaissance",
+    "cp": "Poste de commandement"
+   }
+  },
+  "weapon_classes": {
+   "en": {
+    "AAM": "Air-to-air missile",
+    "SAM": "Surface-to-air missile",
+    "ASCM": "Anti-ship missile",
+    "LACM": "Cruise missile",
+    "ARM": "Anti-radiation missile",
+    "BOMB": "Guided bomb",
+    "TORP": "Torpedo",
+    "ASW": "ASW weapon",
+    "GUN": "Shell",
+    "CIWS": "Shell",
+    "ATGM": "Anti-tank missile",
+    "ARTY": "Shells / rockets"
+   },
+   "fr": {
+    "AAM": "Missile air-air",
+    "SAM": "Missile sol-air",
+    "ASCM": "Missile antinavire",
+    "LACM": "Missile de croisière",
+    "ARM": "Missile antiradar",
+    "BOMB": "Bombe guidée",
+    "TORP": "Torpille",
+    "ASW": "Arme ASM",
+    "GUN": "Obus",
+    "CIWS": "Obus",
+    "ATGM": "Missile antichar",
+    "ARTY": "Obus / roquettes"
+   }
+  },
+  "roles": {
+   "en": {
+    "AAW": "Air defense",
+    "ASUW": "Anti-ship",
+    "STRIKE": "Land strike",
+    "SEAD": "SEAD",
+    "ASW": "ASW",
+    "AEW": "Airborne early warning",
+    "TANKER": "Refueling",
+    "NONE": "—"
+   },
+   "fr": {
+    "AAW": "Défense aérienne",
+    "ASUW": "Antinavire",
+    "STRIKE": "Frappe terrestre",
+    "SEAD": "SEAD",
+    "ASW": "Lutte ASM",
+    "AEW": "Guet aérien",
+    "TANKER": "Ravitaillement",
+    "NONE": "—"
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this toolkit in a publication or a video, please cite it as below."
+title: "Échiquier Toolkit: analysis and simulation tools for Échiquier: Theaters of Operations"
+type: software
+authors:
+  - name: "The Échiquier authors"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/kazkaz2900/echiquier-toolkit"
+keywords:
+  - wargame
+  - simulation
+  - naval warfare
+  - radar
+  - sonar
+  - Monte Carlo

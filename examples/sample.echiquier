@@ -1,0 +1,843 @@
+{
+ "v": 1,
+ "app": "echiquier",
+ "t": 1788260400,
+ "t0": 1788249600,
+ "tEnd": 1788271200,
+ "uid": 1009,
+ "player": "blue",
+ "weather": {
+  "clouds": 0.4,
+  "sea": 3
+ },
+ "scen": {
+  "id": "toolkit-sample",
+  "name": "Toolkit sample — Altheia strait patrol (synthetic)",
+  "theatre": {
+   "id": "altheia",
+   "name": "Altheia — Varkonia (fictional)"
+  }
+ },
+ "units": [
+  {
+   "id": "U1001",
+   "key": "FREMM",
+   "side": "blue",
+   "name": "Vigie (F801)",
+   "type": "ship",
+   "lat": 38.1,
+   "lon": 24.4,
+   "alt": 0,
+   "hdg": 45,
+   "spd": 15,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "active",
+   "dmg": 0,
+   "fuel": 0,
+   "buoys": 0,
+   "sensors": [
+    {
+     "k": "HERAKLES",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIGILE",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "UMS4110",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "CAPTAS",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "ASTER15",
+     "n": 6,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "ASTER30",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MDCN",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MM40B3",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "OTO76",
+     "n": 80,
+     "max": 80,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MU90",
+     "n": 19,
+     "max": 19,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": null,
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 0,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  },
+  {
+   "id": "U1002",
+   "key": "DDG51",
+   "side": "blue",
+   "name": "Sentinel (DDG-200)",
+   "type": "ship",
+   "lat": 38.02,
+   "lon": 24.47,
+   "alt": 0,
+   "hdg": 45,
+   "spd": 18,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "active",
+   "dmg": 0,
+   "fuel": 0,
+   "buoys": 0,
+   "sensors": [
+    {
+     "k": "SPY1D",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "SPS67",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "SLQ32",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "SQS53",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "TB37",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "SM-2",
+     "n": 40,
+     "max": 40,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "SM-6",
+     "n": 16,
+     "max": 16,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "ESSM",
+     "n": 26,
+     "max": 32,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "TLAM",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MST",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "ASROC",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "HARPOON",
+     "n": 4,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MK45",
+     "n": 60,
+     "max": 60,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "PHALANX",
+     "n": 30,
+     "max": 30,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MK54",
+     "n": 6,
+     "max": 6,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": null,
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 0,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  },
+  {
+   "id": "U1003",
+   "key": "NH90",
+   "side": "blue",
+   "name": "Caïman 21",
+   "type": "air",
+   "lat": 38.3,
+   "lon": 24.75,
+   "alt": 500,
+   "hdg": 0,
+   "spd": 110,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "active",
+   "dmg": 0,
+   "fuel": 2000,
+   "buoys": 20,
+   "sensors": [
+    {
+     "k": "ENR",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "FLASH",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "RWR",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "MU90",
+     "n": 1,
+     "max": 2,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": "ASW",
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 0,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  },
+  {
+   "id": "U1004",
+   "key": "RAFALE-M",
+   "side": "blue",
+   "name": "Marlin 1",
+   "type": "air",
+   "lat": 38.6,
+   "lon": 24.9,
+   "alt": 0,
+   "hdg": 60,
+   "spd": 0,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "parked",
+   "dmg": 0,
+   "fuel": 1800,
+   "buoys": 0,
+   "sensors": [
+    {
+     "k": "RBE2",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "SPECTRA",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "OSF",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "METEOR",
+     "n": 2,
+     "max": 4,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "MICA-IR",
+     "n": 2,
+     "max": 2,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": "AAW",
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 0,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  },
+  {
+   "id": "U1006",
+   "key": "STEREG",
+   "side": "red",
+   "name": "Groza",
+   "type": "ship",
+   "lat": 38.95,
+   "lon": 25.55,
+   "alt": 0,
+   "hdg": 230,
+   "spd": 12,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "active",
+   "dmg": 330,
+   "fuel": 0,
+   "buoys": 0,
+   "sensors": [
+    {
+     "k": "FURKE",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "PUMA",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "GURZUF",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "ZARYA",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "URAN",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "9M96E2",
+     "n": 4,
+     "max": 4,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "9M100",
+     "n": 5,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "A190",
+     "n": 80,
+     "max": 80,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "AK630",
+     "n": 34,
+     "max": 40,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "PAKET",
+     "n": 8,
+     "max": 8,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": null,
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 1,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  },
+  {
+   "id": "U1008",
+   "key": "SU-30SM",
+   "side": "red",
+   "name": "Falcon 11",
+   "type": "air",
+   "lat": 39.3,
+   "lon": 25.9,
+   "alt": 25000,
+   "hdg": 225,
+   "spd": 490,
+   "thr": "cruise",
+   "dspd": null,
+   "desAlt": 0,
+   "route": [],
+   "status": "active",
+   "dmg": 0,
+   "fuel": 9400,
+   "buoys": 0,
+   "sensors": [
+    {
+     "k": "BARS",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "L150",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "OLS50",
+     "on": true,
+     "dead": false
+    },
+    {
+     "k": "VIS",
+     "on": true,
+     "dead": false
+    }
+   ],
+   "mounts": [
+    {
+     "w": "KH35",
+     "n": 0,
+     "max": 2,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "R-77-1",
+     "n": 0,
+     "max": 2,
+     "next": 0,
+     "dead": false
+    },
+    {
+     "w": "R-73M",
+     "n": 2,
+     "max": 2,
+     "next": 0,
+     "dead": false
+    }
+   ],
+   "host": null,
+   "hosted": [],
+   "queue": [],
+   "loadout": "ASUW",
+   "mission": null,
+   "task": null,
+   "doctrine": {},
+   "fires": 0,
+   "flood": 0,
+   "gnd": 0,
+   "seabed": 9999,
+   "sonarAct": false
+  }
+ ],
+ "weapons": [],
+ "sides": [
+  {
+   "id": "blue",
+   "name": "Allied task group",
+   "color": "#3d8bfd",
+   "ai": false,
+   "rel": {
+    "red": "H"
+   },
+   "doctrine": {},
+   "contacts": [
+    {
+     "id": "U1006",
+     "num": 1,
+     "dom": "surf",
+     "first": 1788258600,
+     "last": 1788260400,
+     "cls": 2,
+     "ident": "STEREG",
+     "post": "H",
+     "manual": null,
+     "unc": 0.5,
+     "lat": 38.95,
+     "lon": 25.55,
+     "alt": 0,
+     "hdg": 230,
+     "spd": 12,
+     "motion": true,
+     "ex": 0,
+     "ey": 0,
+     "lost": false,
+     "qs": "",
+     "emit": false,
+     "isWpn": false
+    },
+    {
+     "id": "U1008",
+     "num": 1,
+     "dom": "air",
+     "first": 1788258600,
+     "last": 1788260400,
+     "cls": 2,
+     "ident": "SU-30SM",
+     "post": "H",
+     "manual": null,
+     "unc": 0.5,
+     "lat": 39.3,
+     "lon": 25.9,
+     "alt": 25000,
+     "hdg": 225,
+     "spd": 490,
+     "motion": true,
+     "ex": 0,
+     "ey": 0,
+     "lost": false,
+     "qs": "",
+     "emit": false,
+     "isWpn": false
+    }
+   ],
+   "score": 430,
+   "prof": "veteran",
+   "losses": [
+    {
+     "t": 1788253900,
+     "name": "Marlin 2",
+     "key": "RAFALE-M",
+     "why": "shot down (R-77-1)"
+    }
+   ],
+   "kills": [
+    {
+     "t": 1788252000,
+     "name": "Falcon 12",
+     "key": "SU-30SM"
+    },
+    {
+     "t": 1788255700,
+     "name": "B-500",
+     "key": "KILO"
+    }
+   ],
+   "expended": {
+    "ESSM": 6,
+    "ASTER15": 2,
+    "METEOR": 4,
+    "MU90": 1,
+    "HARPOON": 4
+   },
+   "cnum": {},
+   "brief": "",
+   "passive": false,
+   "keyUnits": [],
+   "playable": true
+  },
+  {
+   "id": "red",
+   "name": "Varkonian navy",
+   "color": "#e5484d",
+   "ai": true,
+   "rel": {
+    "blue": "H"
+   },
+   "doctrine": {},
+   "contacts": [
+    {
+     "id": "U1002",
+     "num": 1,
+     "dom": "surf",
+     "first": 1788258600,
+     "last": 1788260400,
+     "cls": 2,
+     "ident": "DDG51",
+     "post": "H",
+     "manual": null,
+     "unc": 0.5,
+     "lat": 38.02,
+     "lon": 24.47,
+     "alt": 0,
+     "hdg": 45,
+     "spd": 18,
+     "motion": true,
+     "ex": 0,
+     "ey": 0,
+     "lost": false,
+     "qs": "",
+     "emit": false,
+     "isWpn": false
+    }
+   ],
+   "score": -430,
+   "prof": "regular",
+   "losses": [
+    {
+     "t": 1788252000,
+     "name": "Falcon 12",
+     "key": "SU-30SM",
+     "why": "shot down (METEOR)"
+    },
+    {
+     "t": 1788255700,
+     "name": "B-500",
+     "key": "KILO",
+     "why": "sunk (MU90)"
+    }
+   ],
+   "kills": [
+    {
+     "t": 1788253900,
+     "name": "Marlin 2",
+     "key": "RAFALE-M"
+    }
+   ],
+   "expended": {
+    "KH35": 4,
+    "R-77-1": 2,
+    "9M100": 3,
+    "AK630": 6
+   },
+   "cnum": {},
+   "brief": "",
+   "passive": false,
+   "keyUnits": [],
+   "playable": true
+  }
+ ],
+ "missions": [
+  {
+   "id": "M1",
+   "name": "North screen",
+   "side": "blue",
+   "type": "patrol",
+   "sub": "aaw",
+   "active": true,
+   "units": [
+    "U1004",
+    "U1005"
+   ]
+  }
+ ],
+ "events": [],
+ "sats": null,
+ "satC": null,
+ "logi": null,
+ "msgs": [
+  {
+   "t": 1788249600,
+   "cat": "sys",
+   "text": "Scenario start. Weather: sea state 3, clouds 40 %.",
+   "id": null
+  },
+  {
+   "t": 1788250500,
+   "cat": "alert",
+   "text": "New air contact A1: 2 × Su-30SM Flanker-H, bearing 045, 95 nm, closing.",
+   "id": null
+  },
+  {
+   "t": 1788251100,
+   "cat": "msn",
+   "text": "Marlin 1 and Marlin 2 assigned to the CAP mission 'North screen'.",
+   "id": null
+  },
+  {
+   "t": 1788251700,
+   "cat": "alert",
+   "text": "Vampire! Vampire! 4 × Kh-35U inbound, bearing 040, 38 nm.",
+   "id": null
+  },
+  {
+   "t": 1788251820,
+   "cat": "kill",
+   "text": "4 inbound missiles destroyed by the task group's air defense.",
+   "id": null
+  },
+  {
+   "t": 1788252000,
+   "cat": "kill",
+   "text": "Falcon 12 (Su-30SM) shot down by a Meteor from Marlin 1.",
+   "id": null
+  },
+  {
+   "t": 1788253900,
+   "cat": "loss",
+   "text": "Marlin 2 (Rafale M) lost: shot down by an R-77-1.",
+   "id": null
+  },
+  {
+   "t": 1788254100,
+   "cat": "alert",
+   "text": "Submarine contact S1 (passive, towed array): Kilo class, bearing 095, 14 nm.",
+   "id": null
+  },
+  {
+   "t": 1788255700,
+   "cat": "kill",
+   "text": "B-500 (Kilo) sunk by an MU90 from Caïman 21.",
+   "id": null
+  },
+  {
+   "t": 1788258000,
+   "cat": "dmg",
+   "text": "Groza hit by a Harpoon: fire on board, speed reduced.",
+   "id": null
+  }
+ ],
+ "dead": [
+  {
+   "name": "Marlin 2",
+   "key": "RAFALE-M",
+   "side": "blue",
+   "dT": 1788260400
+  },
+  {
+   "name": "B-500",
+   "key": "KILO",
+   "side": "red",
+   "dT": 1788260400
+  },
+  {
+   "name": "Falcon 12",
+   "key": "SU-30SM",
+   "side": "red",
+   "dT": 1788260400
+  }
+ ],
+ "marks": []
+}
