@@ -3,7 +3,7 @@ message: "If you use this toolkit in a publication or a video, please cite it as
 title: "Échiquier Toolkit: analysis and simulation tools for Échiquier: Theaters of Operations"
 type: software
 authors:
-  - name: "The Échiquier authors"
+  - alias: "kazkaz2900"
 version: 1.0.0
 date-released: 2026-12-15
 license: MIT

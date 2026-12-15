@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Analysis and simulation toolkit for the wargame Échiquier: Theaters of Operations — sensors, weapons, Monte-Carlo raids and air combat, TMA, after-action reports."
 readme = "README.md"
 license = { file = "LICENSE" }
-authors = [{ name = "The Échiquier authors" }]
+authors = [{ name = "kazkaz2900" }]
 requires-python = ">=3.9"
 dependencies = []
 keywords = ["wargame", "simulation", "naval", "radar", "sonar", "monte-carlo", "target-motion-analysis", "military-simulation"]
