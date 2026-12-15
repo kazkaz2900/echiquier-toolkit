@@ -7,6 +7,8 @@
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+**Get the game:** [Échiquier: Theaters of Operations on itch.io](https://kazkaz2900.itch.io/echiquier-theaters-of-operations)
+
 *[Version française](README.fr.md)*
 
 The toolkit brings the game's combat model to Python. It covers:
@@ -295,7 +297,7 @@ docs/                 models, CLI reference, save format, database pages
 ## Limits
 
 * The toolkit contains neither the game nor any of its assets (map, 3D models, scenarios, campaign,
-  interface). You need the game itself to play.
+  interface). You need [the game itself](https://kazkaz2900.itch.io/echiquier-theaters-of-operations) to play.
 * The database values and rules are those of the game. They are tuned for gameplay, drawn from open
   sources, and simplified. They are **not** real-world performance data.
 * The Monte-Carlo engines run the game's rules in a reduced world: flat sea, no terrain, one

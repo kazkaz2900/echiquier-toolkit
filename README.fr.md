@@ -7,6 +7,8 @@
 ![Dépendances](https://img.shields.io/badge/d%C3%A9pendances-aucune-brightgreen)
 [![Licence : MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
+**Le jeu :** [Échiquier: Theaters of Operations sur itch.io](https://kazkaz2900.itch.io/echiquier-theaters-of-operations)
+
 *[English version](README.md)*
 
 Le toolkit porte en Python le modèle de combat du jeu. Il couvre :
@@ -98,6 +100,7 @@ avec macOS) ou Node.js. Il enregistre des résultats de référence dans `tests/
 ## Limites
 
 * Le toolkit ne contient ni le jeu ni ses ressources : carte, modèles 3D, scénarios, campagne, interface.
+  Pour jouer, il faut [le jeu lui-même](https://kazkaz2900.itch.io/echiquier-theaters-of-operations).
 * Les valeurs de la base et les règles sont celles du jeu. Elles sont équilibrées pour le jeu, issues de
   sources ouvertes et simplifiées : ce ne sont **pas** des performances réelles.
 * Les simulateurs Monte-Carlo appliquent les règles du jeu dans un monde réduit : mer plate, pas de relief,

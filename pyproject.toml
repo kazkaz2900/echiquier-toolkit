@@ -32,6 +32,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://github.com/kazkaz2900/echiquier-toolkit"
+Game = "https://kazkaz2900.itch.io/echiquier-theaters-of-operations"
 Documentation = "https://github.com/kazkaz2900/echiquier-toolkit/tree/main/docs"
 Issues = "https://github.com/kazkaz2900/echiquier-toolkit/issues"
 Changelog = "https://github.com/kazkaz2900/echiquier-toolkit/blob/main/CHANGELOG.md"
