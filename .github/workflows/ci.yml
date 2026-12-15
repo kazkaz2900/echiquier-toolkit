@@ -13,15 +13,13 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        python: ["3.10", "3.11", "3.12", "3.13"]
         include:
-          - os: macos-latest
-            python: "3.13"
           - os: windows-latest
             python: "3.13"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - name: Install
@@ -37,12 +35,29 @@ jobs:
           echiquier bvr --blue RAFALE-M:2 --red SU-35S:2 --runs 10
           echiquier aar examples/sample.echiquier
 
+  python39:
+    # Python 3.9 is the version shipped with Apple's Command Line Tools; the hosted Ubuntu
+    # images no longer provide it, so it runs in the official Docker image.
+    name: Python 3.9 · container
+    runs-on: ubuntu-latest
+    container: python:3.9-slim
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install
+        run: python -m pip install -e .
+      - name: Unit and parity tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Command-line smoke test
+        run: |
+          echiquier info
+          echiquier salvo --ships FREMM --raid P800:8 --runs 20
+
   docs:
     name: Generated files are up to date
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - name: Regenerate database pages and sample saves
