@@ -37,14 +37,17 @@ jobs:
 
   python39:
     # Python 3.9 is the version shipped with Apple's Command Line Tools; the hosted Ubuntu
-    # images no longer provide it, so it runs in the official Docker image.
-    name: Python 3.9 · container
+    # images no longer provide it, so uv installs a standalone build.
+    name: Python 3.9 · uv
     runs-on: ubuntu-latest
-    container: python:3.9-slim
     steps:
       - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.9"
+          activate-environment: true
       - name: Install
-        run: python -m pip install -e .
+        run: uv pip install -e .
       - name: Unit and parity tests
         run: python -m unittest discover -s tests -t . -v
       - name: Command-line smoke test
