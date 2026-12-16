@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- Packaging: the license is declared as an SPDX expression (`license = "MIT"`), as setuptools now requires.
+- Python 3.14 is tested and supported.
+
 ## [1.0.0] — 2026-12-15
 
 First public release, matching *Échiquier: Theaters of Operations* 1.1.
@@ -18,3 +24,6 @@ First public release, matching *Échiquier: Theaters of Operations* 1.1.
 - `echiquier` command-line interface with text, Markdown, CSV and JSON output.
 - Parity tests against the game's own JavaScript (JavaScriptCore or Node.js).
 - Documentation: models, CLI reference, save format, generated database pages.
+
+[Unreleased]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/kazkaz2900/echiquier-toolkit/releases/tag/v1.0.0

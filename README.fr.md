@@ -3,7 +3,7 @@
 **Boîte à outils d'analyse et de simulation pour *Échiquier: Theaters of Operations*, wargame moderne aéronaval et terrestre.**
 
 [![CI](https://github.com/kazkaz2900/echiquier-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/kazkaz2900/echiquier-toolkit/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%E2%80%933.13-blue)
+![Python](https://img.shields.io/badge/python-3.9%E2%80%933.14-blue)
 ![Dépendances](https://img.shields.io/badge/d%C3%A9pendances-aucune-brightgreen)
 [![Licence : MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 

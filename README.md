@@ -3,7 +3,7 @@
 **Analysis and simulation toolkit for *Échiquier: Theaters of Operations*, a modern naval, air and land wargame.**
 
 [![CI](https://github.com/kazkaz2900/echiquier-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/kazkaz2900/echiquier-toolkit/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%E2%80%933.13-blue)
+![Python](https://img.shields.io/badge/python-3.9%E2%80%933.14-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 

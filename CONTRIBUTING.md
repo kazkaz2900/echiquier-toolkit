@@ -11,7 +11,7 @@ pip install -e .
 python -m unittest discover -s tests -t .      # or: pytest
 ```
 
-The package has no dependencies and supports Python 3.9 to 3.13. Please keep it that way: use the
+The package has no dependencies and supports Python 3.9 to 3.14. Please keep it that way: use the
 standard library only.
 
 ## Ground rules
