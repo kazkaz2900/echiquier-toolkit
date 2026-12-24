@@ -38,6 +38,10 @@ def _dist(a_lat: float, a_lon: float, b_lat: float, b_lon: float) -> float:
     dx = (b_lon - a_lon) * 60 * math.cos((a_lat + b_lat) * 0.5 * D2R)
     return math.sqrt(dx * dx + dy * dy)
 
+# Game 1.2: above the waterline, a missile or a bomb wrecks systems and starts fires more than it sinks the ship
+ABOVE_WATER_CLASSES = ("ASCM", "ARM", "BOMB", "LACM")
+ABOVE_WATER_HULL = 0.65
+
 
 def _brg(a_lat: float, a_lon: float, b_lat: float, b_lon: float) -> float:
     dy = (b_lat - a_lat) * 60
@@ -555,16 +559,16 @@ class SalvoEngine:
             self.res.hits += 1
             ship.hits += 1
             self.log(f"{wd.name} {w.id} HITS {ship.name} ({amount:.0f} dp)")
-            self._apply_damage(ship, amount)
+            self._apply_damage(ship, amount, wd.cls)
         else:
             self.res.spoofed += 1
             self.log(f"{wd.name} {w.id} misses {ship.name}{' (decoyed)' if w.cm else ''}")
         self._remove(w, "impact")
 
-    def _apply_damage(self, s: _Ship, amount: float) -> None:
+    def _apply_damage(self, s: _Ship, amount: float, cls: str = "ASCM") -> None:
         if s.dead:
             return
-        s.hull.dmg += amount
+        s.hull.dmg += amount * (ABOVE_WATER_HULL if cls in ABOVE_WATER_CLASSES else 1)
         if s.hull.frac >= 1:
             self._kill(s, "destroyed by missile hits")
             return

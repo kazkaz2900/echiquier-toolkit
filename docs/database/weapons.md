@@ -2,7 +2,7 @@
 
 # Weapons
 
-91 weapons. Targets: `a` aircraft, `m` missiles, `s` surface ships, `u` submarines, `l` land targets. Guidance: `ARH` active radar homing, `SARH` semi-active radar homing, `CMD` command guidance, `IR` infrared homing, `IIR` imaging infrared, `RH` radar homing (anti-ship seeker), `GPS` GPS/INS, `ARM` anti-radiation, `LASER` laser guidance, `ACOU` acoustic homing, `GUN` unguided / gun.
+97 weapons. Targets: `a` aircraft, `m` missiles, `s` surface ships, `u` submarines, `l` land targets. Guidance: `ARH` active radar homing, `SARH` semi-active radar homing, `CMD` command guidance, `IR` infrared homing, `IIR` imaging infrared, `RH` radar homing (anti-ship seeker), `GPS` GPS/INS, `ARM` anti-radiation, `LASER` laser guidance, `ACOU` acoustic homing, `GUN` unguided / gun.
 
 `Pk` is the single-shot kill probability before modifiers (crew, agility, jammer, energy, countermeasures); `Pk msl` the probability against missiles; `dmg` the damage points of a hit.
 
@@ -19,7 +19,8 @@
 | `5V55RM` | 5V55RM / 48N6 (S-300F) | am | SARH | 3–50 | 3300 | 0.68 | 0.55 | 60 | high | — | SLAVA |
 | `PAC3` | PAC-3 MSE | am | ARH | 1–32 | 3000 | 0.80 | 0.80 | 20 | high | 8 | PATRIOT |
 | `9M317` | 9M317 (Buk-M2) | am | SARH | 1.5–27 | 2400 | 0.72 | 0.55 | 40 | high | — | BUK |
-| `ESSM` | RIM-162 ESSM | am | SARH | 1–27 | 2300 | 0.75 | 0.72 | 25 | high | — | DDG51 |
+| `ESSM` | RIM-162 ESSM | am | SARH | 1–27 | 2300 | 0.75 | 0.72 | 25 | high | — | DDG51, NIMITZ |
+| `AMRAAM-ER` | AMRAAM-ER (NASAMS) | am | ARH | 0.6–25 | 2100 | 0.76 | 0.60 | 20 | high | 8 | NASAMS |
 | `ASTER15` | Aster 15 | am | ARH | 0.8–16 | 2300 | 0.78 | 0.78 | 20 | high | 6 | CDG, FREMM, HORIZON |
 | `57E6` | 57E6 (Pantsir-S1) | am | CMD | 0.5–11 | 2500 | 0.70 | 0.65 | 12 | high | — | PANTSIR |
 | `VLMICA` | VL MICA (surface-to-air) | am | ARH | 0.5–11 | 2100 | 0.75 | 0.70 | 15 | high | 6 | VLMICA-B |
@@ -27,16 +28,16 @@
 | `9M33` | 9M33M Osa-M | am | CMD | 1–8 | 1600 | 0.60 | 0.45 | 15 | high | — | SLAVA |
 | `9M338` | 9M338 (Tor-M2) | am | CMD | 0.4–8 | 1900 | 0.75 | 0.70 | 12 | high | — | TOR-B |
 | `9M330` | 9M330 Kinzhal | am | CMD | 0.8–6.5 | 1650 | 0.65 | 0.60 | 15 | high | — | UDALOY |
-| `MISTRAL` | Mistral 3 (SADRAL/SIMBAD) | am | IR | 0.2–3.5 | 1600 | 0.70 | 0.50 | 8 | skim | — | BRF, CDG |
+| `MISTRAL` | Mistral 3 (SADRAL/SIMBAD) | am | IR | 0.2–3.5 | 1600 | 0.70 | 0.50 | 8 | skim | — | BRF, CDG, TRIPARTITE |
 | `MANPADS` | MANPADS (Mistral/Verba) | a | IR | 0.2–3.2 | 1500 | 0.60 | — | 8 | high | — | BMP3-B, INF-B, INF-R, PC-B, PC-R, VBCI-B |
-| `IGLA` | 9M39 Igla-S (Gibka) | am | IR | 0.3–3 | 1300 | 0.55 | 0.35 | 6 | skim | — | BUYAN |
+| `IGLA` | 9M39 Igla-S (Gibka) | am | IR | 0.3–3 | 1300 | 0.55 | 0.35 | 6 | skim | — | ALEXANDRIT, BUYAN |
 
 ## Anti-ship missile (`ASCM`)
 
 | key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
 |---|---|---|---|---|---:|---:|---|---:|---|---:|---|
 | `MST` | RGM-109E Tomahawk Blk Va (MST) | s | RH | 10–900 | 470 | 0.85 | — | 450 | skim | 12 | DDG51 |
-| `KH32` | Kh-32 (AS-4 mod.) | sl | RH | 20–540 | 2600 | 0.75 | — | 600 | dive | 25 | TU-22M3 |
+| `KH32` | Kh-32 (AS-4 mod.) | sl | RH | 20–540 | 2600 | 0.62 | — | 600 | dive | 25 | TU-22M3 |
 | `ZIRCON` | 3M22 Tsirkon (SS-N-33) | sl | RH | 10–500 | 4800 | 0.85 | — | 400 | high | 20 | GORSHKOV |
 | `P1000` | P-1000 Vulkan (SS-N-12) | s | RH | 10–380 | 1450 | 0.80 | — | 900 | hilo | 20 | SLAVA |
 | `LRASM` | AGM-158C LRASM | s | IIR | 5–200 | 500 | 0.90 | — | 450 | skim | 10 | F-35C, FA-18E, P-8A |
@@ -53,23 +54,39 @@
 | `RASTRUB` | 85RU Rastrub-B (SS-N-14) | s | RH | 3–48 | 600 | 0.75 | — | 185 | skim | 10 | UDALOY |
 | `AM39` | Exocet AM39 Blk 2 | s | RH | 3–38 | 590 | 0.85 | — | 165 | skim | 8 | ATL2, RAFALE-C, RAFALE-M |
 | `SM39` | Exocet SM39 Blk 2 | s | RH | 3–27 | 590 | 0.85 | — | 165 | skim | 8 | SUFFREN |
-| `AGM114` | AGM-114 Hellfire | sl | LASER | 0.3–4 | 850 | 0.80 | — | 30 | high | — | MH-60R |
+| `AGM65` | AGM-65 Maverick | sl | IIR | 0.5–12 | 620 | 0.84 | — | 110 | high | 8 | A-10C |
+| `AGM114` | AGM-114 Hellfire | sl | LASER | 0.3–4 | 850 | 0.80 | — | 30 | high | — | MH-60R, REAPER |
 
 ## Air-to-air missile (`AAM`)
 
 | key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
 |---|---|---|---|---|---:|---:|---|---:|---|---:|---|
 | `R-37M` | R-37M (AA-13) | a | ARH | 3–120 | 3200 | 0.65 | — | 40 | high | 15 | MIG-31BM, SU-35S |
-| `METEOR` | MBDA Meteor | a | ARH | 1–85 | 2300 | 0.82 | — | 30 | high | 12 | RAFALE-C, RAFALE-M |
+| `METEOR` | MBDA Meteor | a | ARH | 1–85 | 2300 | 0.82 | — | 30 | high | 12 | EF2000, JAS39E, RAFALE-C, RAFALE-M |
 | `AIM-120D` | AIM-120D AMRAAM | a | ARH | 1–80 | 2300 | 0.78 | — | 30 | high | 12 | F-35A, F-35C |
 | `R-27ER` | R-27ER (AA-10C) | a | SARH | 1–65 | 2300 | 0.60 | — | 40 | high | — | SU-30SM |
 | `AIM-120C7` | AIM-120C-7 AMRAAM | a | ARH | 1–55 | 2300 | 0.75 | — | 30 | high | 10 | EA-18G, F-16C, FA-18E |
 | `R-77-1` | R-77-1 (AA-12B) | a | ARH | 1–55 | 2200 | 0.72 | — | 30 | high | 10 | MIG-31BM, SU-30SM, SU-34, SU-35S, SU-57 |
 | `MICA-EM` | MICA EM | a | ARH | 0.3–43 | 2200 | 0.75 | — | 20 | high | 8 | M2000-5, RAFALE-C, RAFALE-M |
 | `MICA-IR` | MICA IR | a | IR | 0.3–32 | 2200 | 0.80 | — | 20 | high | 12 | M2000-5, RAFALE-C, RAFALE-M |
-| `AIM-9X` | AIM-9X Sidewinder | a | IR | 0.3–17 | 1900 | 0.85 | — | 20 | high | 17 | F-16C, F-35A, FA-18E |
-| `R-73M` | R-73M (AA-11) | a | IR | 0.3–16 | 1800 | 0.80 | — | 20 | high | 16 | SU-30SM, SU-34, SU-35S, SU-57 |
+| `AIM-9X` | AIM-9X Sidewinder | a | IR | 0.3–17 | 1900 | 0.85 | — | 20 | high | 17 | A-10C, F-16C, F-35A, FA-18E |
+| `R-73M` | R-73M (AA-11) | a | IR | 0.3–16 | 1800 | 0.80 | — | 20 | high | 16 | SU-25SM3, SU-30SM, SU-34, SU-35S, SU-57 |
+| `IRIS-T` | IRIS-T | a | IR | 0.3–14 | 1900 | 0.86 | — | 20 | high | 14 | EF2000, JAS39E |
 | `ATAM` | Mistral ATAM / Igla-V (air-to-air) | a | IR | 0.2–3.5 | 1500 | 0.65 | — | 8 | high | 3.50 | KA-52, TIGRE |
+
+## Cruise missile (`LACM`)
+
+| key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
+|---|---|---|---|---|---:|---:|---|---:|---|---|---|
+| `TLAM` | RGM-109E Tomahawk Blk IV | l | GPS | 10–900 | 470 | 0.95 | — | 450 | skim | — | DDG51 |
+| `UGM109` | UGM-109E Tomahawk (sub-launched) | l | GPS | 10–900 | 470 | 0.95 | — | 450 | skim | — | VIRGINIA |
+| `3M14` | 3M14 Kalibr (SS-N-30A) | l | GPS | 10–800 | 500 | 0.92 | — | 450 | skim | — | BUYAN, GORSHKOV, YASEN |
+| `GERAN2` | Geran-2 one-way drone | l | GPS | 10–700 | 100 | 0.82 | — | 85 | skim | — | GERAN |
+| `MDCN` | MdCN (naval cruise missile) | l | GPS | 10–540 | 500 | 0.95 | — | 450 | skim | — | FREMM, SUFFREN |
+| `9M723` | 9M723 Iskander-M | l | GPS | 27–260 | 3600 | 0.90 | — | 480 | dive | — | ISKANDER-B |
+| `SCALP` | SCALP-EG | l | GPS | 10–250 | 540 | 0.95 | — | 450 | skim | — | EF2000, RAFALE-C, RAFALE-M |
+| `ATACMS` | ATACMS M57 | l | GPS | 38–160 | 2600 | 0.90 | — | 420 | dive | — | HIMARS-B |
+| `KH59` | Kh-59MK2 | l | GPS | 5–155 | 540 | 0.92 | — | 320 | skim | — | SU-34 |
 
 ## Shell (`GUN`)
 
@@ -97,26 +114,15 @@
 | `PAKET` | Paket-NK (lightweight torpedo) | u | ACOU | 0.2–2.7 | 50 | 0.62 | — | 300 | torp | 1.50 | GORSHKOV, STEREG |
 | `APR3` | APR-3E Orel | u | ACOU | 0.2–2.5 | 60 | 0.65 | — | 300 | torp | 1.50 | IL-38N, KA-27PL |
 
-## Cruise missile (`LACM`)
-
-| key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
-|---|---|---|---|---|---:|---:|---|---:|---|---|---|
-| `TLAM` | RGM-109E Tomahawk Blk IV | l | GPS | 10–900 | 470 | 0.95 | — | 450 | skim | — | DDG51 |
-| `UGM109` | UGM-109E Tomahawk (sub-launched) | l | GPS | 10–900 | 470 | 0.95 | — | 450 | skim | — | VIRGINIA |
-| `3M14` | 3M14 Kalibr (SS-N-30A) | l | GPS | 10–800 | 500 | 0.92 | — | 450 | skim | — | BUYAN, GORSHKOV, YASEN |
-| `MDCN` | MdCN (naval cruise missile) | l | GPS | 10–540 | 500 | 0.95 | — | 450 | skim | — | FREMM, SUFFREN |
-| `SCALP` | SCALP-EG | l | GPS | 10–250 | 540 | 0.95 | — | 450 | skim | — | RAFALE-C, RAFALE-M |
-| `KH59` | Kh-59MK2 | l | GPS | 5–155 | 540 | 0.92 | — | 320 | skim | — | SU-34 |
-
 ## Guided bomb (`BOMB`)
 
 | key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
 |---|---|---|---|---|---:|---:|---|---:|---|---|---|
-| `GBU39` | GBU-39 SDB | l | GPS | 1–60 | 450 | 0.90 | — | 90 | bal | — | F-35A |
+| `GBU39` | GBU-39 SDB | l | GPS | 1–60 | 450 | 0.90 | — | 90 | bal | — | F-35A, JAS39E |
 | `AASM` | AASM Hammer 250 | ls | GPS | 1–30 | 500 | 0.88 | — | 120 | bal | — | RAFALE-C, RAFALE-M |
 | `GBU31` | GBU-31 JDAM (900 kg) | l | GPS | 0.5–13 | 500 | 0.90 | — | 400 | bal | — | F-16C, F-35A, F-35C, FA-18E |
-| `KAB500S` | KAB-500S-E | l | GPS | 0.5–9 | 450 | 0.85 | — | 250 | bal | — | SU-30SM, SU-34 |
-| `GBU12` | GBU-12 Paveway II | ls | LASER | 0.5–7 | 450 | 0.85 | — | 200 | bal | — | — |
+| `KAB500S` | KAB-500S-E | l | GPS | 0.5–9 | 450 | 0.85 | — | 250 | bal | — | SU-25SM3, SU-30SM, SU-34 |
+| `GBU12` | GBU-12 Paveway II | ls | LASER | 0.5–7 | 450 | 0.85 | — | 200 | bal | — | A-10C, EF2000, REAPER |
 
 ## Shell (`CIWS`)
 
@@ -124,14 +130,14 @@
 |---|---|---|---|---|---:|---:|---:|---:|---|---|---|
 | `PALASH` | Palash 3M89 (burst) | am | GUN | 0–2 | 2200 | 0.35 | 0.45 | 6 | gun | — | GORSHKOV |
 | `PANTSIRGUN` | 2A38M 30 mm (burst) | am | GUN | 0–2 | 2200 | 0.30 | 0.40 | 6 | gun | — | PANTSIR |
-| `AK630` | AK-630M (burst) | am | GUN | 0–1.5 | 2200 | 0.30 | 0.40 | 6 | gun | — | BUYAN, SLAVA, STEREG, UDALOY |
-| `PHALANX` | Mk 15 Phalanx (burst) | am | GUN | 0–1.5 | 2200 | 0.35 | 0.45 | 6 | gun | — | DDG51 |
+| `AK630` | AK-630M (burst) | am | GUN | 0–1.5 | 2200 | 0.30 | 0.40 | 6 | gun | — | ALEXANDRIT, BUYAN, SLAVA, STEREG, UDALOY |
+| `PHALANX` | Mk 15 Phalanx (burst) | am | GUN | 0–1.5 | 2200 | 0.35 | 0.45 | 6 | gun | — | DDG51, NIMITZ |
 
 ## Anti-tank missile (`ATGM`)
 
 | key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
 |---|---|---|---|---|---:|---:|---|---:|---|---:|---|
-| `VIKHR` | 9K121 Vikhr (anti-tank) | ls | LASER | 0.3–5.4 | 1100 | 0.75 | — | 24 | skim | — | KA-52 |
+| `VIKHR` | 9K121 Vikhr (anti-tank) | ls | LASER | 0.3–5.4 | 1100 | 0.75 | — | 24 | skim | — | KA-52, ORION-UAV, SU-25SM3 |
 | `PARS3` | PARS 3 LR (fire-and-forget anti-tank) | ls | IIR | 0.3–4.3 | 600 | 0.80 | — | 26 | skim | 5 | TIGRE |
 | `ATGM` | Anti-tank missile (MMP/Kornet) | l | LASER | 0.2–3 | 500 | 0.75 | — | 26 | skim | — | BMP3-B, INF-B, INF-R, RECON-B, RECON-R, T90-B, VBCI-B |
 
@@ -139,7 +145,7 @@
 
 | key | name | targets | guidance | range | kts | Pk | Pk msl | dmg | profile | seeker | carried by |
 |---|---|---|---|---|---:|---:|---|---:|---|---|---|
-| `MLRS` | Multiple rocket launcher (salvo) | l | GPS | 5–38 | 1800 | 0.65 | — | 70 | bal | — | LRU-B, TORNADO-B |
+| `MLRS` | Multiple rocket launcher (salvo) | l | GPS | 5–38 | 1800 | 0.65 | — | 70 | bal | — | HIMARS-B, LRU-B, TORNADO-B |
 | `HOWITZER` | Howitzer 155/152 mm (salvo) | l | GUN | 2–17 | 1400 | 0.55 | — | 30 | bal | — | CAESAR-B, MSTA-B |
 | `HELIROCK` | Rockets 68/80 mm (salvo) | l | GUN | 0.5–3.2 | 1300 | 0.45 | — | 12 | bal | — | KA-52, TIGRE |
 

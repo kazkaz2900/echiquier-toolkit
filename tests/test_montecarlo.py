@@ -2,7 +2,7 @@
 import unittest
 
 from echiquier.bvr import BVRScenario, FlightSpec, SupportSpec, run_bvr
-from echiquier.salvo import RaidSpec, SalvoScenario, ShipSpec, formation, run_salvo
+from echiquier.salvo import RaidSpec, SalvoEngine, SalvoScenario, ShipSpec, formation, run_salvo
 
 
 class TestSalvo(unittest.TestCase):
@@ -37,6 +37,17 @@ class TestSalvo(unittest.TestCase):
         self.assertEqual(len(formation("circle", ["DDG51", "FREMM", "FREMM", "FDI"])), 4)
         line = formation("line", ["FREMM", "FREMM"], spacing=5)
         self.assertAlmostEqual(abs(line[0].x - line[1].x), 5)
+
+
+class TestHullDamage(unittest.TestCase):
+    def test_above_water_hits_spare_the_hull(self):
+        sc = SalvoScenario(ships=[ShipSpec("FREMM"), ShipSpec("FREMM")], raids=[RaidSpec("P800", 1)])
+        e = SalvoEngine(sc, seed=1)
+        a, b = e.ships
+        e._apply_damage(a, 100, "ASCM")
+        e._apply_damage(b, 100, "TORP")
+        self.assertAlmostEqual(a.hull.dmg, 65)
+        self.assertAlmostEqual(b.hull.dmg, 100)
 
 
 class TestBVR(unittest.TestCase):

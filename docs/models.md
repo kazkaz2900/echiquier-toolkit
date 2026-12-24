@@ -352,6 +352,10 @@ Against **submarines**: × 0.85 if the submarine launched a torpedo decoy.
 
 **Component kills.** Hits can destroy sensors and weapon mounts, start fires and flooding.
 
+**Above-water hits (game 1.2).** A missile or a bomb that hits a ship takes only 65 % of its damage points
+from the hull, while component kills and fires still use the full damage: ships are put out of action more
+often than sunk outright. Torpedoes keep their full effect.
+
 **Damage control (`slowTick`)** runs every minute. Each fire adds 0.6 % of the hull's damage points, and
 each flooding 0.8 %, both scaled by:
 

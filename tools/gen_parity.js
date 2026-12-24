@@ -16,7 +16,8 @@ const out = IS_NODE ? (s) => process.stdout.write(s + '\n') : (s) => print(s);
 
 const WEB = (ARGS[0] || '/Applications/Echiquier Theaters of Operations.app/Contents/Resources/web').replace(/\/$/, '');
 const JS = WEB + '/en/js/';
-const sources = ['util.js', 'db.js', 'sim.js'].map(f => read(JS + f).replace(/^'use strict';/, ''));
+// db2.js (more equipment) only exists since game version 1.2
+const sources = ['util.js', 'db.js', 'db2.js', 'sim.js'].map(f => { try { return read(JS + f).replace(/^'use strict';/, ''); } catch (e) { if (f === 'db2.js') return ''; throw e; } });
 let version = null;
 try { const pl = read(WEB + '/../../Info.plist'); const m = pl.match(/CFBundleShortVersionString<\/key>\s*<string>([^<]+)</); version = m && m[1]; } catch (e) { }
 

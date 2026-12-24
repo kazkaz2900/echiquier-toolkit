@@ -35,9 +35,9 @@ $ echiquier salvo --ships FREMM --raid P800:8 --runs 500
 
 ship                       P(sunk)  95% CI       P(out of action)  mean damage  mean hits
 ─────────────────────────  ───────  ───────────  ────────────────  ───────────  ─────────
-FREMM frigate (Aquitaine)    0.068  0.049–0.094             0.232        0.283      0.806
+FREMM frigate (Aquitaine)    0.010  0.004–0.023             0.144        0.201      0.814
 
-per run: 8.0 launched · 6.88 intercepted · 1.10 leakers · 0.81 hits · 0.30 decoyed/missed · 0.02 lost · 1.0 decoy salvos · first detection at 73.9 nm
+per run: 8.0 launched · 6.88 intercepted · 1.12 leakers · 0.81 hits · 0.31 decoyed/missed · 0.00 lost · 1.0 decoy salvos · first detection at 73.9 nm
 
 interceptor  fired/run  kills/run  realized Pk
 ───────────  ─────────  ─────────  ───────────
@@ -48,8 +48,8 @@ Hits per run:
    0  ██████████████████████████████  49.8 %
    1  ████████████████▉               28.2 %
    2  ████████▍                       14.0 %
-   3  ████▌                            7.6 %
-   4  ▏                                0.4 %
+   3  ████                             6.8 %
+   4  ▋                                1.2 %
 ```
 
 ## Contents
@@ -67,7 +67,7 @@ Hits per run:
 
 | Module | What it does |
 |---|---|
-| `echiquier.db` | Database of 78 platforms, 91 weapons and 101 sensors, with English and French names. Lookup suggests close matches for typos. It also gives derived values: combat radius, endurance, fire-control channels, loadouts. |
+| `echiquier.db` | Database of 91 platforms, 97 weapons and 101 sensors, with English and French names. Lookup suggests close matches for typos. It also gives derived values: combat radius, endurance, fire-control channels, loadouts. |
 | `echiquier.sensors` | Ports `detectOne` from the game: radar with horizon, look-down, sea clutter and stealth; stand-off and self-protection jamming with burn-through; ESM, visual, IRST, MAD; passive and active sonar with thermocline, ambient noise, cavitation, convergence zones and counter-detection. Also deterministic range calculators. |
 | `echiquier.engagement` | Launch envelope (aspect, altitude, doctrine), guidance rules, weapon choice, salvo size, missile energy, Pk breakdown, countermeasures, damage control. |
 | `echiquier.salvo` | Monte-Carlo anti-ship raids against a naval group with layered air defense: multi-axis waves, formations, EMCON, fire-control channel saturation, decoys, damage control. Results come with Wilson 95 % intervals. |
@@ -268,8 +268,8 @@ reference results in [`tests/fixtures/parity.json`](tests/fixtures/parity.json).
 
 * geodesy;
 * the random generator, bit for bit;
-* the physics of 46 platforms (speeds, acoustic noise, cavitation, sea-state limits, damage);
-* 1 590 launch envelopes;
+* the physics of 55 platforms (speeds, acoustic noise, cavitation, sea-state limits, damage);
+* 1 710 launch envelopes;
 * 32 kill probabilities;
 * 53 detection sequences of 40 sweeps each, with the same seeds. These cover radar, ESM, visual, IRST,
   passive and active sonar, convergence zones and MAD.

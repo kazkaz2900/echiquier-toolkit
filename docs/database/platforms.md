@@ -2,7 +2,7 @@
 
 # Platforms
 
-78 platforms. Ranges in nm, speeds in knots, RCS in m², damage points (dp) = how much damage the unit absorbs.
+91 platforms. Ranges in nm, speeds in knots, RCS in m², damage points (dp) = how much damage the unit absorbs.
 
 [Aircraft](#aircraft) · [Surface ships](#surface-ships) · [Submarines](#submarines) · [Shore installations and SAM sites](#shore-installations-and-sam-sites) · [Ground units](#ground-units) · [Sonobuoys](#sonobuoys)
 
@@ -10,7 +10,9 @@
 
 | key | name | nation | category | max kts | RCS | dp | pts | radius nm | loadouts | sensors |
 |---|---|---|---|---:|---|---:|---:|---:|---|---|
+| `EF2000` | Eurofighter Typhoon | AL | Fighter | 1150 | 0.8 | 22 | 95 | 523 | AAW, STRIKE, GBU | RBE2, SPECTRA, VIS |
 | `F-16C` | F-16C Block 52+ | AL | Fighter | 1150 | 1.2 | 20 | 70 | 526 | AAW, ASUW, STRIKE, SEAD | APG68, RWR, VIS |
+| `JAS39E` | JAS 39E Gripen | AL | Fighter | 1050 | 0.6 | 18 | 75 | 492 | AAW, STRIKE | RBE2, SPECTRA, VIS |
 | `M2000-5` | Mirage 2000-5 | AL | Fighter | 1150 | 1.5 | 18 | 60 | 485 | AAW | RDY2, RWR, VIS |
 | `A320` | Airbus A320 (airliner) | CIV | Airliner | 470 | 40 | 20 | 100 | 1350 | NONE | WX |
 | `E-3F` | E-3F Sentry | FR | Airborne early warning | 460 | 60 | 30 | 300 | 1551 | AEW | APY2, ALQ217, VIS |
@@ -21,13 +23,16 @@
 | `ATL2` | Atlantique 2 STD6 | FR | Maritime patrol aircraft | 340 | 40 | 26 | 180 | 1306 | ASW, ASUW | SEARCHM, VIGILE, MAD, VIS |
 | `A330MRTT` | A330 MRTT Phénix (tanker) | FR | Tanker | 480 | 80 | 30 | 250 | 3521 | TANK | RWR, VIS |
 | `E-2D` | E-2D Advanced Hawkeye | US | Airborne early warning | 340 | 30 | 18 | 200 | 707 | AEW | APY9, ALQ217, VIS |
+| `A-10C` | A-10C Thunderbolt II | US | Attack aircraft | 380 | 8 | 40 | 55 | 362 | CAS, GBU | EOTS, RWR, VIS |
 | `EA-18G` | EA-18G Growler | US | Electronic warfare | 1000 | 2 | 24 | 110 | 585 | EW | APG79, ALQ217, ALQ99, VIS |
 | `F-35A` | F-35A Lightning II | US | Fighter | 1050 | 0.005 | 22 | 120 | 664 | AAW, AAW6, ASUW, STRIKE, SDB, SEAD | APG81, ASQ239, EOTS, VIS |
 | `F-35C` | F-35C Lightning II | US | Fighter | 1000 | 0.005 | 22 | 130 | 684 | AAW, ASUW, LRASM, STRIKE | APG81, ASQ239, EOTS, VIS |
 | `FA-18E` | F/A-18E Super Hornet | US | Fighter | 1030 | 1.5 | 24 | 90 | 607 | AAW, ASUW, LRASM, STRIKE, SEAD | APG79, ALR67, VIS |
 | `MH-60R` | MH-60R Seahawk | US | Helicopter | 150 | 8 | 10 | 60 | 136 | ASW, ASUW | APS153, AQS22, RWR, VIS |
 | `P-8A` | P-8A Poseidon | US | Maritime patrol aircraft | 490 | 40 | 30 | 220 | 1652 | ASW, ASUW, LRS | APY10, ALQ240, VIS |
+| `REAPER` | MQ-9 Reaper drone | US | Drone | 240 | 1 | 8 | 35 | 1530 | ISR | STRIX, SEARCHM, VIS |
 | `A-50U` | A-50U Mainstay | VK | Airborne early warning | 430 | 80 | 35 | 300 | 1280 | AEW | VEGA, GURZUF, VIS |
+| `SU-25SM3` | Su-25SM3 Frogfoot | VK | Attack aircraft | 510 | 6 | 36 | 50 | 268 | CAS, BOMB | EOTS, RWR, VIS |
 | `SU-34` | Su-34 Fullback | VK | Attack aircraft | 1050 | 5 | 30 | 100 | 664 | ASUW, STRIKE, LACM, SEAD | V004, KHIBINY, VIS |
 | `TU-22M3` | Tu-22M3 Backfire-C | VK | Bomber | 1080 | 40 | 45 | 160 | 1307 | ASUW, STRIKE | LENINETS, L150, VIS |
 | `SU-30SM` | Su-30SM Flanker-H | VK | Fighter | 1150 | 4 | 26 | 90 | 558 | AAW, ASUW, ASUW4, STRIKE | BARS, L150, OLS50, VIS |
@@ -38,6 +43,7 @@
 | `MIG-31BM` | MiG-31BM Foxhound | VK | Interceptor | 1550 | 12 | 30 | 90 | 642 | AAW | ZASLON, L150, VIS |
 | `IL-38N` | Il-38N May | VK | Maritime patrol aircraft | 350 | 45 | 28 | 150 | 1373 | ASW | NOVELLA, GURZUF, MAD, VIS |
 | `IL-78M` | Il-78M Midas (tanker) | VK | Tanker | 440 | 90 | 32 | 200 | 2109 | TANK | RWR, VIS |
+| `ORION-UAV` | Orion drone | VK | Drone | 110 | 0.6 | 6 | 25 | 825 | ISR | STRIX, VIS |
 
 ## Surface ships
 
@@ -50,6 +56,8 @@
 | `HORIZON` | Horizon air-defense frigate | FR | Destroyer | 29 | 3500 | 1100 | 380 | 0.80 | 32×ASTER30, 16×ASTER15, 8×MM40B3, 160×OTO76, 4×MU90 | S1850, EMPAR, VIGILE, TMS4110, VIS |
 | `FDI` | Defense and intervention frigate (FDI) | FR | Frigate | 27 | 2000 | 800 | 280 | 0.60 | 16×ASTER30, 8×MM40B3, 80×OTO76, 12×MU90 | HERAKLES, VIGILE, UMS4110, CAPTAS, VIS |
 | `FREMM` | FREMM frigate (Aquitaine) | FR | Frigate | 27 | 2500 | 900 | 300 | 0.55 | 8×ASTER15, 8×ASTER30, 8×MDCN, 8×MM40B3, 80×OTO76, 19×MU90 | HERAKLES, VIGILE, UMS4110, CAPTAS, VIS |
+| `TRIPARTITE` | Tripartite minehunter | FR | Mine warfare | 15 | 300 | 260 | 90 | 0.50 | 4×MISTRAL | NAVRAD, VIS |
+| `NIMITZ` | Nimitz-class aircraft carrier (CVN) | US | Aircraft carrier | 31 | 90000 | 8500 | 2600 | 1.15 | 16×ESSM, 45×PHALANX | SPS67, S1850, SLQ32, VIS |
 | `DDG51` | Arleigh Burke Flt IIA destroyer | US | Destroyer | 31 | 5000 | 1400 | 400 | 0.90 | 40×SM-2, 16×SM-6, 32×ESSM, 8×TLAM, 8×MST, 8×ASROC, 8×HARPOON, 60×MK45, 30×PHALANX, 6×MK54 | SPY1D, SPS67, SLQ32, SQS53, TB37, VIS |
 | `PASHIN` | Replenishment oiler Akademik Pashin (Project 23130) | VK | Support ship | 16 | 28000 | 2200 | 200 | 1.30 | — | NAVRAD, VIS |
 | `SLAVA` | Slava-class guided-missile cruiser | VK | Cruiser | 32 | 9000 | 1700 | 800 | 1.10 | 16×P1000, 64×5V55RM, 40×9M33, 60×AK130, 60×AK630, 10×TEST71 | FREGAT, TOPDOME, GURZUF, PLATINA, VIS |
@@ -57,6 +65,7 @@
 | `STEREG` | Steregushchiy-class corvette | VK | Corvette | 26 | 1500 | 600 | 220 | 0.85 | 8×URAN, 4×9M96E2, 8×9M100, 80×A190, 40×AK630, 8×PAKET | FURKE, PUMA, GURZUF, ZARYA, VIS |
 | `UDALOY` | Udaloy I-class ASW destroyer | VK | Destroyer | 29 | 7000 | 1300 | 450 | 1 | 8×RASTRUB, 64×9M330, 100×A190, 40×AK630, 8×TEST71, 24×RBU6000 | FREGAT, KINZHALR, GURZUF, POLINOM, VIS |
 | `GORSHKOV` | Admiral Gorshkov-class frigate | VK | Frigate | 29 | 3000 | 950 | 550 | 0.80 | 4×ZIRCON, 8×P800, 4×3M14, 24×9M96E2, 32×9M100, 60×A192, 40×PALASH, 8×PAKET | FREGATM2, POLIMENT, GURZUF, ZARYA, VINYETKA, VIS |
+| `ALEXANDRIT` | Alexandrit mine countermeasures ship (12700) | VK | Mine warfare | 16 | 400 | 300 | 90 | 0.55 | 4×IGLA, 20×AK630 | NAVRAD, VIS |
 
 ## Submarines
 
@@ -72,11 +81,13 @@
 | key | name | nation | category | max kts | RCS | dp | pts | weapons | sensors |
 |---|---|---|---|---|---|---:|---:|---|---|
 | `NSMCDS` | NSM coastal battery | AL | Coastal battery | — | 150 | 120 | 300 | 12×NSM | TRML, VIS |
+| `NASAMS` | NASAMS 3 battery | AL | SAM site | — | 30 | 120 | 180 | 18×AMRAAM-ER | TRML, VIS |
 | `PATRIOT` | Patriot PAC-3 battery | AL | SAM site | — | 300 | 170 | 400 | 16×PAC3, 16×PAC2 | MPQ65, VIS |
 | `GM400` | Ground Master 400 search radar | FR | Radar station | — | 150 | 90 | 180 | — | GM400, VIS |
 | `SAMPT` | SAMP/T Mamba battery | FR | SAM site | — | 300 | 160 | 400 | 24×ASTER30 | ARABELS, VIS |
 | `BAL` | Bal coastal battery (SS-C-6) | VK | Coastal battery | — | 200 | 130 | 300 | 32×URAN | MONOLIT, VIS |
 | `BASTION` | Bastion-P coastal battery (SS-N-26) | VK | Coastal battery | — | 200 | 160 | 400 | 8×P800 | MONOLIT, VIS |
+| `GERAN` | Geran-2 launch site | VK | Coastal battery | — | 20 | 110 | 120 | 30×GERAN2 | VIS |
 | `NEBO` | Nebo-M search radar | VK | Radar station | — | 200 | 100 | 200 | — | NEBO, VIS |
 | `BUK` | Buk-M2 battery (SA-17) | VK | SAM site | — | 200 | 160 | 250 | 16×9M317 | SNOWDRIFT, BUKFC, VIS |
 | `PANTSIR` | Pantsir-S1 (SA-22) | VK | SAM site | — | 60 | 70 | 120 | 12×57E6, 40×PANTSIRGUN | PANTSIRR, VIS |
@@ -99,7 +110,9 @@
 | `VBCI-B` | Mechanized battalion (VBCI) | AL | Mechanized infantry | 27 | 20 | 320 | 160 | 24×ATGM, 60×AUTOCAN, 6×MANPADS | GNDVIS, BSR |
 | `RECON-B` | Reconnaissance squadron (EBRC Jaguar) | AL | Reconnaissance | 48 | 12 | 160 | 110 | 12×ATGM, 40×AUTOCAN | RECONOPT, RECONR |
 | `VLMICA-B` | VL MICA platoon (air defense) | AL | Short-range air defense | 28 | 20 | 100 | 140 | 16×VLMICA | SHORADR, GNDVIS |
+| `HIMARS-B` | HIMARS battery (GMLRS, ATACMS) | US | Artillery | 45 | 20 | 110 | 190 | 12×MLRS, 6×ATACMS | GNDVIS |
 | `T90-B` | Tank battalion (T-90M) | VK | Armored unit | 28 | 25 | 450 | 220 | 140×TANKGUN, 12×ATGM | GNDVIS |
+| `ISKANDER-B` | Iskander-M battery | VK | Artillery | 38 | 25 | 120 | 200 | 8×9M723 | GNDVIS |
 | `MSTA-B` | Artillery battery (2S19 Msta-S) | VK | Artillery | 25 | 25 | 170 | 130 | 100×HOWITZER | GNDVIS |
 | `TORNADO-B` | MRL battery (Tornado-G) | VK | Artillery | 27 | 20 | 140 | 150 | 18×MLRS | GNDVIS |
 | `PC-R` | Brigade command post (mobile) | VK | Command post | 28 | 30 | 120 | 260 | 10×AUTOCAN, 4×MANPADS | GNDVIS, BSR, CBR |

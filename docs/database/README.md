@@ -2,12 +2,12 @@
 
 # Equipment database
 
-Extracted from *Échiquier: Theaters of Operations* version 1.1 by `tools/extract_db.sh`.
+Extracted from *Échiquier: Theaters of Operations* version 1.2 by `tools/extract_db.sh`.
 
-- [Platforms](platforms.md): 78
-- [Weapons](weapons.md): 91
+- [Platforms](platforms.md): 91
+- [Weapons](weapons.md): 97
 - [Sensors](sensors.md): 101
 
-Platforms by side: Varkonia (OPFOR) 33, France 15, Allied 12, United States 9, Any side 6, Civilian 3.
+Platforms by side: Varkonia (OPFOR) 38, France 16, Allied 15, United States 13, Any side 6, Civilian 3.
 
 The values are the game's: they are tuned for gameplay and drawn from open sources, not from classified performance data.

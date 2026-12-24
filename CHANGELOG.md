@@ -5,7 +5,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-24
+
+### Added
+- Equipment of game version 1.2: 13 platforms (USS Nimitz, minehunters, A-10C, Typhoon, Gripen E, Reaper, NASAMS, …) and 6 weapons, 91 and 97 in total.
+- Save-format documentation for the new fields: simulation level, minefields, maneuver areas, game recorder.
+
 ### Changed
+- Matches game version 1.2. `tools/extract_db.js` and `tools/gen_parity.js` also read the game's new `db2.js`, and still work with 1.1.
+- `salvo`: missiles and bombs take 65 % of their damage points from a ship's hull, as in the game. Ships sink less often and are put out of action more often than sunk.
+- Kh-32 kill probability: 0.62 instead of 0.75.
 - Packaging: the license is declared as an SPDX expression (`license = "MIT"`), as setuptools now requires.
 - Python 3.14 is tested and supported.
 
@@ -25,5 +34,6 @@ First public release, matching *Échiquier: Theaters of Operations* 1.1.
 - Parity tests against the game's own JavaScript (JavaScriptCore or Node.js).
 - Documentation: models, CLI reference, save format, generated database pages.
 
-[Unreleased]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/kazkaz2900/echiquier-toolkit/releases/tag/v1.0.0

@@ -33,7 +33,7 @@ mêmes résultats, jusqu'à la même suite de tirages aléatoires.
 
 | Module | Rôle |
 |---|---|
-| `echiquier.db` | Base de 78 plateformes, 91 armes et 101 capteurs, avec les noms anglais et français. La recherche propose des clés proches en cas de faute de frappe. Elle donne aussi des valeurs dérivées : rayon d'action, autonomie, canaux de conduite de tir, configurations d'emport. |
+| `echiquier.db` | Base de 91 plateformes, 97 armes et 101 capteurs, avec les noms anglais et français. La recherche propose des clés proches en cas de faute de frappe. Elle donne aussi des valeurs dérivées : rayon d'action, autonomie, canaux de conduite de tir, configurations d'emport. |
 | `echiquier.sensors` | Portage de `detectOne` : radar (horizon, vue plongeante, fouillis de mer, furtivité), brouillage d'accompagnement et d'autoprotection (distance de brûlage), MGE, visuel, IRST, MAD, sonar passif et actif (couche thermique, bruit ambiant, cavitation, zones de convergence, contre-détection). Comprend aussi des calculateurs de portée déterministes. |
 | `echiquier.engagement` | Domaine de tir (aspect, altitude, doctrine), règles de guidage, choix de l'arme, taille des salves, énergie des missiles, détail de la Pk, contre-mesures, lutte contre les avaries. |
 | `echiquier.salvo` | Raids antinavires en Monte-Carlo contre un groupe naval à défense aérienne étagée : vagues multi-axes, formations, EMCON, saturation des canaux de conduite de tir, leurres, avaries. Résultats avec intervalles de Wilson à 95 %. |
@@ -92,8 +92,8 @@ avec macOS) ou Node.js. Il enregistre des résultats de référence dans `tests/
 
 * la géodésie ;
 * le générateur aléatoire, bit à bit ;
-* la physique de 46 plateformes ;
-* 1 590 domaines de tir ;
+* la physique de 55 plateformes ;
+* 1 710 domaines de tir ;
 * 32 probabilités de destruction ;
 * 53 séquences de détection de 40 balayages chacune, avec les mêmes graines.
 

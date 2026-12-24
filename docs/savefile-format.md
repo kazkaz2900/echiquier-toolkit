@@ -35,6 +35,10 @@ Times are UNIX seconds (UTC). Positions are decimal degrees. Altitudes are in fe
 | `msgs` | array | the last 200 messages: `t`, `cat`, `text`, `id`, `lat`, `lon` |
 | `dead` | array | destroyed units: `name`, `key`, `side`, `dT` |
 | `marks` | array | map marks |
+| `real` | object | since 1.2: simulation level `lvl` (`std` or `pro`), local weather `wx` |
+| `mines` | array | since 1.2: minefields |
+| `zones` | array | since 1.2: maneuver areas (no-go, hold fire, free fire) |
+| `rec` | object | since 1.2, manual saves only: game recorder used by the replay, the debrief and the exports; `t0` start, `ev` events (launches, impacts, losses), tracks |
 
 Message categories (`cat`) used by the after-action report: `alert`, `loss`, `kill`, `msn` (missions),
 `sys`, `dmg`. Other categories (`cbt`, `det`, …) are kept but not listed in the key events.

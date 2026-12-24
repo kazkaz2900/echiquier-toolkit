@@ -14,7 +14,7 @@
 | `APY2` | AN/APY-2 (airborne early warning) | 220 | yes | yes | no | — | 0.95 | no | E-3F |
 | `BIGBIRD` | 91N6E Big Bird | 210 | yes | no | no | — | — | no | S400 |
 | `DRBJ11` | DRBJ-11B (3D search) | 200 | yes | yes | no | — | — | no | CDG |
-| `S1850` | S1850M (long-range search) | 200 | yes | no | no | — | — | no | HORIZON |
+| `S1850` | S1850M (long-range search) | 200 | yes | no | no | — | — | no | HORIZON, NIMITZ |
 | `VEGA` | Vega-M (airborne early warning) | 190 | yes | yes | no | — | 0.85 | no | A-50U |
 | `SPY1D` | AN/SPY-1D(V) Aegis | 175 | yes | yes | no | 3 | — | no | DDG51 |
 | `P18` | P-18 Spoon Rest (VHF) | 140 | yes | no | no | — | — | yes | — |
@@ -24,7 +24,7 @@
 | `ZASLON` | Zaslon-M | 130 | yes | no | no | 6 | 0.70 | no | MIG-31BM |
 | `E8RADAR` | AN/APY-7 (GMTI/SAR) | 120 | no | yes | yes | — | — | no | — |
 | `FREGAT` | Fregat-MAE | 120 | yes | yes | no | — | — | no | SLAVA, UDALOY |
-| `TRML` | TRML-4D (surface/air) | 120 | yes | yes | no | — | — | no | NSMCDS |
+| `TRML` | TRML-4D (surface/air) | 120 | yes | yes | no | — | — | no | NASAMS, NSMCDS |
 | `GRAVESTONE` | 92N6E Grave Stone (FC) | 110 | yes | no | no | 10 | — | no | S400 |
 | `IRBIS` | N035 Irbis-E | 110 | yes | yes | no | 8 | 0.75 | no | SU-35S |
 | `MINERAL` | Mineral-ME (surface targeting) | 110 | no | yes | no | — | — | no | — |
@@ -38,10 +38,10 @@
 | `LENINETS` | PN-AD Leninets | 80 | no | yes | yes | — | — | no | TU-22M3 |
 | `POLIMENT` | 5P-20K Poliment | 80 | yes | yes | no | 16 | — | no | GORSHKOV |
 | `APY10` | AN/APY-10 (surface) | 75 | no | yes | yes | — | — | no | P-8A |
-| `RBE2` | RBE2-AA AESA | 75 | yes | yes | yes | 8 | 0.90 | no | RAFALE-C, RAFALE-M |
+| `RBE2` | RBE2-AA AESA | 75 | yes | yes | yes | 8 | 0.90 | no | EF2000, JAS39E, RAFALE-C, RAFALE-M |
 | `FURKE` | Furke-2 | 70 | yes | yes | no | — | — | no | STEREG |
 | `ARABELS` | Arabel (SAMP/T) | 65 | yes | no | no | 10 | — | no | SAMPT |
-| `SEARCHM` | Searchmaster (surface) | 65 | no | yes | yes | — | — | no | ATL2 |
+| `SEARCHM` | Searchmaster (surface) | 65 | no | yes | yes | — | — | no | ATL2, REAPER |
 | `ATC` | Approach radar (ATC) | 60 | yes | no | no | — | — | no | AIRBASE |
 | `BUKFC` | 9S36 (Buk-M2 FC) | 60 | yes | no | no | 4 | — | no | BUK |
 | `NOVELLA` | Novella-P-38 (surface) | 60 | no | yes | no | — | — | no | IL-38N |
@@ -57,9 +57,9 @@
 | `APS153` | AN/APS-153 (surface) | 35 | no | yes | no | — | — | no | MH-60R |
 | `ENR` | ENR (surface) | 35 | no | yes | no | — | — | no | NH90 |
 | `PUMA` | 5P-10 Puma (FC) | 30 | yes | yes | no | 4 | — | no | STEREG |
-| `SPS67` | AN/SPS-67 (surface) | 30 | no | yes | no | — | — | no | BRF, DDG51 |
+| `SPS67` | AN/SPS-67 (surface) | 30 | no | yes | no | — | — | no | BRF, DDG51, NIMITZ |
 | `OSMINOG` | Osminog (surface) | 25 | no | yes | no | — | — | no | KA-27PL |
-| `NAVRAD` | Navigation radar | 24 | no | yes | no | — | — | no | CARGO, PASHIN, TANKER |
+| `NAVRAD` | Navigation radar | 24 | no | yes | no | — | — | no | ALEXANDRIT, CARGO, PASHIN, TANKER, TRIPARTITE |
 | `CBR` | Counter-battery radar (COBRA / Zoopark) | 22 | no | no | no | — | — | no | HQ, PC-B, PC-R |
 | `PANTSIRR` | 1RS2-1 (Pantsir FC) | 20 | yes | no | no | 4 | — | no | PANTSIR |
 | `RECONR` | Ground surveillance radar (reconnaissance) | 20 | no | yes | yes | — | — | no | RECON-B, RECON-R |
@@ -74,16 +74,16 @@
 | `ALQ217` | AN/ALQ-217 | 250 | E-2D, E-3F, EA-18G |
 | `ALQ240` | AN/ALQ-240 | 220 | P-8A |
 | `ESMGND` | Station SIGINT | 200 | ESMSITE |
-| `SLQ32` | AN/SLQ-32(V)6 | 200 | DDG51 |
+| `SLQ32` | AN/SLQ-32(V)6 | 200 | DDG51, NIMITZ |
 | `VIGILE` | Vigile (ESM) | 180 | ATL2, CDG, FDI, FREMM, HORIZON |
 | `GURZUF` | Gurzuf / TK-25 | 160 | A-50U, BUYAN, GORSHKOV, IL-38N, SLAVA, STEREG, UDALOY |
 | `ASQ239` | AN/ASQ-239 (electronic warfare) | 150 | F-35A, F-35C |
-| `SPECTRA` | SPECTRA (electronic warfare) | 150 | RAFALE-C, RAFALE-M |
+| `SPECTRA` | SPECTRA (electronic warfare) | 150 | EF2000, JAS39E, RAFALE-C, RAFALE-M |
 | `ESMSUB` | Mast-mounted ESM | 120 | KILO, SUFFREN, VIRGINIA, YASEN |
 | `KHIBINY` | L175 Khibiny | 120 | SU-34, SU-35S, SU-57 |
 | `L150` | L150 Pastel | 100 | MIG-31BM, SU-30SM, TU-22M3 |
 | `ALR67` | AN/ALR-67(V)3 | 90 | FA-18E |
-| `RWR` | Radar warning receiver | 70 | A330MRTT, F-16C, IL-78M, KA-27PL, KA-52, M2000-5, MH-60R, NH90, TIGRE |
+| `RWR` | Radar warning receiver | 70 | A-10C, A330MRTT, F-16C, IL-78M, KA-27PL, KA-52, M2000-5, MH-60R, NH90, SU-25SM3, TIGRE |
 
 ## Sonars
 
@@ -115,18 +115,18 @@
 | `OLS35` | OLS-35 (IRST) | 45 | SU-35S |
 | `OLS50` | 101KS-V (IRST) | 40 | SU-30SM, SU-57 |
 | `OSF` | OSF (IRST/TV) | 40 | RAFALE-C, RAFALE-M |
-| `EOTS` | AN/AAQ-40 EOTS | 30 | F-35A, F-35C |
+| `EOTS` | AN/AAQ-40 EOTS | 30 | A-10C, F-35A, F-35C, SU-25SM3 |
 
 ## Visual and electro-optical
 
 | key | name | range nm | fitted to |
 |---|---|---:|---|
-| `VIS` | Visual observation | 14 | A-50U, A330MRTT, AIRBASE, ATL2, BAL, BASTION, BRF, BUK, BUYAN, CARGO, CDG, DDG51, E-2D, E-3F, EA-18G, ESMSITE, F-16C, F-35A, F-35C, FA-18E, FDI, FREMM, GM400, GORSHKOV, HORIZON, HQ, IL-38N, IL-78M, KA-27PL, KA-52, M2000-5, MH-60R, MIG-31BM, NAVALBASE, NEBO, NH90, NSMCDS, P-8A, PANTSIR, PASHIN, PATRIOT, RAFALE-C, RAFALE-M, S400, SAMPT, SLAVA, STEREG, SU-30SM, SU-34, SU-35S, SU-57, TANKER, TIGRE, TU-22M3, UDALOY |
+| `VIS` | Visual observation | 14 | A-10C, A-50U, A330MRTT, AIRBASE, ALEXANDRIT, ATL2, BAL, BASTION, BRF, BUK, BUYAN, CARGO, CDG, DDG51, E-2D, E-3F, EA-18G, EF2000, ESMSITE, F-16C, F-35A, F-35C, FA-18E, FDI, FREMM, GERAN, GM400, GORSHKOV, HORIZON, HQ, IL-38N, IL-78M, JAS39E, KA-27PL, KA-52, M2000-5, MH-60R, MIG-31BM, NASAMS, NAVALBASE, NEBO, NH90, NIMITZ, NSMCDS, ORION-UAV, P-8A, PANTSIR, PASHIN, PATRIOT, RAFALE-C, RAFALE-M, REAPER, S400, SAMPT, SLAVA, STEREG, SU-25SM3, SU-30SM, SU-34, SU-35S, SU-57, TANKER, TIGRE, TRIPARTITE, TU-22M3, UDALOY |
 | `PERISCOPE` | Periscope / optronic mast | 10 | KILO, SUFFREN, VIRGINIA, YASEN |
 | `RECONOPT` | Reconnaissance optronic mast | 10 | RECON-B, RECON-R |
 | `SAMSHIT` | GOES-451 (TV/IR) + Arbalet radar | 9 | KA-52 |
-| `STRIX` | Strix roof sight (TV/IR) | 9 | TIGRE |
-| `GNDVIS` | Ground optronic observation | 7 | BMP3-B, CAESAR-B, INF-B, INF-R, LECLERC-B, LRU-B, MSTA-B, PC-B, PC-R, T90-B, TOR-B, TORNADO-B, VBCI-B, VLMICA-B |
+| `STRIX` | Strix roof sight (TV/IR) | 9 | ORION-UAV, REAPER, TIGRE |
+| `GNDVIS` | Ground optronic observation | 7 | BMP3-B, CAESAR-B, HIMARS-B, INF-B, INF-R, ISKANDER-B, LECLERC-B, LRU-B, MSTA-B, PC-B, PC-R, T90-B, TOR-B, TORNADO-B, VBCI-B, VLMICA-B |
 
 ## Magnetic anomaly detectors
 

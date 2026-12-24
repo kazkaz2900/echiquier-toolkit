@@ -17,8 +17,8 @@ savefile     reading .echiquier saved games, after-action reports
 """
 from __future__ import annotations
 
-__version__ = "1.0.0"
-GAME_VERSION = "1.1"
+__version__ = "1.1.0"
+GAME_VERSION = "1.2"
 
 from .db import Database, UnknownKeyError, get_db  # noqa: E402
 from .environment import THEATERS, Environment  # noqa: E402

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "echiquier-toolkit"
-version = "1.0.0"
+version = "1.1.0"
 description = "Analysis and simulation toolkit for the wargame Échiquier: Theaters of Operations — sensors, weapons, Monte-Carlo raids and air combat, TMA, after-action reports."
 readme = "README.md"
 license = "MIT"

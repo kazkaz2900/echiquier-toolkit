@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Échiquier: Theaters of Operations",
-  "game_version": "1.1",
+  "game_version": "1.2",
   "units": {
    "range": "nautical miles (nm)",
    "speed": "knots (kts)",
@@ -893,6 +893,20 @@
    "prof": "high",
    "rof": 2
   },
+  "9M723": {
+   "name": "9M723 Iskander-M",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 260,
+   "min": 27,
+   "spd": 3600,
+   "pk": 0.9,
+   "dmg": 480,
+   "guid": "GPS",
+   "prof": "dive",
+   "rof": 30,
+   "rcs": 0.2
+  },
   "9M96E2": {
    "name": "9M96E2 (Redut / S-400)",
    "cls": "SAM",
@@ -960,6 +974,20 @@
    "dmg": 30,
    "guid": "LASER",
    "prof": "high",
+   "rof": 2
+  },
+  "AGM65": {
+   "name": "AGM-65 Maverick",
+   "cls": "ASCM",
+   "tgt": "sl",
+   "rng": 12,
+   "min": 0.5,
+   "spd": 620,
+   "pk": 0.84,
+   "dmg": 110,
+   "guid": "IIR",
+   "prof": "high",
+   "seek": 8,
    "rof": 2
   },
   "AGM88E": {
@@ -1063,6 +1091,21 @@
    "rof": 3,
    "rcs": 0.1
   },
+  "AMRAAM-ER": {
+   "name": "AMRAAM-ER (NASAMS)",
+   "cls": "SAM",
+   "tgt": "am",
+   "rng": 25,
+   "min": 0.6,
+   "spd": 2100,
+   "pk": 0.76,
+   "pkm": 0.6,
+   "dmg": 20,
+   "guid": "ARH",
+   "prof": "high",
+   "seek": 8,
+   "rof": 1.5
+  },
   "APR3": {
    "name": "APR-3E Orel",
    "cls": "TORP",
@@ -1120,6 +1163,20 @@
    "prof": "high",
    "seek": 6,
    "rof": 1
+  },
+  "ATACMS": {
+   "name": "ATACMS M57",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 160,
+   "min": 38,
+   "spd": 2600,
+   "pk": 0.9,
+   "dmg": 420,
+   "guid": "GPS",
+   "prof": "dive",
+   "rof": 20,
+   "rcs": 0.2
   },
   "ATAM": {
    "name": "Mistral ATAM / Igla-V (air-to-air)",
@@ -1232,6 +1289,21 @@
    "prof": "bal",
    "rof": 1
   },
+  "GERAN2": {
+   "name": "Geran-2 one-way drone",
+   "cls": "LACM",
+   "tgt": "l",
+   "rng": 700,
+   "min": 10,
+   "spd": 100,
+   "pk": 0.82,
+   "dmg": 85,
+   "guid": "GPS",
+   "prof": "skim",
+   "rof": 6,
+   "rcs": 0.05,
+   "name_fr": "Drone-suicide Geran-2"
+  },
   "HARPOON": {
    "name": "RGM/AGM-84 Harpoon Blk II",
    "cls": "ASCM",
@@ -1303,6 +1375,20 @@
    "prof": "skim",
    "rof": 4
   },
+  "IRIS-T": {
+   "name": "IRIS-T",
+   "cls": "AAM",
+   "tgt": "a",
+   "rng": 14,
+   "min": 0.3,
+   "spd": 1900,
+   "pk": 0.86,
+   "dmg": 20,
+   "guid": "IR",
+   "prof": "high",
+   "seek": 14,
+   "rof": 2
+  },
   "JSM": {
    "name": "Joint Strike Missile",
    "cls": "ASCM",
@@ -1368,7 +1454,7 @@
    "rng": 540,
    "min": 20,
    "spd": 2600,
-   "pk": 0.75,
+   "pk": 0.62,
    "dmg": 600,
    "guid": "RH",
    "prof": "dive",
@@ -2062,6 +2148,65 @@
   }
  },
  "platforms": {
+  "A-10C": {
+   "name": "A-10C Thunderbolt II",
+   "nat": "US",
+   "type": "air",
+   "cat": "attack",
+   "glyph": "A",
+   "model": "fighter",
+   "spd": {
+    "loiter": 200,
+    "cruise": 290,
+    "mil": 370,
+    "ab": 380
+   },
+   "ceil": 40000,
+   "climb": 6000,
+   "turn": 9,
+   "acc": 6,
+   "fuel": 4990,
+   "burn": {
+    "loiter": 1100,
+    "cruise": 1600,
+    "mil": 2500,
+    "ab": 2600
+   },
+   "rcs": 8,
+   "agility": 0.5,
+   "dp": 40,
+   "spj": 0.3,
+   "sensors": [
+    "EOTS",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 55,
+   "loadouts": [
+    {
+     "id": "CAS",
+     "name": "Close support — 6× Maverick + 2× AIM-9X",
+     "role": "STRIKE",
+     "w": {
+      "AGM65": 6,
+      "AIM-9X": 2
+     },
+     "ready": 40,
+     "name_fr": "Appui rapproché — 6× Maverick + 2× AIM-9X"
+    },
+    {
+     "id": "GBU",
+     "name": "Support — 6× GBU-12 + 2× AIM-9X",
+     "role": "STRIKE",
+     "w": {
+      "GBU12": 6,
+      "AIM-9X": 2
+     },
+     "ready": 40,
+     "name_fr": "Appui — 6× GBU-12 + 2× AIM-9X"
+    }
+   ]
+  },
   "A-50U": {
    "name": "A-50U Mainstay",
    "nat": "VK",
@@ -2216,6 +2361,47 @@
    },
    "pts": 600,
    "name_fr": "Base aérienne"
+  },
+  "ALEXANDRIT": {
+   "name": "Alexandrit mine countermeasures ship (12700)",
+   "nat": "VK",
+   "type": "ship",
+   "cat": "mcm",
+   "glyph": "MH",
+   "model": "corvette",
+   "mcm": {
+    "r": 1.6,
+    "rate": 5
+   },
+   "mines": 12,
+   "len": 62,
+   "spd": {
+    "cruise": 12,
+    "max": 16
+   },
+   "turn": 3.5,
+   "acc": 0.3,
+   "rcs": 400,
+   "noise": 0.55,
+   "mast": 50,
+   "dp": 300,
+   "decoys": 1,
+   "sensors": [
+    "NAVRAD",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "IGLA",
+     4
+    ],
+    [
+     "AK630",
+     20
+    ]
+   ],
+   "pts": 90,
+   "name_fr": "Bâtiment antimines Alexandrit (12700)"
   },
   "ATL2": {
    "name": "Atlantique 2 STD6",
@@ -2481,6 +2667,7 @@
     ]
    ],
    "pts": 160,
+   "mines": 8,
    "name_fr": "Corvette lance-missiles classe Buyan-M"
   },
   "CAESAR-B": {
@@ -2810,6 +2997,77 @@
      },
      "ready": 60,
      "name_fr": "Brouillage d'escorte — 2× AGM-88E + 2× AIM-120C-7"
+    }
+   ]
+  },
+  "EF2000": {
+   "name": "Eurofighter Typhoon",
+   "nat": "AL",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 330,
+    "cruise": 485,
+    "mil": 610,
+    "ab": 1150
+   },
+   "ceil": 55000,
+   "climb": 45000,
+   "turn": 12,
+   "acc": 18,
+   "fuel": 6200,
+   "burn": {
+    "loiter": 1500,
+    "cruise": 2300,
+    "mil": 5000,
+    "ab": 15500
+   },
+   "rcs": 0.8,
+   "agility": 0.88,
+   "dp": 22,
+   "spj": 0.8,
+   "sensors": [
+    "RBE2",
+    "SPECTRA",
+    "VIS"
+   ],
+   "pts": 95,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 6× Meteor + 2× IRIS-T",
+     "role": "AAW",
+     "w": {
+      "METEOR": 6,
+      "IRIS-T": 2
+     },
+     "ready": 45,
+     "name_fr": "Supériorité aérienne — 6× Meteor + 2× IRIS-T"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Standoff strike — 2× SCALP/Storm Shadow + 4× Meteor",
+     "role": "STRIKE",
+     "w": {
+      "SCALP": 2,
+      "METEOR": 4
+     },
+     "ready": 75,
+     "name_fr": "Frappe à distance — 2× SCALP/Storm Shadow + 4× Meteor"
+    },
+    {
+     "id": "GBU",
+     "name": "Strike — 6× GBU-12 + 2× Meteor + 2× IRIS-T",
+     "role": "STRIKE",
+     "w": {
+      "GBU12": 6,
+      "METEOR": 2,
+      "IRIS-T": 2
+     },
+     "ready": 60,
+     "name_fr": "Frappe — 6× GBU-12 + 2× Meteor + 2× IRIS-T"
     }
    ]
   },
@@ -3305,6 +3563,30 @@
    "pts": 300,
    "name_fr": "Frégate FREMM (Aquitaine)"
   },
+  "GERAN": {
+   "name": "Geran-2 launch site",
+   "nat": "VK",
+   "type": "fac",
+   "cat": "coastal",
+   "glyph": "SSM",
+   "model": "coastal",
+   "sym": "ssm",
+   "ech": "I",
+   "rcs": 20,
+   "mast": 10,
+   "dp": 110,
+   "sensors": [
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "GERAN2",
+     30
+    ]
+   ],
+   "pts": 120,
+   "name_fr": "Site de lancement Geran-2"
+  },
   "GM400": {
    "name": "Ground Master 400 search radar",
    "nat": "FR",
@@ -3391,6 +3673,41 @@
    },
    "pts": 550,
    "name_fr": "Frégate classe Amiral Gorshkov"
+  },
+  "HIMARS-B": {
+   "name": "HIMARS battery (GMLRS, ATACMS)",
+   "nat": "US",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "LRM",
+   "model": "mlrs",
+   "sym": "rocket",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 25,
+    "max": 45
+   },
+   "turn": 20,
+   "acc": 2,
+   "rcs": 20,
+   "mast": 10,
+   "dp": 110,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "MLRS",
+     12
+    ],
+    [
+     "ATACMS",
+     6
+    ]
+   ],
+   "pts": 190,
+   "name_fr": "Batterie HIMARS (GMLRS, ATACMS)"
   },
   "HORIZON": {
    "name": "Horizon air-defense frigate",
@@ -3638,6 +3955,97 @@
    "pts": 110,
    "name_fr": "Bataillon d'infanterie motorisée (BTR-82A)"
   },
+  "ISKANDER-B": {
+   "name": "Iskander-M battery",
+   "nat": "VK",
+   "type": "gnd",
+   "cat": "arty",
+   "glyph": "SSM",
+   "model": "mlrs",
+   "sym": "rocket",
+   "ech": "I",
+   "spd": {
+    "creep": 4,
+    "cruise": 20,
+    "max": 38
+   },
+   "turn": 18,
+   "acc": 2,
+   "rcs": 25,
+   "mast": 12,
+   "dp": 120,
+   "sensors": [
+    "GNDVIS"
+   ],
+   "mounts": [
+    [
+     "9M723",
+     8
+    ]
+   ],
+   "pts": 200,
+   "name_fr": "Batterie Iskander-M"
+  },
+  "JAS39E": {
+   "name": "JAS 39E Gripen",
+   "nat": "AL",
+   "type": "air",
+   "cat": "fighter",
+   "glyph": "F",
+   "model": "fighter",
+   "spd": {
+    "loiter": 320,
+    "cruise": 470,
+    "mil": 590,
+    "ab": 1050
+   },
+   "ceil": 52000,
+   "climb": 40000,
+   "turn": 12,
+   "acc": 16,
+   "fuel": 3400,
+   "burn": {
+    "loiter": 850,
+    "cruise": 1300,
+    "mil": 3000,
+    "ab": 9500
+   },
+   "rcs": 0.6,
+   "agility": 0.82,
+   "dp": 18,
+   "spj": 0.85,
+   "sensors": [
+    "RBE2",
+    "SPECTRA",
+    "VIS"
+   ],
+   "pts": 75,
+   "loadouts": [
+    {
+     "id": "AAW",
+     "name": "Air superiority — 4× Meteor + 2× IRIS-T",
+     "role": "AAW",
+     "w": {
+      "METEOR": 4,
+      "IRIS-T": 2
+     },
+     "ready": 30,
+     "name_fr": "Supériorité aérienne — 4× Meteor + 2× IRIS-T"
+    },
+    {
+     "id": "STRIKE",
+     "name": "Strike — 4× GBU-39 + 2× Meteor + 2× IRIS-T",
+     "role": "STRIKE",
+     "w": {
+      "GBU39": 4,
+      "METEOR": 2,
+      "IRIS-T": 2
+     },
+     "ready": 45,
+     "name_fr": "Frappe — 4× GBU-39 + 2× Meteor + 2× IRIS-T"
+    }
+   ]
+  },
   "KA-27PL": {
    "name": "Ka-27PL Helix-A",
    "nat": "VK",
@@ -3790,6 +4198,7 @@
     ]
    ],
    "pts": 450,
+   "mines": 24,
    "name_fr": "Sous-marin Kilo amélioré (636.3)"
   },
   "LECLERC-B": {
@@ -4046,6 +4455,31 @@
    "pts": 130,
    "name_fr": "Batterie d'artillerie (2S19 Msta-S)"
   },
+  "NASAMS": {
+   "name": "NASAMS 3 battery",
+   "nat": "AL",
+   "type": "fac",
+   "cat": "sam",
+   "glyph": "SAM",
+   "model": "sam",
+   "sym": "sam",
+   "ech": "I",
+   "rcs": 30,
+   "mast": 40,
+   "dp": 120,
+   "sensors": [
+    "TRML",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "AMRAAM-ER",
+     18
+    ]
+   ],
+   "pts": 180,
+   "name_fr": "Batterie NASAMS 3"
+  },
   "NAVALBASE": {
    "name": "Naval base",
    "nat": "—",
@@ -4132,6 +4566,49 @@
     }
    ]
   },
+  "NIMITZ": {
+   "name": "Nimitz-class aircraft carrier (CVN)",
+   "nat": "US",
+   "type": "ship",
+   "cat": "cvn",
+   "glyph": "CVN",
+   "model": "carrier",
+   "len": 333,
+   "spd": {
+    "cruise": 20,
+    "max": 31
+   },
+   "turn": 1.1,
+   "acc": 0.22,
+   "rcs": 90000,
+   "noise": 1.15,
+   "mast": 170,
+   "dp": 8500,
+   "decoys": 0.85,
+   "sensors": [
+    "SPS67",
+    "S1850",
+    "SLQ32",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "ESSM",
+     16
+    ],
+    [
+     "PHALANX",
+     45
+    ]
+   ],
+   "hangar": {
+    "cap": 64,
+    "kind": "carrier",
+    "launch": 30
+   },
+   "pts": 2600,
+   "name_fr": "Porte-avions classe Nimitz (CVN)"
+  },
   "NSMCDS": {
    "name": "NSM coastal battery",
    "nat": "AL",
@@ -4156,6 +4633,57 @@
    ],
    "pts": 300,
    "name_fr": "Batterie côtière NSM"
+  },
+  "ORION-UAV": {
+   "name": "Orion drone",
+   "nat": "VK",
+   "type": "air",
+   "cat": "uav",
+   "glyph": "UA",
+   "model": "mpa",
+   "uav": 1,
+   "spd": {
+    "loiter": 65,
+    "cruise": 100,
+    "mil": 110,
+    "ab": 110
+   },
+   "ceil": 24000,
+   "climb": 900,
+   "turn": 4,
+   "acc": 2,
+   "fuel": 330,
+   "burn": {
+    "loiter": 12,
+    "cruise": 16,
+    "mil": 22,
+    "ab": 22
+   },
+   "rcs": 0.6,
+   "agility": 0.05,
+   "dp": 6,
+   "sensors": [
+    "STRIX",
+    "VIS"
+   ],
+   "pts": 25,
+   "cm": {
+    "flare": 0,
+    "chaff": 0
+   },
+   "loadouts": [
+    {
+     "id": "ISR",
+     "name": "Armed reconnaissance — 4× light guided missiles",
+     "role": "STRIKE",
+     "w": {
+      "VIKHR": 4
+     },
+     "ready": 60,
+     "name_fr": "Reconnaissance armée — 4× missiles guidés légers"
+    }
+   ],
+   "name_fr": "Drone Orion"
   },
   "P-8A": {
    "name": "P-8A Poseidon",
@@ -4582,6 +5110,59 @@
     }
    ]
   },
+  "REAPER": {
+   "name": "MQ-9 Reaper drone",
+   "nat": "US",
+   "type": "air",
+   "cat": "uav",
+   "glyph": "UA",
+   "model": "mpa",
+   "uav": 1,
+   "spd": {
+    "loiter": 130,
+    "cruise": 170,
+    "mil": 230,
+    "ab": 240
+   },
+   "ceil": 45000,
+   "climb": 1500,
+   "turn": 4,
+   "acc": 2,
+   "fuel": 1800,
+   "burn": {
+    "loiter": 62,
+    "cruise": 80,
+    "mil": 130,
+    "ab": 140
+   },
+   "rcs": 1,
+   "agility": 0.05,
+   "dp": 8,
+   "sensors": [
+    "STRIX",
+    "SEARCHM",
+    "VIS"
+   ],
+   "pts": 35,
+   "cm": {
+    "flare": 0,
+    "chaff": 0
+   },
+   "loadouts": [
+    {
+     "id": "ISR",
+     "name": "Armed reconnaissance — 4× Hellfire + 2× GBU-12",
+     "role": "STRIKE",
+     "w": {
+      "AGM114": 4,
+      "GBU12": 2
+     },
+     "ready": 60,
+     "name_fr": "Reconnaissance armée — 4× Hellfire + 2× GBU-12"
+    }
+   ],
+   "name_fr": "Drone MQ-9 Reaper"
+  },
   "RECON-B": {
    "name": "Reconnaissance squadron (EBRC Jaguar)",
    "nat": "AL",
@@ -4827,7 +5408,67 @@
     "launch": 120
    },
    "pts": 220,
+   "mines": 12,
    "name_fr": "Corvette classe Steregushchiy"
+  },
+  "SU-25SM3": {
+   "name": "Su-25SM3 Frogfoot",
+   "nat": "VK",
+   "type": "air",
+   "cat": "attack",
+   "glyph": "A",
+   "model": "fighter",
+   "spd": {
+    "loiter": 240,
+    "cruise": 380,
+    "mil": 500,
+    "ab": 510
+   },
+   "ceil": 23000,
+   "climb": 11000,
+   "turn": 9,
+   "acc": 9,
+   "fuel": 3000,
+   "burn": {
+    "loiter": 1000,
+    "cruise": 1700,
+    "mil": 3100,
+    "ab": 3200
+   },
+   "rcs": 6,
+   "agility": 0.5,
+   "dp": 36,
+   "spj": 0.45,
+   "sensors": [
+    "EOTS",
+    "RWR",
+    "VIS"
+   ],
+   "pts": 50,
+   "loadouts": [
+    {
+     "id": "CAS",
+     "name": "Close support — 8× Vikhr + 2× R-73M",
+     "role": "STRIKE",
+     "w": {
+      "VIKHR": 8,
+      "R-73M": 2
+     },
+     "ready": 35,
+     "name_fr": "Appui rapproché — 8× Vikhr + 2× R-73M"
+    },
+    {
+     "id": "BOMB",
+     "name": "Support — 4× KAB-500S + 2× R-73M",
+     "role": "STRIKE",
+     "w": {
+      "KAB500S": 4,
+      "R-73M": 2
+     },
+     "ready": 40,
+     "name_fr": "Appui — 4× KAB-500S + 2× R-73M"
+    }
+   ]
   },
   "SU-30SM": {
    "name": "Su-30SM Flanker-H",
@@ -5179,6 +5820,7 @@
     ]
    ],
    "pts": 650,
+   "mines": 12,
    "name_fr": "SNA classe Suffren (Barracuda)"
   },
   "T90-B": {
@@ -5368,6 +6010,42 @@
    ],
    "pts": 150,
    "name_fr": "Batterie LRM (Tornado-G)"
+  },
+  "TRIPARTITE": {
+   "name": "Tripartite minehunter",
+   "nat": "FR",
+   "type": "ship",
+   "cat": "mcm",
+   "glyph": "MH",
+   "model": "corvette",
+   "mcm": {
+    "r": 1.6,
+    "rate": 5
+   },
+   "len": 52,
+   "spd": {
+    "cruise": 12,
+    "max": 15
+   },
+   "turn": 3.5,
+   "acc": 0.3,
+   "rcs": 300,
+   "noise": 0.5,
+   "mast": 45,
+   "dp": 260,
+   "decoys": 1,
+   "sensors": [
+    "NAVRAD",
+    "VIS"
+   ],
+   "mounts": [
+    [
+     "MISTRAL",
+     4
+    ]
+   ],
+   "pts": 90,
+   "name_fr": "Chasseur de mines Tripartite"
   },
   "TU-22M3": {
    "name": "Tu-22M3 Backfire-C",
@@ -5681,7 +6359,9 @@
     "shorad": "Short-range air defense",
     "inf": "Infantry",
     "recon": "Reconnaissance",
-    "cp": "Command post"
+    "cp": "Command post",
+    "uav": "Drone",
+    "mcm": "Mine warfare"
    },
    "fr": {
     "fighter": "Chasseur",
@@ -5719,7 +6399,9 @@
     "shorad": "Défense sol-air courte portée",
     "inf": "Infanterie",
     "recon": "Reconnaissance",
-    "cp": "Poste de commandement"
+    "cp": "Poste de commandement",
+    "uav": "Drone",
+    "mcm": "Guerre des mines"
    }
   },
   "weapon_classes": {

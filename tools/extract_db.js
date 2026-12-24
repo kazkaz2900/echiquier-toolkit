@@ -23,7 +23,9 @@ var WEB = ARGS[0].replace(/\/+$/, '');
 
 function loadDb(lang) {
   var src = readText(WEB + '/' + lang + '/js/db.js');
-  // db.js only declares constants and one helper: evaluate it in a function scope and return them
+  // since 1.2 the game adds equipment in db2.js; its helper reads the LANG constant
+  try { src = 'var LANG = "' + lang + '";\n' + src + '\n;' + readText(WEB + '/' + lang + '/js/db2.js').replace(/^'use strict';/, ''); } catch (e) { }
+  // db.js only declares constants and one helper: evaluate them in a function scope and return the tables
   var f = new Function(src + '\n;return { SENSORS: SENSORS, WEAPONS: WEAPONS, PLATFORMS: PLATFORMS, CAT_LABEL: CAT_LABEL, WCLS_LABEL: WCLS_LABEL, ROLE_LABEL: ROLE_LABEL };');
   return f();
 }
