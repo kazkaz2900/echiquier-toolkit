@@ -142,6 +142,7 @@ for (const prof of ['novice', 'regular', 'veteran', 'elite']) {
   PKC.push({ weapon: 'AIM-120D', target: 'SU-35S', talt: 25000, prof, mspd: 1200 });
   PKC.push({ weapon: 'MICA-IR', target: 'F-16C', talt: 15000, prof, evading: true, cm: 0.7 });
   PKC.push({ weapon: 'SM-6', target: 'P800', msl: true, tspd: 1450, talt: 30, prof });
+  PKC.push({ weapon: '9M96E2', target: 'LRASM', msl: true, tspd: 500, talt: 25, prof });
   PKC.push({ weapon: 'ESSM', target: 'ZIRCON', msl: true, tspd: 4800, talt: 60000, prof });
   PKC.push({ weapon: 'HARPOON', target: 'STEREG', prof, cm: 0.85 });
   PKC.push({ weapon: 'MU90', target: 'KILO', talt: -300, prof, decoy: true });

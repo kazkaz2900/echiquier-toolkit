@@ -106,7 +106,8 @@ class TestParity(unittest.TestCase):
         for c in F["pk"]:
             w = db.weapon(c["weapon"])
             if c.get("msl"):
-                pk = kill_probability(w, "msl", shooter_prof=c["prof"], target_speed=c["tspd"], target_alt=c["talt"])
+                pk = kill_probability(w, "msl", shooter_prof=c["prof"], target_speed=c["tspd"], target_alt=c["talt"],
+                                      target_rcs=get_db().weapon(c["target"]).rcs)
             else:
                 t = db.platform(c["target"])
                 dom = {"air": "air", "ship": "surf", "sub": "sub"}[t.type]

@@ -94,7 +94,7 @@ def guidance_ok(w: Weapon, dom: str, q: TrackQuality, *, sarh_in_use: int = 0, f
     if g == "IR":
         return q.unc <= 1.5
     if g in ("RH", "IIR"):
-        return q.unc <= (w.seek or 8) and q.age < 900
+        return q.unc <= (w.seek or 8) and q.age < 420
     if g == "GPS":
         return dom == "land" and q.unc <= 0.6
     if g == "ARM":
@@ -213,11 +213,19 @@ def countermeasure_factor(w: Weapon, target_type: str, *, decoys: float = 0.85) 
     return None
 
 
+def low_observable_factor(rcs: float | None) -> float:
+    """Pk factor of a radar-guided interceptor against a stealthy missile (``loPk``, game 1.3).
+
+    Seeker acquisition range follows the fourth root of the cross-section; the reference is 0.1 m².
+    """
+    return 1 - 0.6 * (1 - min(1.0, ((0.1 if rcs is None else rcs) / 0.1) ** 0.25))
+
+
 def kill_probability(w: Weapon, target_dom: str, *, shooter_prof: str | Proficiency = "regular",
                      target: Platform | None = None, target_speed: float = 0.0, target_alt: float = 0.0,
                      missile_speed_now: float | None = None, evading: bool = False, cm: float | None = None,
-                     lost: bool = False, sub_decoy: bool = False) -> float:
-    """Single-shot Pk at impact (``resolveImpact``)."""
+                     lost: bool = False, sub_decoy: bool = False, target_rcs: float | None = None) -> float:
+    """Single-shot Pk at impact (``resolveImpact``). ``target_rcs`` is the cross-section of a missile target (m²)."""
     pk = (w.pkm if w.pkm is not None else w.pk * 0.4) if target_dom == "msl" else w.pk
     pk *= prof(shooter_prof).pk
     if target_dom == "air":
@@ -235,6 +243,8 @@ def kill_probability(w: Weapon, target_dom: str, *, shooter_prof: str | Proficie
             pk *= 0.3
         elif target_speed > 1200:
             pk *= 0.65
+        if w.guid in ("ARH", "SARH", "CMD"):
+            pk *= low_observable_factor(target_rcs)
         if target_alt < 100:
             pk *= 0.9
     elif target_dom == "sub":
@@ -307,6 +317,6 @@ def damage_control_minute(h: HullState, rng: Rng, dc: float = 1.0) -> bool:
 __all__ = [
     "Proficiency", "PROF", "PROF_ORDER", "prof", "max_launch_range", "aspect_angle", "in_envelope", "TrackQuality",
     "guidance_ok", "weapon_score", "weapon_allowed", "best_damage_vs", "has_air_defense", "salvo_size",
-    "missile_speed", "time_of_flight", "countermeasure_factor", "kill_probability", "GND_VEH", "ground_vehicles",
+    "missile_speed", "time_of_flight", "countermeasure_factor", "kill_probability", "low_observable_factor", "GND_VEH", "ground_vehicles",
     "kill_fraction", "ground_damage", "big_ship_factor", "HullState", "damage_control_minute", "DOM_LETTER",
 ]

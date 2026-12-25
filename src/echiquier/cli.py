@@ -341,7 +341,8 @@ def cmd_pk(a: argparse.Namespace) -> int:
     if isinstance(x, Weapon):
         for pr in PROF:
             rows.append({"crew": pr, "pk": kill_probability(w, "msl", shooter_prof=pr, target_speed=x.spd,
-                                                            target_alt=25 if x.prof == "skim" else 30000)})
+                                                            target_alt=25 if x.prof == "skim" else 30000,
+                                                            target_rcs=x.rcs)})
         title = f"{w.name} vs {x.name} ({x.spd:g} kts, {x.prof})"
     else:
         dom = {"air": "air", "ship": "surf", "sub": "sub"}.get(x.type, "land")

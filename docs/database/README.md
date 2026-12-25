@@ -2,7 +2,7 @@
 
 # Equipment database
 
-Extracted from *Échiquier: Theaters of Operations* version 1.2 by `tools/extract_db.sh`.
+Extracted from *Échiquier: Theaters of Operations* version 1.3 by `tools/extract_db.sh`.
 
 - [Platforms](platforms.md): 91
 - [Weapons](weapons.md): 97

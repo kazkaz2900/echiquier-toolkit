@@ -262,7 +262,7 @@ The doctrine factor does not apply against missiles.
 | SARH, command | the shooter's own fire-control track, and a free fire-control channel |
 | ARH | uncertainty ≤ 2 nm, age < 30 s, known motion (air targets) |
 | IR | uncertainty ≤ 1.5 nm |
-| RH, IIR (anti-ship) | uncertainty ≤ seeker range, age < 15 min |
+| RH, IIR (anti-ship) | uncertainty ≤ seeker range, age < 7 min |
 | GPS | land target, uncertainty ≤ 0.6 nm |
 | ARM | the target is emitting |
 
@@ -329,6 +329,7 @@ Against **missiles**:
 | target faster than 1200 kts | 0.65 |
 | target faster than 3000 kts | 0.3 |
 | target below 100 ft | 0.9 |
+| stealthy target (σ < 0.1 m²), radar-guided interceptor (game 1.3) | 1 − 0.6 (1 − (σ/0.1)^¼) |
 
 Against **submarines**: × 0.85 if the submarine launched a torpedo decoy.
 
@@ -345,6 +346,21 @@ Against **submarines**: × 0.85 if the submarine launched a torpedo decoy.
 | ship | imaging IR missile | `decoys` + 0.1 |
 
 **Lost track.** A missile that has lost its track keeps 5 % of its Pk.
+
+**Emitter shutdown (game 1.3).** An anti-radiation missile whose target stops transmitting flies on to the last
+measured position. Its Pk is multiplied by the weapon's `mem` (0.75 for the AGM-88E, 0.4 for the Kh-31P).
+
+A site shuts down when a detected and classified anti-radiation missile is less than 25 s away, with this probability:
+
+| Crew | novice | regular | veteran | elite |
+|---|---|---|---|---|
+| Probability | 0.4 | 0.65 | 0.85 | 0.95 |
+
+It is halved while the site is guiding an interception. The site stays silent for 20 to 60 s after the
+predicted impact.
+
+**GPS jamming.** A GPS-guided weapon striking at distance d from a jammer of range G misses with probability
+0.15 + 0.4 (1 − d/G).
 
 **Hits.** A hit inflicts dmg × U(0.75, 1.25).
 

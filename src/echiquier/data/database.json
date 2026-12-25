@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Échiquier: Theaters of Operations",
-  "game_version": "1.2",
+  "game_version": "1.3",
   "units": {
    "range": "nautical miles (nm)",
    "speed": "knots (kts)",
@@ -1002,6 +1002,7 @@
    "guid": "ARM",
    "prof": "high",
    "seek": 40,
+   "mem": 0.75,
    "rof": 2,
    "rcs": 0.1
   },
@@ -1444,6 +1445,7 @@
    "guid": "ARM",
    "prof": "high",
    "seek": 40,
+   "mem": 0.4,
    "rof": 2,
    "rcs": 0.2
   },
@@ -2256,7 +2258,7 @@
    "nat": "CIV",
    "type": "air",
    "cat": "airliner",
-   "glyph": "C",
+   "glyph": "CIV",
    "model": "airliner",
    "spd": {
     "loiter": 280,
@@ -3570,7 +3572,7 @@
    "cat": "coastal",
    "glyph": "SSM",
    "model": "coastal",
-   "sym": "ssm",
+   "sym": "uav",
    "ech": "I",
    "rcs": 20,
    "mast": 10,
@@ -3962,7 +3964,7 @@
    "cat": "arty",
    "glyph": "SSM",
    "model": "mlrs",
-   "sym": "rocket",
+   "sym": "ssm",
    "ech": "I",
    "spd": {
     "creep": 4,
@@ -4642,6 +4644,7 @@
    "glyph": "UA",
    "model": "mpa",
    "uav": 1,
+   "sym": "uav",
    "spd": {
     "loiter": 65,
     "cruise": 100,
@@ -5118,6 +5121,7 @@
    "glyph": "UA",
    "model": "mpa",
    "uav": 1,
+   "sym": "uav",
    "spd": {
     "loiter": 130,
     "cruise": 170,
@@ -6084,23 +6088,23 @@
    "loadouts": [
     {
      "id": "ASUW",
-     "name": "Anti-ship — 3× Kh-32",
+     "name": "Anti-ship — 2× Kh-32",
      "role": "ASUW",
      "w": {
-      "KH32": 3
+      "KH32": 2
      },
      "ready": 120,
-     "name_fr": "Antinavire — 3× Kh-32"
+     "name_fr": "Antinavire — 2× Kh-32"
     },
     {
      "id": "STRIKE",
-     "name": "Strike — 3× Kh-32",
+     "name": "Strike — 2× Kh-32",
      "role": "STRIKE",
      "w": {
-      "KH32": 3
+      "KH32": 2
      },
      "ready": 120,
-     "name_fr": "Frappe — 3× Kh-32"
+     "name_fr": "Frappe — 2× Kh-32"
     }
    ]
   },

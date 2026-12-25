@@ -103,6 +103,7 @@ class Weapon:
     rof: float = 2.0  # seconds between launches from one mount
     rcs: float | None = None  # radar cross-section in flight (m²)
     sus: float | None = None  # fraction of max range flown at full speed (sustainer)
+    mem: float | None = None  # anti-radiation missiles: share of Pk kept when the emitter shuts down
     name_fr: str | None = None
 
     @classmethod
@@ -110,7 +111,7 @@ class Weapon:
         return cls(
             key=key, name=d["name"], cls=d["cls"], tgt=d["tgt"], rng=d["rng"], min=d.get("min", 0), spd=d["spd"], pk=d["pk"],
             dmg=d["dmg"], guid=d["guid"], prof=d["prof"], pkm=d.get("pkm"), seek=d.get("seek"), rof=d.get("rof", 2),
-            rcs=d.get("rcs"), sus=d.get("sus"), name_fr=d.get("name_fr"),
+            rcs=d.get("rcs"), sus=d.get("sus"), mem=d.get("mem"), name_fr=d.get("name_fr"),
         )
 
     def can_target(self, letter: str) -> bool:

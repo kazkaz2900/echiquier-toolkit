@@ -35,6 +35,7 @@ Times are UNIX seconds (UTC). Positions are decimal degrees. Altitudes are in fe
 | `msgs` | array | the last 200 messages: `t`, `cat`, `text`, `id`, `lat`, `lon` |
 | `dead` | array | destroyed units: `name`, `key`, `side`, `dT` |
 | `marks` | array | map marks |
+| `scen.theatre.seed` | int | map seed; since 1.3, bit 30 marks a map made by the second-generation terrain generator. Older saves keep their original map |
 | `real` | object | since 1.2: simulation level `lvl` (always `pro` in new games, `std` only in older saves), local weather `wx` |
 | `mines` | array | since 1.2: minefields |
 | `zones` | array | since 1.2: maneuver areas (no-go, hold fire, free fire) |
@@ -59,6 +60,8 @@ Message categories (`cat`) used by the after-action report: `alert`, `loss`, `ki
 | `host`, `hosted`, `queue` | carrier / airbase relations and launch queue |
 | `mission`, `task`, `doctrine` | orders; `doctrine` overrides the side's |
 | `cm`, `decoyUsed` | countermeasures left ({`flare`, `chaff`} or {`dcy`}), torpedo decoy launched |
+| `_emOff` | since 1.3: time until which the site keeps its radars off after an anti-radiation missile |
+| `_isoA` | since 1.3: mission area known by a unit whose datalink is jammed |
 | `seabed`, `sonarAct`, `snork`, `bat` | submarine: sea floor depth (ft), active sonar ordered, snorkeling, battery |
 
 ## Side
@@ -67,7 +70,7 @@ Message categories (`cat`) used by the after-action report: `alert`, `loss`, `ki
 |---|---|
 | `id`, `name`, `color`, `ai`, `playable`, `passive` | identity; passive sides (civilians) are not scored |
 | `rel` | relations to other sides: `H` hostile, `N` neutral, `F` friendly |
-| `doctrine` | defaults for its units: `wcsAir`, `radar`, `engRange`, `salvoAir`, `evade`, `jam`, … |
+| `doctrine` | defaults for its units: `wcsAir`, `radar`, `engRange`, `salvoAir`, `evade`, `jam`, `blink` (since 1.3: shut radars down against anti-radiation missiles), … |
 | `prof` | crew proficiency: `novice`, `regular`, `veteran`, `elite` |
 | `score` | current score (destroyed enemy points − own losses ± objectives) |
 | `losses` | [{`t`, `name`, `key`, `why`}] |

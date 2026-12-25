@@ -4,7 +4,7 @@ title: "Échiquier Toolkit: analysis and simulation tools for Échiquier: Theate
 type: software
 authors:
   - alias: "kazkaz2900"
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-24
 license: MIT
 repository-code: "https://github.com/kazkaz2900/echiquier-toolkit"

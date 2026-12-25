@@ -539,7 +539,7 @@ class SalvoEngine:
         wd = w.w
         if isinstance(t, _Wpn):  # interceptor vs missile
             pk = kill_probability(wd, "msl", shooter_prof=w.launcher.prof if w.launcher else "regular",
-                                  target_speed=t.spd, target_alt=t.alt, lost=w.lost)
+                                  target_speed=t.spd, target_alt=t.alt, lost=w.lost, target_rcs=t.w.rcs)
             if self.rng() < pk:
                 self.res.intercepted += 1
                 self.res.kills[wd.key] += 1

@@ -5,6 +5,17 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-12-25
+
+### Added
+- `low_observable_factor`: radar-guided interceptors have a lower Pk against stealthy missiles, as in game 1.3. `salvo` and `pk` use it.
+- `Weapon.mem`: share of its Pk an anti-radiation missile keeps when the emitter shuts down.
+- Documentation: emitter shutdown, GPS jamming, new save-format fields.
+
+### Changed
+- Matches game version 1.3. The Tu-22M3 now carries two Kh-32 instead of three.
+- Anti-ship seekers need a track less than 7 minutes old (15 before), the rule the game applies since simulation level `pro` became the only one.
+
 ## [1.1.0] — 2026-12-24
 
 ### Added
@@ -34,6 +45,7 @@ First public release, matching *Échiquier: Theaters of Operations* 1.1.
 - Parity tests against the game's own JavaScript (JavaScriptCore or Node.js).
 - Documentation: models, CLI reference, save format, generated database pages.
 
-[Unreleased]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/kazkaz2900/echiquier-toolkit/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/kazkaz2900/echiquier-toolkit/releases/tag/v1.0.0
